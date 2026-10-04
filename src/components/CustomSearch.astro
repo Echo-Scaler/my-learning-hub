@@ -159,9 +159,11 @@
   .search-trigger-btn {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 0.5rem;
-    height: 2.25rem;
-    padding: 0 0.85rem;
+    height: 38px;
+    width: 38px;
+    padding: 0;
     background: var(--sl-color-bg);
     border: 1px solid var(--sl-color-hairline);
     border-radius: 9999px;
@@ -172,6 +174,14 @@
     cursor: pointer;
     transition: all 0.2s ease;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+
+  @media (min-width: 640px) {
+    .search-trigger-btn {
+      width: auto;
+      height: 2.25rem;
+      padding: 0 0.85rem;
+    }
   }
 
   .search-trigger-btn:hover {
@@ -217,17 +227,25 @@
 
   /* Modal Dialog */
   .search-dialog {
-    margin: 3.5rem auto auto;
+    margin: 1rem auto auto;
     padding: 0;
     border: 1px solid var(--sl-color-hairline);
     border-radius: 16px;
     background: var(--sl-color-bg);
     color: var(--sl-color-gray-1);
-    width: 90%;
+    width: calc(100vw - 1.25rem);
     max-width: 680px;
-    max-height: calc(100vh - 6rem);
+    max-height: calc(100vh - 2.5rem);
     box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.4), 0 0 1px 1px rgba(0, 0, 0, 0.1);
     overflow: hidden;
+  }
+
+  @media (min-width: 640px) {
+    .search-dialog {
+      margin: 3.5rem auto auto;
+      width: 90%;
+      max-height: calc(100vh - 6rem);
+    }
   }
 
   .search-dialog::backdrop {
@@ -324,7 +342,7 @@
 
   #starlight__search .pagefind-ui__search-input {
     font-family: 'Poppins', sans-serif !important;
-    font-size: 1rem !important;
+    font-size: 16px !important; /* Prevents auto-zoom in iOS Safari on iPhone */
     border-radius: 10px !important;
     padding: 0.85rem 1rem 0.85rem 2.75rem !important;
     border: 1px solid var(--sl-color-hairline) !important;

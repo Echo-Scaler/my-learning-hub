@@ -108,10 +108,10 @@ graph TD
 ```
 
 ### အဓိက အဆင့်များ:
-1. **Week 1 - 3**: [N1 Grammar Mastery 7 Modules](/japanese/01_n1_grammar_mastery/01_time_relationship_and_simultaneity/) ရှိ သဒ္ဒါ ၁၀၀ ကျော်၏ တွဲစပ်ပုံ (接続) နှင့် မြန်မာလို အဓိပ္ပာယ်များကို လေ့လာပါ။
-2. **Week 4 - 6**: [High-Frequency N1 Verbs](/japanese/02_n1_vocabulary_mastery/01_high_frequency_verbs/) နှင့် [Nouns & Abstract Concepts](/japanese/02_n1_vocabulary_mastery/02_high_frequency_nouns_and_concepts/) ရှိ စာမေးပွဲသုံး စကားလုံးများနှင့် Collocation များကို Romaji ဖြင့် အသံထွက်ကျက်မှတ်ပါ။
-3. **Week 7 - 8**: [Yojijukugo (四字熟語)](/japanese/02_n1_vocabulary_mastery/04_yojijukugo_four_character_idioms/)၊ [Onomatopoeia](/japanese/02_n1_vocabulary_mastery/05_onomatopoeia_and_mimetic_words/) နှင့် [Confusing Synonyms](/japanese/02_n1_vocabulary_mastery/06_confusing_words_nuance_and_synonyms/) ကို နှိုင်းယှဉ်ခွဲခြားလေ့လာပါ။
-4. **Week 9 - 10**: [Star Questions (★ 星付き問題)](/japanese/03_n1_real_exam_grammar_practice/02_n1_sentence_composition_star_questions/) နှင့် Dokkai စာဖတ်စွမ်းရည်များကို အချိန် ၁ ပုဒ်လျှင် ၁ မိနစ်နှုန်းဖြင့် လေ့ကျင့်ပါ။
-5. **Week 11 - 12**: [Real Exam Simulation Test](/japanese/03_n1_real_exam_grammar_practice/01_n1_grammar_exam_simulation_test1/) နှင့် စာမေးပွဲအစစ် Past Papers များကို မိနစ် ၁၁၀ အချိန်သတ်မှတ်ကာ ဖြေဆိုလေ့ကျင့်ပါ။
+1. **Week 1 - 3**: [N1 Grammar Mastery 7 Modules](/japanese-grammar/01_n1_grammar_mastery/01_time_relationship_and_simultaneity/) ရှိ သဒ္ဒါ ၁၀၀ ကျော်၏ တွဲစပ်ပုံ (接続) နှင့် မြန်မာလို အဓိပ္ပာယ်များကို လေ့လာပါ။
+2. **Week 4 - 6**: [High-Frequency N1 Verbs](/japanese-vocab/01_high_frequency_verbs/) နှင့် [Nouns & Abstract Concepts](/japanese-vocab/02_high_frequency_nouns_and_concepts/) ရှိ စာမေးပွဲသုံး စကားလုံးများနှင့် Collocation များကို Romaji ဖြင့် အသံထွက်ကျက်မှတ်ပါ။
+3. **Week 7 - 8**: [Yojijukugo (四字熟語)](/japanese-vocab/04_yojijukugo_four_character_idioms/)၊ [Onomatopoeia](/japanese-vocab/05_onomatopoeia_and_mimetic_words/) နှင့် [Confusing Synonyms](/japanese-vocab/06_confusing_words_nuance_and_synonyms/) ကို နှိုင်းယှဉ်ခွဲခြားလေ့လာပါ။
+4. **Week 9 - 10**: [Star Questions (★ 星付き問題)](/japanese-grammar/02_n1_real_exam_grammar_practice/02_n1_sentence_composition_star_questions/) နှင့် Dokkai စာဖတ်စွမ်းရည်များကို အချိန် ၁ ပုဒ်လျှင် ၁ မိနစ်နှုန်းဖြင့် လေ့ကျင့်ပါ။
+5. **Week 11 - 12**: [Real Exam Simulation Test](/japanese-grammar/02_n1_real_exam_grammar_practice/01_n1_grammar_exam_simulation_test1/) နှင့် စာမေးပွဲအစစ် Past Papers များကို မိနစ် ၁၁၀ အချိန်သတ်မှတ်ကာ ဖြေဆိုလေ့ကျင့်ပါ။
 
 </div>

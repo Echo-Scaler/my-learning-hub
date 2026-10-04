@@ -1,6 +1,6 @@
 ---
 title: LearnStack
-description: Full Stack Engineering, Cloud DevOps, EC-CUBE E-Commerce & TOEIC Mastery
+description: Full Stack Engineering, Cloud DevOps, EC-CUBE E-Commerce, TOEIC & Japanese JLPT N1 Mastery
 template: splash
 editUrl: false
 ---
@@ -10,23 +10,23 @@ editUrl: false
 <div class="hero-left">
 <div class="hero-glyph">✦</div>
 <h1 class="hero-title">
-Full stack<br/>
-engineering<br/>
-for developers
+Full stack<br class="hero-br-pc"/>
+engineering &amp;<br class="hero-br-pc"/>
+language hub
 </h1>
 <p class="hero-desc">
-Explore the world of modern software engineering with comprehensive learning resources. Master everything from beginner fundamentals to senior production architecture.
+Master modern software engineering, cloud architecture, and high-income language certifications (Japanese JLPT N1 &amp; TOEIC 800+) with comprehensive, production-grade resources.
 </p>
 <div class="hero-actions">
-<a href="/php/01_variables/" class="btn-black">LEARN NOW</a>
-<a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="btn-video">
+<a href="/#programs" class="btn-black" onclick="document.getElementById('programs')?.scrollIntoView({behavior:'smooth'})">LEARN NOW</a>
+<a href="/roadmaps/" class="btn-video">
 <div class="btn-video-avatar">▶</div>
 <span>STUDY ROADMAP</span>
 </a>
 </div>
 <div class="hero-guarantee">
 <span class="asterisk-red">✱</span>
-<span>400+ Production lessons, Japanese client tasks & senior IQ architecture</span>
+<span>400+ Production lessons, Japanese client tasks &amp; senior IQ architecture</span>
 </div>
 </div>
 
@@ -121,9 +121,20 @@ Explore the world of modern software engineering with comprehensive learning res
 </div>
 </div>
 
-<div class="catalog-section">
-<h2 class="catalog-heading">Engineering Programs</h2>
-<p class="catalog-sub">Select your learning path from beginner syntax to enterprise architecture.</p>
+<div class="catalog-section" id="programs">
+<div class="catalog-header-wrap">
+<div>
+<h2 class="catalog-heading">Engineering &amp; Certification Programs</h2>
+<p class="catalog-sub">Select your learning path from beginner syntax to enterprise architecture &amp; language mastery.</p>
+</div>
+<div class="track-filter-bar">
+<a href="/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/" class="track-pill track-pill-highlight">⛩️ N1 Grammar (10 Lessons)</a>
+<a href="/japanese-vocab/01_high_frequency_verbs/" class="track-pill track-pill-vocab">📖 N1 Vocab (570+ Words)</a>
+<a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="track-pill">🎯 TOEIC 800+</a>
+<a href="/php/01_variables/" class="track-pill">🐘 PHP Core</a>
+<a href="/javascript/01_introduction_and_runtime/" class="track-pill">⚡ JavaScript</a>
+</div>
+</div>
 
 <div class="catalog-grid">
 <a href="/php/01_variables/" class="catalog-card">
@@ -210,15 +221,27 @@ Explore the world of modern software engineering with comprehensive learning res
 </div>
 </a>
 
-<a href="/japanese/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/" class="catalog-card">
+<a href="/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/" class="catalog-card card-highlight-japanese">
 <div>
-<span class="catalog-card-tag">Track 08 • Japanese JLPT N1</span>
-<h3>Japanese JLPT N1 Mastery Hub</h3>
-<p>JLPT N1 အဆင့်မြင့် သဒ္ဒါ (၁၀၀ ကျော်)၊ Essential Vocab (၅၇၀ ကျော်)၊ 四字熟語၊ အသံတုအမူအရာပြ ဝေါဟာရများနှင့် စာမေးပွဲအစစ် ထောင်ချောက်များ (မြန်မာလို ရှင်းလင်းချက် + Romaji အပြည့်အစုံ)။</p>
+<span class="catalog-card-tag tag-japanese">Track 08 • Japanese N1 Grammar <span class="tag-badge-new">NEW</span></span>
+<h3>Japanese N1 Grammar Mastery Hub</h3>
+<p>JLPT N1 အဆင့်မြင့် သဒ္ဒါ (၁၀၀ ကျော်)၊ ကာလဆက်စပ်မှု၊ အကြောင်းပြချက်၊ ကန့်သတ်ချက်၊ ဆန့်ကျင်ဘက်၊ ပြင်းထန်စိတ်ခံစားမှု၊ မဖြစ်မနေတာဝန်နှင့် ရှေးဟောင်းပုံစံများ (မြန်မာလို ရှင်းလင်းချက် + Romaji + စာမေးပွဲစစ်မေးခွန်းများ)။</p>
 </div>
 <div class="catalog-card-footer">
-<span>20 Modules &amp; Tests (570+ Vocabs)</span>
-<span>Start Program ↗</span>
+<span>10 Modules &amp; Real Exams</span>
+<span class="footer-action-japanese">Start Grammar ↗</span>
+</div>
+</a>
+
+<a href="/japanese-vocab/01_high_frequency_verbs/" class="catalog-card card-highlight-vocab">
+<div>
+<span class="catalog-card-tag tag-vocab">Track 09 • Japanese N1 Vocabulary <span class="tag-badge-new" style="background:#0284c7;">570+ WORDS</span></span>
+<h3>Japanese N1 Vocabulary 570+ Mastery</h3>
+<p>မရှိမဖြစ် ကြိယာ၊ နာမ်၊ နာမဝိသေသန၊ ကြိယာဝိသေသန၊ လေးလုံးစပ်စကားပုံ (四字熟語 ၅၀)၊ အသံတုအမူအရာပြ (၅၀)၊ အဓိပ္ပာယ်တူ ထောင်ချောက်များနှင့် IT/စီးပွားရေး ဝေါဟာရများ (Romaji + မြန်မာလို အသေးစိတ်)။</p>
+</div>
+<div class="catalog-card-footer">
+<span>10 Modules (570+ Vocabs)</span>
+<span class="footer-action-vocab">Start Vocab ↗</span>
 </div>
 </a>
 </div>
