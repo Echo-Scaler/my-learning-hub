@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၁၂) - Performance Optimization၊ Security နှင့် Debugging ကျွမ်းကျင်မှု"
+title: "12. Performance and Debugging"
 description: "1. [Web Workers ဖြင့် Background Multithreading ပြုလုပ်ခြင်း](#၁-web-workers)"
 ---
 

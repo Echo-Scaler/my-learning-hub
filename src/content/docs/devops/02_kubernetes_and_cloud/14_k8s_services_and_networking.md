@@ -1,5 +1,5 @@
 ---
-title: "☸️ သင်ခန်းစာ (၁၄) - Kubernetes Services နှင့် Networking"
+title: "14. K8s Services And Networking"
 description: "1. [ပြဿနာ - Pod IP များ အမြဲတမ်း ပြောင်းလဲနေခြင်း (Dynamic Pod IP Problem)](#၁-ပြဿနာ---pod-ip-များ-အမြဲတမ်း-ပြောင်းလဲနေခြင်း)"
 ---
 

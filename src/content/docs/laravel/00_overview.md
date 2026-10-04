@@ -1,5 +1,5 @@
 ---
-title: "🚀 Laravel Beginner to Master: လုပ်ငန်းခွင်လက်တွေ့သုံး အဆင့်ဆင့် လမ်းညွှန်"
+title: "00. Course Overview"
 description: "1. [၁။ Laravel ဆိုတာဘာလဲနှင့် Request Lifecycle အလုပ်လုပ်ပုံ](#၁-laravel-ဆိုတာဘာလဲနှင့်-request-lifecycle-အလုပ်လုပ်ပုံ)"
 ---
 

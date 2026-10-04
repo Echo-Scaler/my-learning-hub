@@ -1,5 +1,5 @@
 ---
-title: "☸️ သင်ခန်းစာ (၁၁) - Kubernetes Architecture နှင့် Cluster စတင်တပ်ဆင်ခြင်း"
+title: "11. K8s Architecture And Setup"
 description: "1. [Kubernetes Architecture အလုပ်လုပ်ပုံ Diagram](#၁-kubernetes-architecture-အလုပ်လုပ်ပုံ-diagram)"
 ---
 

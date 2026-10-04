@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၃) - CRUD Operations နှင့် SQL Essentials"
+title: "03. CRUD and SQL Essentials"
 description: "1. [SQL Commands အမျိုးအစား ၅ မျိုး (DDL, DML, DQL, DCL, TCL)](#၁-sql-commands-အမျိုးအစား-၅-မျိုး)"
 ---
 

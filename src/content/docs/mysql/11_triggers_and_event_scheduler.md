@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၁၁) - Triggers နှင့် MySQL Event Scheduler"
+title: "11. Triggers and Event Scheduler"
 description: "1. [Database Trigger ဆိုတာဘာလဲ? (မီးလှန့်ခေါင်းလောင်း သဘောတရား)](#၁-database-trigger-ဆိုတာဘာလဲ)"
 ---
 

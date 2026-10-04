@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Search & Filter (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ Search & Filter (ကုန်ပစ္စည်း ရှာဖွေခြင်း၊ စစ်ထုတ်ခြင်းနှင့် အစီအစဉ်ချခြင်း) ဆိုင်ရာ Client Requirements များနှင့် Doctrine QueryB"
 ---
 

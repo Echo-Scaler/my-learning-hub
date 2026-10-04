@@ -1,5 +1,5 @@
 ---
-title: "02 - Transactional Emails (အဓိက အီးမေးလ် ၆ မျိုး)"
+title: "02. Transactional Emails"
 description: "> Client Overview:"
 ---
 

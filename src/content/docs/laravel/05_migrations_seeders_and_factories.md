@@ -1,5 +1,5 @@
 ---
-title: "🗄️ သင်ခန်းစာ (၅) - Database Migrations, Seeders နှင့် Factories"
+title: "05. Migrations and Seeders"
 description: "1. [Database Migration ဆိုတာဘာလဲ? ဘာကြောင့် သုံးရသလဲ?](#၁-database-migration-ဆိုတာဘာလဲ)"
 ---
 

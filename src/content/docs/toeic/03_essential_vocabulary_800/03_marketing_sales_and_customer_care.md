@@ -1,5 +1,5 @@
 ---
-title: "Essential Vocabulary 800+: Marketing, Sales & Customer Care"
+title: "03. Marketing Sales And Customer Care"
 description: "TOEIC စာမေးပွဲတွင် စျေးကွက် မဟာဗျူဟာများ၊ ကြော်ငြာ ကမ်ပိန်းများ၊ ဖောက်သည် တုံ့ပြန်ချက် စစ်တမ်းများနှင့် ကုန်ပစ္စည်း အာမခံဆိုင်ရာ စာရွက်စာတမ်းများသည် အလွန်အဖြစ်မ"
 ---
 

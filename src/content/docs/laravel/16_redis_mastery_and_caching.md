@@ -1,5 +1,5 @@
 ---
-title: "⚡ သင်ခန်းစာ (၁၆) - Redis Mastery နှင့် High-Performance Caching"
+title: "16. Redis Mastery and Caching"
 description: "1. [Redis ဆိုတာဘာလဲ? ဘာကြောင့် သုံးရသလဲ?](#၁-redis-ဆိုတာဘာလဲ-ဘာကြောင့်-သုံးရသလဲ)"
 ---
 

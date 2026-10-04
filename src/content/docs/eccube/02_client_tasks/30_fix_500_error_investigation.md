@@ -1,5 +1,5 @@
 ---
-title: "Task 30: 既存機能で500エラーが発生するので修正してください (500 Error Investigation & Bug Fixing)"
+title: "30. Fix 500 Error Investigation"
 description: "> 「本番環境（またはステージング環境）において、特定の商品ページや購入フロー、管理画面で『システムエラーが発生しました（HTTP 500 Internal Server Error）』が発生し、サイトが停止しています。早急にログ（site.log / error.log）を調査し、原因を特定して恒久対応（修正）を行っ"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "📧 သင်ခန်းစာ (၁၅) - Advanced Mail System နှင့် Multi-Channel Notifications"
+title: "15. Mail and Notifications"
 description: "1. [လုပ်ငန်းခွင်သုံး Mail Drivers နှင့် SMTP Configuration](#၁-လုပ်ငန်းခွင်သုံး-mail-drivers-နှင့်-smtp-configuration)"
 ---
 

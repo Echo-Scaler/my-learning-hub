@@ -1,5 +1,5 @@
 ---
-title: "01 - Customer Authentication & Authorization (လုံခြုံရေးနှင့် ခွင့်ပြုချက် စနစ်)"
+title: "01. Authentication And Authorization"
 description: "> Technical & Client Requirement Overview:"
 ---
 

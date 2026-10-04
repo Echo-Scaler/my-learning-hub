@@ -1,5 +1,5 @@
 ---
-title: "03 - Campaign Banners & Marketing (ကမ်ပိန်း Banner များနှင့် စျေးကွက်မြှင့်တင်ရေး)"
+title: "03. Campaign Banners And Marketing"
 description: "> Client Requirements:"
 ---
 

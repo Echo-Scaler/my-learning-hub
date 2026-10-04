@@ -1,5 +1,5 @@
 ---
-title: "Task 26: Ajaxでお気に入り登録できるようにしてください (Ajax Favorite Toggle Without Page Reload)"
+title: "26. Ajax Favorite Toggle"
 description: "> 「商品一覧や詳細ページでお気に入り（ハートマーク）をクリックした際、画面全体が再読み込み（リロード）されてスクロール位置が戻ってしまうのを防ぎたいです。画面遷移なしでAjax（非同期通信）にてお気に入りの登録・解除をトグル切り替えし、アイコンとカウント数を即座に更新してください。」"
 ---
 

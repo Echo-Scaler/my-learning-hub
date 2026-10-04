@@ -1,5 +1,5 @@
 ---
-title: "Task 36: 購入履歴に基づくおすすめレコメンドエンジン (Purchase History Recommendation Engine)"
+title: "36. Purchase History Recommendation"
 description: "> 「トップページやマイページにおいて、お客様の過去の『購入履歴』を自動分析し、『この商品を購入した人はこちらの商品も購入しています（併せ買いレコメンド）』や『あなたへのおすすめ商品』をレコメンドエンジンとして自動算出してフロントエンドに表示してください。」"
 ---
 

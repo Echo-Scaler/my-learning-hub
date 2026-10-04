@@ -1,5 +1,5 @@
 ---
-title: "06 - Product Descriptions (ကုန်ပစ္စည်း ဖော်ပြချက်များ စီမံခြင်း)"
+title: "06. Product Descriptions"
 description: "> Client Requirement: ကုန်ပစ္စည်း အချက်အလက်တွေကို စာမျက်နှာနေရာပေါ်မူတည်ပြီး ရှင်းလင်းချက် အတို (List Summary) နှင့် အသေးစိတ်ရှင်းလင်းချက် (Detailed Rich Text"
 ---
 

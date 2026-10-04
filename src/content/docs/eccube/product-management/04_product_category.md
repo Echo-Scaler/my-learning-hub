@@ -1,5 +1,5 @@
 ---
-title: "04 - Product Category Management (ကုန်ပစ္စည်း Category စီမံခြင်း)"
+title: "04. Product Category"
 description: "> Client Requirement: ဆိုင်မှာ ရောင်းချတဲ့ ကုန်ပစ္စည်းတွေကို အုပ်စုလိုက် အမျိုးအစားခွဲ (ဥပမာ- Mens ➔ T-Shirts, Womens ➔ Skirts) သတ်မှတ်နိုင်ရမည်။ Category တွေက"
 ---
 

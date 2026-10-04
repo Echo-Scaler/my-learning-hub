@@ -1,5 +1,5 @@
 ---
-title: "04 - Case Study:「価格に範囲がある場合の表示についても商品一覧と合わせるようにしてください。」"
+title: "04. Price Range Case Study"
 description: "> Client Requirement (လက်တွေ့ လုပ်ငန်းခွင် တောင်းဆိုချက်):"
 ---
 

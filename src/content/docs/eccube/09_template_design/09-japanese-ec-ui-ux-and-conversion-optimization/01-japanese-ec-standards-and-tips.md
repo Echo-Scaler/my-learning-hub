@@ -1,5 +1,5 @@
 ---
-title: "Module 09: Japanese EC UI/UX Standards & Conversion Optimization (ဂျပန် EC ဒီဇိုင်း စံချိန်စံညွှန်းများနှင့် CRO)"
+title: "01. Japanese Ec Standards And Tips"
 description: "ဂျပန်နိုင်ငံရှိ E-Commerce စားသုံးသူများသည် အခြားနိုင်ငံများနှင့် မတူဘဲ ယုံကြည်စိတ်ချရမှု (安心感・信頼感) နှင့် တိကျပြည့်စုံသော အချက်အလက် (情報密度) ကို အလွန်အလေးထားကြပါသ"
 ---
 

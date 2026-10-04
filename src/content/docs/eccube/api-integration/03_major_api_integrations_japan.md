@@ -1,5 +1,5 @@
 ---
-title: "03. Major Japanese API Integrations (မြန်မာဘာသာ)"
+title: "03. Major Api Integrations Japan"
 description: "ဂျပန်နိုင်ငံ E-Commerce လုပ်ငန်းလောကတွင် EC-CUBE နှင့် ချိတ်ဆက်အသုံးပြုမှု အများဆုံးဖြစ်သော ပြင်ပ API များနှင့် ၎င်းတို့၏ အဓိက လုပ်ဆောင်ချက်များ ဖြစ်ပါသည်။"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၉) - Modern ES6+ မှ ESNext အထိ ခေတ်မီ Features များ"
+title: "09. Modern ES6 to ESNext"
 description: "1. [ES Modules နှင့် Tree-Shaking စည်းမျဉ်းများ](#၁-es-modules-နှင့်-tree-shaking)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Module 07 - အခန်း ၂: လက်တွေ့ Top Announcement Banner Plugin တည်ဆောက်ခြင်း (Hands-on Tutorial)"
+title: "02. Hands On Banner Plugin"
 description: "ဤလက်တွေ့ခန်းတွင် စတိုးဆိုင်၏ ထိပ်ဆုံးတွင် အရေးကြီးကြေညာချက် စာသား (ဥပမာ: အခမဲ့ ပို့ဆောင်ပေးနေပါသည်, ရုံးပိတ်ရက် ကြေညာချက်) ကို Admin မှ စိတ်ကြိုက် ပြင်ဆင်ပြ"
 ---
 

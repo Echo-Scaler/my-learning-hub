@@ -1,9 +1,9 @@
 ---
-title: Learning Hub
+title: "Learning Hub"
 description: Full-Stack Engineering, Cloud DevOps, EC-CUBE E-Commerce & TOEIC Mastery Hub
 template: splash
 hero:
-  tagline: Junior မှ 4+ Years Senior Engineer အဆင့်ထိ ထဲထဲဝင်ဝင် နားလည်စေမည့် All-in-One Learning Hub
+  tagline: All-in-One Learning Hub
   actions:
     - text: 🐘 စတင်လေ့လာရန် (PHP)
       link: /php/01_variables/

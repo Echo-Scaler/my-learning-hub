@@ -1,5 +1,5 @@
 ---
-title: "🏗️ PHP လုပ်ငန်းခွင်သုံး Design Patterns & Enterprise Structures"
+title: "13. Design Patterns"
 description: "လုပ်ငန်းခွင်ရှိ Enterprise Project ကြီးများ (ဥပမာ- Symfony, EC-CUBE, Laravel) ကို လေ့လာသည့်အခါ ရိုးရိုး PHP သာမကဘဲ ကမ္ဘာ့စံချိန်မီ Software Design Patterns များ"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Verb Tense, Voice & Subject-Verb Agreement (ကဏ္ဍအလိုက် စာမေးပွဲသုံး ကြိယာသဒ္ဒါပုံစံများ)"
+title: "02. Verb Tense Voice Agreement"
 description: "TOEIC မေးခွန်းများတွင် ကြိယာ (Verb) နှင့် ပတ်သက်သော မေးခွန်းများကို ဖြေဆိုရာတွင် အောက်ပါ အဆင့် ၃ ဆင့် (3-Step Rule) အတိုင်း အစဉ်လိုက် စစ်ဆေးရပါမည်-"
 ---
 

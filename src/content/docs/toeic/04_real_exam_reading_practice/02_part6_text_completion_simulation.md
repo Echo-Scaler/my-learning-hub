@@ -1,5 +1,5 @@
 ---
-title: "Real Exam Simulation: Part 6 — Text Completion (Questions 131–146)"
+title: "02. Part6 Text Completion Simulation"
 description: "Directions: Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Four answer choices for each question are given below the"
 ---
 

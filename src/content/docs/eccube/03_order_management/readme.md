@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Order Management (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ Order Management (အော်ဒါ စီမံခန့်ခွဲမှုစနစ်) ဆိုင်ရာ Client Requirements များနှင့် Order Lifecycle တစ်ခုလုံးကို အခြေခံမှစ၍ အသေးစိ"
 ---
 

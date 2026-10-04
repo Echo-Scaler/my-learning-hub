@@ -1,5 +1,5 @@
 ---
-title: "02. SQL Injection & Database Safety (SQLインジェクション対策)"
+title: "02. Sql Injection And Database Safety"
 description: "Hacker များက Database ကို ဖောက်ထွင်း၍ အသုံးပြုသူများ၏ ကိုယ်ရေးအချက်အလက်များကို ခိုးယူခြင်း သို့မဟုတ် ဒေတာများ ဖျက်ဆီးခြင်း ပြုလုပ်နိုင်သော SQL Injection (SQLi)"
 ---
 

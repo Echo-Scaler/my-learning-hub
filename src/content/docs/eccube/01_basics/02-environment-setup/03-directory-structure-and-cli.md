@@ -1,5 +1,5 @@
 ---
-title: "Module 02 - အခန်း ၃: Directory Structure နှင့် အသုံးဝင်သော CLI Commands များ"
+title: "03. Directory Structure And Cli"
 description: "EC-CUBE 4.x တွင် Source Code များ မည်သည့်နေရာတွင် ရှိသည်၊ မည်သည့်နေရာတွင် Custom Code များ ရေးသားရမည်၊ မည်သည့်နေရာကို လုံးဝ မပြင်ရ (Never Modify) စသည်တို့ကို သေ"
 ---
 

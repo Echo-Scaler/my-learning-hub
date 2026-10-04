@@ -1,5 +1,5 @@
 ---
-title: "01 - Plugin Development (Plugin တည်ဆောက်နည်း)"
+title: "01. Plugin Development"
 description: "> အဆင့်: Intermediate | EC-Cube Version: 4.2+"
 ---
 

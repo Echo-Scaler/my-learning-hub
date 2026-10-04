@@ -1,5 +1,5 @@
 ---
-title: "Module 02 - အခန်း ၁: Docker ဖြင့် Local Development Environment တည်ဆောက်ခြင်း"
+title: "01. Docker Setup"
 description: "EC-CUBE 4.x ကို Local စက်တွင် အလွယ်ကူဆုံးနှင့် အမှားအယွင်း အကင်းဆုံး စမ်းသပ်လေ့လာနိုင်ရန်အတွက် Docker & Docker Compose ကို အသုံးပြုခြင်းသည် အကောင်းဆုံးနည်းလမ်းဖ"
 ---
 

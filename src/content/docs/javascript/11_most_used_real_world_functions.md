@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၁၁) - လုပ်ငန်းခွင်သုံး လက်တွေ့ အသုံးအများဆုံး Utility Functions"
+title: "11. Real-World Helper Functions"
 description: "1. [Advanced Debounce (Leading & Trailing Edge Options)](#၁-advanced-debounce)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "🧭 သင်ခန်းစာ (၃) - Routing နှင့် Controller စနစ် (HTTP Request စီမံခန့်ခွဲမှု)"
+title: "03. Routing and Controllers"
 description: "1. [Routing ဆိုတာဘာလဲ? ဘာကြောင့် သုံးရသလဲ? အားသာချက်များ](#၁-routing-ဆိုတာဘာလဲ)"
 ---
 

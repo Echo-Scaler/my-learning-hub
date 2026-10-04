@@ -1,5 +1,5 @@
 ---
-title: "🛡️⚡ သင်ခန်းစာ (၁၉) - Laravel Security & High-Performance Mastery"
+title: "19. Security and Performance Mastery"
 description: "1. [အပိုင်း (၁): Laravel လုံခြုံရေး (Security Checklist & Must-Care Features)](#အပိုင်း-၁-laravel-လုံခြုံရေး-security-checklist--must-care-features)"
 ---
 

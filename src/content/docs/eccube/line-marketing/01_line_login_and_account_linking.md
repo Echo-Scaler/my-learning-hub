@@ -1,5 +1,5 @@
 ---
-title: "01. LINE Login & Account Linking (LINEログイン・ID連携)"
+title: "01. Line Login And Account Linking"
 description: "EC-CUBE သို့ ဈေးဝယ်သူများ အလွယ်တကူ ၁ ချက်နှိပ်ရုံဖြင့် Login ဝင်ရောက်နိုင်စေရန်နှင့် အကောင့်ချိတ်ဆက်နိုင်စေရန် LINE Login v2.1 (OAuth 2.0) စနစ် ထည့်သွင်းတည်ဆောက"
 ---
 

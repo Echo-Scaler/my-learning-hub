@@ -1,5 +1,5 @@
 ---
-title: "Module 05 (Part 1): Core Pages Deep-Dive - Top & Product Pages (ပင်မနှင့် ကုန်ပစ္စည်း စာမျက်နှာများ)"
+title: "01. Top And Product Pages"
 description: "Top Page (Homepage) သည် ဝက်ဘ်ဆိုက်သို့ လာရောက်လည်ပတ်သူများ ပထမဆုံး မြင်တွေ့ရသော မျက်နှာစာ ဖြစ်ပါသည်။"
 ---
 

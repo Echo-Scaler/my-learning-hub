@@ -1,5 +1,5 @@
 ---
-title: "03 - Delete Product (ကုန်ပစ္စည်း ဖျက်ခြင်း)"
+title: "03. Delete Product"
 description: "> Client Requirement: မရောင်းချတော့သည့် ကုန်ပစ္စည်းများကို Admin Dashboard မှ ဖျက်ပစ်နိုင်ရမည်။ သို့သော် ယခင် ဝယ်ယူထားဖူးသော Order History များနှင့် စာရင်းဇယား"
 ---
 

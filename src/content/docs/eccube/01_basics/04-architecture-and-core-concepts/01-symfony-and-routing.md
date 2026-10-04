@@ -1,5 +1,5 @@
 ---
-title: "Module 04 - အခန်း ၁: Symfony Framework, Routing နှင့် Controllers"
+title: "01. Symfony And Routing"
 description: "EC-CUBE 4.x သည် ကမ္ဘာကျော် PHP Enterprise Framework ဖြစ်သော Symfony ပေါ်တွင် အခြေခံထားပါသည်။ ထို့ကြောင့် EC-CUBE တွင် Backend Logic ရေးသားရန်အတွက် Symfony ၏ Rou"
 ---
 

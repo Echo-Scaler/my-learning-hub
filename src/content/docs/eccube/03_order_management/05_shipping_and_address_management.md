@@ -1,5 +1,5 @@
 ---
-title: "05 - Shipping Status & Address Management (ပို့ဆောင်ရေး အခြေအနေနှင့် လိပ်စာ ပြင်ဆင်ခြင်း)"
+title: "05. Shipping And Address Management"
 description: "> Client Requirements:"
 ---
 

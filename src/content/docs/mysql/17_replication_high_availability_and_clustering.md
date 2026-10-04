@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၁၇) - MySQL Replication၊ High Availability နှင့် Clustering"
+title: "17. Replication and High Availability"
 description: "1. [Replication ဆိုတာဘာလဲ? ဘာကြောင့် Single Database Server မသုံးသင့်သလဲ?](#၁-replication-ဆိုတာဘာလဲ)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Task 33: 外部在庫システムとEC-CUBEの双方向在庫連携 (External Inventory Sync, Webhook & Retry)"
+title: "33. External Inventory Sync Webhook"
 description: "> 「実店舗・基幹ERP/WMSとEC-CUBEの在庫をリアルタイムかつ安定して双方向連携してください。外部側で在庫変動があった際はWebhookを受信して即座にEC側の在庫を更新し、逆にEC側で注文が入った際も外部APIへ通知してください。ネットワーク障害やタイムアウトに備えて、自動リトライ（Retry）、エラーログ"
 ---
 

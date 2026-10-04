@@ -1,5 +1,5 @@
 ---
-title: "03 - Admin Auth, Roles & Permissions (အုပ်ချုပ်သူ အထောက်အထားနှင့် လုပ်ပိုင်ခွင့် အဆင့်ဆင့်)"
+title: "03. Admin Auth Roles And Permissions"
 description: "> Client Requirements:"
 ---
 

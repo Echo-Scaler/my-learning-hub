@@ -1,5 +1,5 @@
 ---
-title: "07. Favorite CSV Export & CSV Settings (お気に入りCSV出力と設定)"
+title: "07. Favorite Csv Export And Settings"
 description: "EC-CUBE ၏ Standard CSV Engine ကို အသုံးချ၍ CSV Type အသစ်တစ်ခု ဖန်တီးခြင်း၊ Admin ရှိ CSV 設定 (CSV Settings) တွင် စိတ်ကြိုက် Column များ ထိန်းချုပ်နိုင်အောင် ချိတ"
 ---
 

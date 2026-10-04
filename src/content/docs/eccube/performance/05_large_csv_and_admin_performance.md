@@ -1,5 +1,5 @@
 ---
-title: "05. Large CSV & Admin Performance (大容量CSVと管理画面の高速化)"
+title: "05. Large Csv And Admin Performance"
 description: "အော်ဒါအရေအတွက် သို့မဟုတ် ကုန်ပစ္စည်းအရေအတွက် သိန်းနှင့်ချီရှိသော စတိုးကြီးများတွင် CSV ဒေါင်းလုဒ်ဆွဲချိန်တွင် Memory Limit (メモリ枯渇 500 Error) တက်ခြင်းနှင့် Admin"
 ---
 

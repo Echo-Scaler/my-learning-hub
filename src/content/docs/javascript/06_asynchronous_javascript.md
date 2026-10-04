@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၆) - Asynchronous JavaScript၊ Promises နှင့် Event Loop"
+title: "06. Asynchronous JavaScript"
 description: "1. [Synchronous vs Asynchronous Programming မိတ်ဆက်](#၁-synchronous-vs-asynchronous)"
 ---
 

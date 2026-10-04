@@ -1,5 +1,5 @@
 ---
-title: "🏗️ OOP နှင့် Object ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးတာလဲ?"
+title: "04. OOP and Objects"
 description: "OOP (Object-Oriented Programming) ဆိုသည်မှာ ဆော့ဖ်ဝဲလ်ကုဒ်များကို လက်တွေ့ပြင်ပလောကရှိ အရာဝတ္ထုများ (Real-world Objects) ၏ သဘောသဘာဝအတိုင်း ပုံတူကူးယူ၍ စနစ်တကျ ဖွ"
 ---
 

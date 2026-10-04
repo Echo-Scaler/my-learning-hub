@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Product Management (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ Product Management (ကုန်ပစ္စည်း စီမံခန့်ခွဲမှုစနစ်) ဆိုင်ရာ Client Requirements များကို အခြေခံမှစ၍ အသေးစိတ် ရှင်းလင်းထားသော လေ့လာ"
 ---
 

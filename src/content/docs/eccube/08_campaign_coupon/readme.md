@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Campaign & Coupon (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ Campaign & Coupon (ပရိုမိုးရှင်း ကမ်ပိန်း၊ ကူပွန်စနစ်နှင့် လျှော့စျေး စီမံခန့်ခွဲမှု) ဆိုင်ရာ Client Requirements များနှင့် Busin"
 ---
 

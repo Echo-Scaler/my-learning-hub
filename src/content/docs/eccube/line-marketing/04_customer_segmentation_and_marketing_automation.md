@@ -1,5 +1,5 @@
 ---
-title: "04. Customer Segmentation & Marketing Automation (MA・ステップ配信)"
+title: "04. Customer Segmentation And Marketing Automation"
 description: "LINE စာတိုများကို လူတိုင်းထံသို့ စည်းမဲ့ကမ်းမဲ့ အမြဲတမ်း ပို့နေပါက Block Rate (ブロック率 - ဖောက်သည်များက Account ကို Block ပစ်ခြင်း) အလွန်မြင့်မားသွားပြီး LINE Mess"
 ---
 

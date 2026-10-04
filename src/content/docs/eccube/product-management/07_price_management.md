@@ -1,5 +1,5 @@
 ---
-title: "07 - Price Management (စျေးနှုန်း ပြောင်းလဲခြင်းနှင့် ပုံမှန်စျေး/ရောင်းစျေး)"
+title: "07. Price Management"
 description: "> Client Requirements:"
 ---
 

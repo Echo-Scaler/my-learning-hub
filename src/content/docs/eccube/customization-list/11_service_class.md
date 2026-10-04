@@ -1,5 +1,5 @@
 ---
-title: "11 - Service Class တည်ဆောက်နည်း"
+title: "11. Service Class"
 description: "> အဆင့်: Intermediate | EC-Cube Version: 4.2+"
 ---
 

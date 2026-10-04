@@ -1,5 +1,5 @@
 ---
-title: "03 - Sorting & Pagination (အစီအစဉ် ချထားခြင်းနှင့် စာမျက်နှာ ခွဲခြင်း)"
+title: "03. Sorting And Pagination"
 description: "> Client Requirements:"
 ---
 

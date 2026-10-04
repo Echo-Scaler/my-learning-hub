@@ -1,5 +1,5 @@
 ---
-title: "Task 15: お気に入り管理画面を作成してください (Favorite / Wishlist Admin Screen)"
+title: "15. Favorite Admin Screen"
 description: "> 「標準のEC-CUBEにはお気に入りの管理画面が存在しないため、管理画面に『お気に入り集計・分析（Favorite Management）』ページを新設し、どのお気に入りが何人に登録されているかランキング形式で一覧表示・分析できるようにしてください。」"
 ---
 

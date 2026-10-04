@@ -1,5 +1,5 @@
 ---
-title: "⏳ သင်ခန်းစာ (၁၁) - Queues, Jobs, Events နှင့် Mail Notifications"
+title: "11. Queues, Jobs and Mail"
 description: "1. [Synchronous vs Asynchronous Processing ကွာခြားချက် (ဘာကြောင့် သုံးရသလဲ?)](#၁-synchronous-vs-asynchronous-processing)"
 ---
 

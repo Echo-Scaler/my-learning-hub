@@ -1,5 +1,5 @@
 ---
-title: "🚢 Advanced Docker, Kubernetes & Production Engineering (မြန်မာဘာသာ)"
+title: "Overview"
 description: "> လုပ်ငန်းခွင်အစစ်အမှန် (Real-World Production Process) တွင် အသုံးပြုသော DevOps, Advanced Docker, Kubernetes (K8s) နှင့် GitOps CI/CD စနစ်များကို အဆင့်ဆင့် အသေး"
 ---
 

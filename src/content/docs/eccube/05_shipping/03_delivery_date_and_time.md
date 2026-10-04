@@ -1,5 +1,5 @@
 ---
-title: "03 - Delivery Date & Time Slot Management (အရောက်ပို့ရက်နှင့် အချိန်ပိုင်း သတ်မှတ်ခြင်း)"
+title: "03. Delivery Date And Time"
 description: "> Client Requirements:"
 ---
 

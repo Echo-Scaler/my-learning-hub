@@ -1,5 +1,5 @@
 ---
-title: "🚀 အခန်း (၃) - Kubernetes Workloads: Deployments & StatefulSets"
+title: "03. K8s Workloads Deployments And Statefulsets"
 description: "အကယ်၍ သင်သည် Pod တစ်ခုတည်းကို Create လုပ်ထားပါက-"
 ---
 

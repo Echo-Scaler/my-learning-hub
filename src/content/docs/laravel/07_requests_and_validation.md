@@ -1,5 +1,5 @@
 ---
-title: "🛡️ သင်ခန်းစာ (၇) - Request Data ဖမ်းယူခြင်းနှင့် Form Request Validation"
+title: "07. Requests and Validation"
 description: "1. [Request Object ဆိုတာဘာလဲ? ဘာကြောင့် သုံးရသလဲ?](#၁-request-object-ဆိုတာဘာလဲ)"
 ---
 

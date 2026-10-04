@@ -1,5 +1,5 @@
 ---
-title: "TOEIC 800+ Real Exam Vocabulary: High-Frequency Adjectives & Adverbs (အဆုံးအဖြတ် နာမဝိသေသနနှင့် ကြိယာဝိသေသနများ)"
+title: "02. High Frequency 800 Adjectives Adverbs"
 description: "TOEIC Part 5 တွင် Adjective နှင့် Adverb မေးခွန်းများသည် အဓိပ္ပာယ်သက်သက် မဟုတ်ဘဲ နောက်တွင် လိုက်သော နာမ် (Noun)၊ ရှေ့တွင်ရှိသော ကြိယာ (Verb) သို့မဟုတ် ကာလအခြေအန"
 ---
 

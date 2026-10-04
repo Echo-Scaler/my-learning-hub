@@ -1,5 +1,5 @@
 ---
-title: "Task 13: 管理画面に検索条件を追加してください (Admin Search Condition Extension)"
+title: "13. Admin Search Condition"
 description: "> 「管理画面の商品マスター（商品一覧検索）画面において、既存の検索条件（商品名、カテゴリ等）に加えて『在庫切れ商品のみ（在庫数0）』や『特定タグ（例: 限定品）』で絞り込める検索条件を追加してください。」"
 ---
 

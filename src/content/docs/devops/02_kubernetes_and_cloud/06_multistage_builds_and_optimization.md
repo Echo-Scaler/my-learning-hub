@@ -1,5 +1,5 @@
 ---
-title: "🐳 သင်ခန်းစာ (၆) - Multi-Stage Builds နှင့် Image Size လျှော့ချခြင်း"
+title: "06. Multistage Builds And Optimization"
 description: "1. [ကြီးမားလွန်းသော Docker Images များ၏ ဆိုးကျိုး (The Bloated Image Problem)](#၁-ကြီးမားလွန်းသော-docker-images-များ၏-ဆိုးကျိုး)"
 ---
 

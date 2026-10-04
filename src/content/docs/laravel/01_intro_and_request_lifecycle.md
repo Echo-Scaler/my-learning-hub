@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၁) - Laravel ဆိုတာဘာလဲနှင့် Request Lifecycle အလုပ်လုပ်ပုံ"
+title: "01. Request Lifecycle"
 description: "1. [Laravel မိတ်ဆက် (ဒါက ဘာလဲ? ဘာကြောင့် သုံးရသလဲ? အားသာချက်များ)](#၁-laravel-မိတ်ဆက်)"
 ---
 

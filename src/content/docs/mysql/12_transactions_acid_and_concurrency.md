@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၁၂) - ACID Transactions, Concurrency နှင့် Deadlocks"
+title: "12. Transactions, ACID and Concurrency"
 description: "1. [Transaction ဆိုတာဘာလဲ? (ဘဏ်ငွေလွှဲပြဿနာ ဥပမာ)](#၁-transaction-ဆိုတာဘာလဲ)"
 ---
 

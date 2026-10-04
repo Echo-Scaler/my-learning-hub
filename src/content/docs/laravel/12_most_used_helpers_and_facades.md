@@ -1,5 +1,5 @@
 ---
-title: "🛠️ သင်ခန်းစာ (၁၂) - လုပ်ငန်းခွင်သုံး Built-in Helpers, Collections နှင့် Facades"
+title: "12. Helpers and Facades"
 description: "1. [Facades နှင့် Helper Functions သဘောတရား (ဘာကြောင့် သုံးရသလဲ?)](#၁-facades-နှင့်-helper-functions-သဘောတရား)"
 ---
 

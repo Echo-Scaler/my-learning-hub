@@ -1,5 +1,5 @@
 ---
-title: "10 - CSV Import/Export Customize လုပ်နည်း"
+title: "10. Csv Import Export"
 description: "> အဆင့်: Intermediate | EC-Cube Version: 4.2+"
 ---
 

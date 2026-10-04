@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE 41 Top Client Tasks & Enterprise Customization Master Guide (မြန်မာဘာသာ)"
+title: "Overview"
 description: "ဂျပန် EC-CUBE Real-world & Enterprise Project များတွင် Client (ဆိုင်ရှင် / ကုမ္ပဏီများ) ထံမှ လက်တွေ့ အများဆုံး တောင်းဆိုလေ့ရှိသော Task ၄၁ ခု (Forty-One Practica"
 ---
 

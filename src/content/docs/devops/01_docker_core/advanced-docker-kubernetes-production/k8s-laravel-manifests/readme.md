@@ -1,5 +1,5 @@
 ---
-title: "☸️ Production Kubernetes Deployment Guide (Manifests အသုံးပြုနည်း)"
+title: "Overview"
 description: "ဤ Folder ထဲရှိ YAML ဖိုင်များသည် တကယ့် Cloud Kubernetes Cluster (AWS EKS, Google Cloud GKE, DigitalOcean K8s သို့မဟုတ် Local Minikube / K3s) ပေါ်တွင် အဆင်သင့် D"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Task 19: 発送時に外部APIへ注文情報を送信してください (Shipping External API Integration)"
+title: "19. Shipping External Api"
 description: "> 「管理画面で注文ステータスを『発送済み』に変更した瞬間、外部の倉庫管理システム（WMS / Next Engine / Logless 等）や運送会社APIに対し、注文番号、配送先住所、商品コード、数量、伝票番号をJSON形式で自動連携（Webhook送信）してください。」"
 ---
 

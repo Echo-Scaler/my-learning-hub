@@ -1,5 +1,5 @@
 ---
-title: "📊 သင်ခန်းစာ (၆) - Eloquent ORM နှင့် Relationships (ဒေတာဘေ့စ် ကျွမ်းကျင်မှု)"
+title: "06. Eloquent ORM and Relationships"
 description: "1. [Eloquent ORM ဆိုတာဘာလဲ? ဘာကြောင့် သုံးရသလဲ?](#၁-eloquent-orm-ဆိုတာဘာလဲ)"
 ---
 

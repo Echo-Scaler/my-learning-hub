@@ -1,5 +1,5 @@
 ---
-title: "Task 06: 商品一覧に並び替え機能を追加してください (Product Sorting: Price/New/Popularity)"
+title: "06. Product Sorting"
 description: "> 「商品一覧の並び替え（ソート）セレクトボックスに、既存の『価格順』『新着順』に加えて『人気順（販売個数順 / 売れ筋順）』や『おすすめ順』を追加してください。」"
 ---
 

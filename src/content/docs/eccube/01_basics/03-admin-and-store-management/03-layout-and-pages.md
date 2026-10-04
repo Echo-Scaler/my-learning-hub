@@ -1,5 +1,5 @@
 ---
-title: "Module 03 - အခန်း ၃: Layout, Block နှင့် Page များ စီမံခန့်ခွဲမှု (デザイン管理)"
+title: "03. Layout And Pages"
 description: "EC-CUBE တွင် Frontend UI ဒီဇိုင်းနှင့် စာမျက်နှာတည်ဆောက်ပုံများကို Admin Dashboard ရှိ デザイン管理 (Design Management) မှတစ်ဆင့် Code ရေးစရာမလိုဘဲ လွယ်ကူစွာ စီမံခန့်"
 ---
 

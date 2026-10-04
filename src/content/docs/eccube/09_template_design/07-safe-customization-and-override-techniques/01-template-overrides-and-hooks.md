@@ -1,5 +1,5 @@
 ---
-title: "Module 07: Safe Customization & Override Techniques (လုံခြုံသော Override နှင့် Hook စနစ်များ)"
+title: "01. Template Overrides And Hooks"
 description: "EC-CUBE Development တွင် အရေးအကြီးဆုံးသော စည်းမျဉ်းမှာ Core ဖိုင်များကို ဘယ်တော့မှ တိုက်ရိုက် Edit မလုပ်ရ (Never modify core files directly) ဖြစ်ပါသည်။"
 ---
 

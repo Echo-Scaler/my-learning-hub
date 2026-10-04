@@ -1,5 +1,5 @@
 ---
-title: "Module 11 - အခန်း ၁: Admin Side နှင့် UI Client Side Folder Structure တည်ဆောက်ပုံ စံနှုန်းများ"
+title: "01. Admin And Front Folder Architecture"
 description: "> EC-CUBE 4.x Admin Side (管理画面) vs UI Client Side (フロント画面) Architecture Guide"
 ---
 

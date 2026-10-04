@@ -1,5 +1,5 @@
 ---
-title: "🐳 သင်ခန်းစာ (၂) - လုပ်ငန်းခွင်သုံး မဖြစ်မနေသိထားရမည့် Docker CLI Commands များ"
+title: "02. Docker Cli Essentials"
 description: "1. [Docker CLI Syntax နှင့် အခြေခံသဘောတရား](#၁-docker-cli-syntax-နှင့်-အခြေခံသဘောတရား)"
 ---
 

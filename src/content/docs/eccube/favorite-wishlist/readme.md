@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Favorite / Wishlist (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ Favorite / Wishlist (အကြိုက်ဆုံး ကုန်ပစ္စည်းများ စာရင်း / お気に入り機能) ဆိုင်ရာ Client Requirements များနှင့် လက်တွေ့ အသုံးများဆုံး Re"
 ---
 

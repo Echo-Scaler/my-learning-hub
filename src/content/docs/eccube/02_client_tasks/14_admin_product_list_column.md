@@ -1,5 +1,5 @@
 ---
-title: "Task 14: 管理画面の商品一覧に項目を追加してください (New Column in Admin Product List)"
+title: "14. Admin Product List Column"
 description: "> 「管理画面の商品マスター一覧（検索結果テーブル）に、現在表示されている『商品名』や『価格』に加えて、『メーカー名』と『総販売数（累計売上個数）』の列を新設し、一覧画面からすぐに実績を確認できるようにしてください。」"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "01. API Request Pipeline & Security Architecture (မြန်မာဘာသာ)"
+title: "01. Api Request Pipeline And Security"
 description: "EC-CUBE မှ ပြင်ပစနစ်များသို့ ဒေတာပေးပို့ခြင်း၊ ရယူခြင်းနှင့် လုံခြုံရေးဆိုင်ရာ Authentication စနစ်များ အလုပ်လုပ်ပုံကို အခြေခံမှစ၍ အသေးစိတ် ရှင်းပြချက် ဖြစ်ပါသည်"
 ---
 

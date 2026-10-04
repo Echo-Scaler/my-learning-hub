@@ -1,5 +1,5 @@
 ---
-title: "05 - Carrier Integration & Shipping CSV (ချောပို့ စနစ်များနှင့် CSV ချိတ်ဆက်မှု)"
+title: "05. Carrier Integration And Shipping Csv"
 description: "> Client Requirements:"
 ---
 

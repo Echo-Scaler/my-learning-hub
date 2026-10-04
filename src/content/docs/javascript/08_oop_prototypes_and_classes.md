@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၈) - OOP၊ Prototypes နှင့် ES6 Classes စနစ်"
+title: "08. Prototypes and Classes"
 description: "1. [JavaScript Prototype Chain နှင့် Class များ၏ အတွင်းပိုင်း သဘောတရား](#၁-prototype-chain-အတွင်းပိုင်း)"
 ---
 

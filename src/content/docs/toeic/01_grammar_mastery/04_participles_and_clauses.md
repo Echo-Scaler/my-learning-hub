@@ -1,5 +1,5 @@
 ---
-title: "Participles & Participle Clauses (分詞နှင့် 分詞構文)"
+title: "04. Participles And Clauses"
 description: "Participles (分詞) သည် TOEIC တွင် 700 မှတ်နှင့် 800+ ရမှတ်ကို ပိုင်းခြားပေးသော အရေးကြီးဆုံး သဒ္ဒါအခန်းများထဲမှ တစ်ခုဖြစ်ပါသည်။ နာမ်ကို အထူးပြုသောအခါ V-ing (Presen"
 ---
 

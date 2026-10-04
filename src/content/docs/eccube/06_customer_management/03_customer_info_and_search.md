@@ -1,5 +1,5 @@
 ---
-title: "03 - Customer Info Editing & Customer Search (အချက်အလက် ပြင်ဆင်ခြင်းနှင့် ဖောက်သည် ရှာဖွေခြင်း)"
+title: "03. Customer Info And Search"
 description: "> Client Requirements:"
 ---
 

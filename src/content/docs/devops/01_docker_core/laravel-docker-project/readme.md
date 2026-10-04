@@ -1,5 +1,5 @@
 ---
-title: "🚀 Real-World Laravel Docker Stack"
+title: "Real-World Laravel Docker Stack"
 description: "ဤ Folder သည် Nginx + PHP 8.3 FPM + MySQL 8.0 + Redis + Mailpit တို့ဖြင့် စနစ်တကျ ဖွဲ့စည်းထားသော လက်တွေ့ Multi-Container Application ဖြစ်သည်။"
 ---
 

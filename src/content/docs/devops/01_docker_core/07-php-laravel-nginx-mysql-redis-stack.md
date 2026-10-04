@@ -1,5 +1,5 @@
 ---
-title: "🐘 အခန်း (၇) - PHP, Laravel, Nginx, MySQL & Redis Stack"
+title: "07. Php Laravel Nginx Mysql Redis Stack"
 description: "Official PHP Image တွင် Variant ၃ မျိုး ရှိပါသည်-"
 ---
 

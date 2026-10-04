@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE 4.3 - EventListener အစအဆုံး တည်ဆောက်နည်း၊ စစ်ဆေးနည်းနှင့် သတိထားရမည့် အချက်များ လက်စွဲ"
+title: "How To Create Investigate And Care Event Listener"
 description: "ဤလက်စွဲစာအုပ်သည် EC-CUBE 4.3 တွင် EventListener တစ်ခုကို အစအဆုံး စတင်တည်ဆောက်ပုံ၊ EventArgs $event ၏ အလုပ်လုပ်ပုံ၊ Constructor တွင် လိုအပ်သော Service များကို ချ"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Module 05 - အခန်း ၂: Custom Blocks နှင့် Assets (CSS/JS) စီမံခန့်ခွဲမှု"
+title: "02. Custom Blocks And Assets"
 description: "ဤအခန်းတွင် Dynamic Data (Database မှ ကုန်ပစ္စည်းများ) ကို ဆွဲထုတ်ပြသမည့် Custom Dynamic Block တစ်ခု ရေးသားနည်းနှင့် CSS / JavaScript Asset များ စီမံခန့်ခွဲပုံ က"
 ---
 

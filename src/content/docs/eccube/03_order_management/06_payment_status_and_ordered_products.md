@@ -1,5 +1,5 @@
 ---
-title: "06 - Payment Status & Changing Ordered Products (ငွေပေးချေမှု အခြေအနေနှင့် မှာယူထားသော ပစ္စည်းများ ပြင်ဆင်ခြင်း)"
+title: "06. Payment Status And Ordered Products"
 description: "> Client Requirements:"
 ---
 

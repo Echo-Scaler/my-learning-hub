@@ -1,5 +1,5 @@
 ---
-title: "📖 Docker & Docker Compose Commands Reference Guide (မြန်မာဘာသာ)"
+title: "Docker Commands Reference"
 description: "ဤဖိုင်တွင် Docker CLI နှင့် Docker Compose command တိုင်းကို အောက်ပါ Rule အတိုင်း စနစ်တကျ အသေးစိတ် ရှင်းလင်းပေးထားပါသည်-"
 ---
 

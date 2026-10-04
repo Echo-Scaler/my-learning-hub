@@ -1,5 +1,5 @@
 ---
-title: "03 - External Payment Services & APIs (ပြင်ပ ငွေပေးချေမှု ဝန်ဆောင်မှုများနှင့် API များ)"
+title: "03. External Services And Apis"
 description: "> Client Requirements:"
 ---
 

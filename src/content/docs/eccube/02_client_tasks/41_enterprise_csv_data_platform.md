@@ -1,5 +1,5 @@
 ---
-title: "Task 41: 企業向け大規模データ連携CSVプラットフォーム (Enterprise CSV Import/Export Platform)"
+title: "41. Enterprise Csv Data Platform"
 description: "> 「商品・顧客・注文データを外部の基幹システム（基幹ERP、BIツール、WMS）とCSV経由で安全かつ高速に相互連携できるプラットフォームを構築してください。数十万件の大量データでもサーバーのメモリ不足（Out of Memory）を起こさないストリーミング処理、Shift-JIS / UTF-8の文字コード自動判定"
 ---
 

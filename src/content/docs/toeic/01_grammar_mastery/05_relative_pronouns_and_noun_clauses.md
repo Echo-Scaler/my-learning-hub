@@ -1,5 +1,5 @@
 ---
-title: "Relative Pronouns & Noun Clauses (関係詞・名詞節)"
+title: "05. Relative Pronouns And Noun Clauses"
 description: "TOEIC Part 5 & 6 တွင် Relative Pronouns (ဆက်စပ်နာမ်စားများ) နှင့် Noun Clauses (နာမ်ဝါကျငယ်များ) သည် မျက်စိလည်စေသော အပိုင်းတစ်ခု ဖြစ်ပါသည်။ အဓိက သော့ချက်မှာ ကွ"
 ---
 

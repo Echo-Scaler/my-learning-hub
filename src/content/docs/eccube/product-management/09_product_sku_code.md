@@ -1,5 +1,5 @@
 ---
-title: "09 - Product SKU & Product Code (ကုန်ပစ္စည်း ကုဒ် / SKU စနစ်)"
+title: "09. Product Sku Code"
 description: "> Client Requirement: ကုန်ပစ္စည်းတိုင်းအတွက် သီးသန့် ကုန်ပစ္စည်းကုဒ် (Product Code / SKU) သတ်မှတ်နိုင်ရမည်။ အဆိုပါ ကုဒ်ကို ဂိုဒေါင် စာရင်းကိုင်စနစ် (Warehouse/"
 ---
 

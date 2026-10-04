@@ -1,5 +1,5 @@
 ---
-title: "Module 03 - အခန်း ၁: Admin Overview နှင့် ကုန်ပစ္စည်းစီမံခန့်ခွဲမှု (商品管理)"
+title: "01. Admin Overview And Products"
 description: "EC-CUBE ၏ Admin Dashboard (管理画面) သည် အွန်လိုင်းစတိုး၏ လုပ်ငန်းစဉ်အားလုံးကို ထိန်းချုပ်ရာ နေရာဖြစ်ပါသည်။ ဤအခန်းတွင် Admin Panel ၏ အဓိက အစိတ်အပိုင်းများနှင့် ကုန်"
 ---
 

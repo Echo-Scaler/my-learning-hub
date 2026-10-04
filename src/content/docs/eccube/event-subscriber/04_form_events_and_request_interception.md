@@ -1,5 +1,5 @@
 ---
-title: "04. Form Events & Request Interception (Form ပြင်ဆင်ခြင်းနှင့် Request ကြားဖြတ်ခြင်း)"
+title: "04. Form Events And Request Interception"
 description: "Form မျက်နှာပြင်များတွင် Input အသစ်များ အလိုအလျောက် ထည့်သွင်းခြင်း (Form Events) နှင့် Controller မရောက်မီ Request များကို ကြားဖြတ်စစ်ဆေးခြင်း (Kernel Events) ဖ"
 ---
 

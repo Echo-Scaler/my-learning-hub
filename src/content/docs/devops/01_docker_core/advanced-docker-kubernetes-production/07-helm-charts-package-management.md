@@ -1,5 +1,5 @@
 ---
-title: "⛑️ အခန်း (၇) - Helm Charts (Kubernetes Package Management)"
+title: "07. Helm Charts Package Management"
 description: "Production တွင် Dev, Staging နှင့် Production ပတ်ဝန်းကျင် ၃ ခု ရှိသည် ဆိုပါစို့-"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "🔐 သင်ခန်းစာ (၈) - Middleware နှင့် Authentication / Authorization (လုံခြုံရေးစနစ်)"
+title: "08. Middleware and Authentication"
 description: "1. [Middleware ဆိုတာဘာလဲ? ဘာကြောင့် သုံးရသလဲ? အားသာချက်များ](#၁-middleware-ဆိုတာဘာလဲ)"
 ---
 

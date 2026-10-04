@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Sales & Reports (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ Sales & Reports (အရောင်းစာရင်းဇယားများ၊ အစီရင်ခံစာနှင့် စာရင်းအင်း လေ့လာဆန်းစစ်မှုစနစ်) ဆိုင်ရာ Client Requirements များနှင့် Que"
 ---
 

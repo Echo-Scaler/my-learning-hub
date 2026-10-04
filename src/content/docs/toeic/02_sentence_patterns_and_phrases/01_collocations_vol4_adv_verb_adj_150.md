@@ -1,5 +1,5 @@
 ---
-title: "1,000+ Business Collocations: Volume 4 — Adverb + Verb & Adjective (150 Pairs)"
+title: "01. Collocations Vol4 Adv Verb Adj 150"
 description: "TOEIC Part 5 & 6 တွင် ကြိယာ (Verb) သို့မဟုတ် နာမဝိသေသန (Adjective) ကို အထူးပြုသော Adverb Collocations (ကြိယာဝိသေသန တွဲဖက်မှုများ) သည် မေးခွန်းထဲတွင် -ly ရွေးချယ"
 ---
 

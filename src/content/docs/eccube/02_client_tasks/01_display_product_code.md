@@ -1,5 +1,5 @@
 ---
-title: "Task 01: 商品一覧に商品コードを表示してください (Display Product Code)"
+title: "01. Display Product Code"
 description: "> 「商品一覧画面（Product/list）において、各商品のサムネイルや商品名の下に『商品コード』を表示するようにしてください。規格が複数ある場合は代表コードまたは範囲を表示してください。」"
 ---
 

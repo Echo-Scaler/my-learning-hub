@@ -1,5 +1,5 @@
 ---
-title: "Module 04 - အခန်း ၂: Doctrine ORM, Entities, Repositories နှင့် Migrations"
+title: "02. Doctrine Orm And Entities"
 description: "EC-CUBE 4.x သည် Database နှင့် ချိတ်ဆက်အလုပ်လုပ်ရာတွင် Doctrine ORM (Object-Relational Mapping) ကို အသုံးပြုပါသည်။ Database Table များကို PHP Class (Entity) အဖြ"
 ---
 

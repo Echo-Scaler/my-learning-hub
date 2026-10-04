@@ -1,5 +1,5 @@
 ---
-title: "🛍️ EC-CUBE 4.x Template Development Course for Beginners (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE 4.x (4.2 / 4.3) ၏ Template Architecture, Twig Engine, Layout & Block System, Safe Override Techniques နှင့် Custom Theme Development များကို အစမှအဆုံး လ"
 ---
 

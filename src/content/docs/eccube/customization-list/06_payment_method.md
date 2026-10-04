@@ -1,5 +1,5 @@
 ---
-title: "06 - Payment Method ထည့်သွင်းနည်း"
+title: "06. Payment Method"
 description: "> အဆင့်: Advanced | EC-Cube Version: 4.2+"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "🛡️ အခန်း (၈) - Container Lifecycle, Debugging & Security"
+title: "08. Lifecycle Debugging And Security"
 description: "Container တစ်ခုသည် မွေးဖွားချိန်မှ စတင်ကာ ပျက်စီးသွားချိန်အထိ အောက်ပါ State များကို ဖြတ်သန်းရသည်-"
 ---
 

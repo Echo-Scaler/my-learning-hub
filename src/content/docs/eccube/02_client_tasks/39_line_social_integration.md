@@ -1,5 +1,5 @@
 ---
-title: "Task 39: LINE連携・ソーシャルログインと通知 (LINE Login, ID Linkage & Messaging API)"
+title: "39. Line Social Integration"
 description: "> 「日本市場で最も利用されている『LINE（LINE公式アカウント）』とEC-CUBEを高度連携してください。会員登録・ログイン時に『LINEログイン（1タップ登録）』を可能にし、顧客データにLINE User IDを紐付け（ID連携）してください。また、注文完了時や発送完了時に、LINEのトーク画面へ自動で注文明細"
 ---
 

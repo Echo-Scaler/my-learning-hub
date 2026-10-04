@@ -1,5 +1,5 @@
 ---
-title: "11 - Product Marketing (Ranking, Recommended & New Products)"
+title: "11. Product Marketing"
 description: "> Client Requirements:"
 ---
 

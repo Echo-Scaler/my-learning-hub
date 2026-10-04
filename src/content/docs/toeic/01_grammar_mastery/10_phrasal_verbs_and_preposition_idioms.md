@@ -1,5 +1,5 @@
 ---
-title: "Phrasal Verbs & Preposition Idioms (群動詞・前置詞イディオム)"
+title: "10. Phrasal Verbs And Preposition Idioms"
 description: "TOEIC တွင် ကြိယာတစ်ခုတည်း မဟုတ်ဘဲ Preposition နှင့် တွဲဖက်သုံးစွဲသည့် Phrasal Verbs (စကားစုကြိယာများ) သည် Part 3, 4, 5, 7 တွင် အမြဲမပြတ် ပါဝင်နေပါသည်။ ဤစကားစုမျ"
 ---
 

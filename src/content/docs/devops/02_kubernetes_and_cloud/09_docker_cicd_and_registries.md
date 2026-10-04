@@ -1,5 +1,5 @@
 ---
-title: "🐳 သင်ခန်းစာ (၉) - Docker CI/CD Automation နှင့် Container Registries"
+title: "09. Docker Cicd And Registries"
 description: "1. [Container Registry ဆိုတာဘာလဲ? (Docker Hub, AWS ECR, GHCR)](#၁-container-registry-ဆိုတာဘာလဲ)"
 ---
 

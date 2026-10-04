@@ -1,5 +1,5 @@
 ---
-title: "01. CSRF & XSS Protection (CSRFとXSSの防御策)"
+title: "01. Csrf And Xss Protection"
 description: "ဝဘ်ဆိုက်များတွင် အဖြစ်အများဆုံးနှင့် အန္တရာယ်အရှိဆုံးဖြစ်သော CSRF (Cross-Site Request Forgery) နှင့် XSS (Cross-Site Scripting) တိုက်ခိုက်မှုများကို EC-CUBE/Sym"
 ---
 

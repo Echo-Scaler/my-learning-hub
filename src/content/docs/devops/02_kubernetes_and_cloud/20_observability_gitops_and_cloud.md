@@ -1,5 +1,5 @@
 ---
-title: "☸️ သင်ခန်းစာ (၂၀) - Production Observability၊ GitOps နှင့် Managed Cloud Kubernetes"
+title: "20. Observability Gitops And Cloud"
 description: "1. [Production Observability ၏ မဏ္ဍိုင် ၃ ရပ် (Metrics, Logs, Traces)](#၁-observability-၏-မဏ္ဍိုင်-၃-ရပ်)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "07 - Order CSV Export (အော်ဒါ ဒေတာနှင့် ပို့ဆောင်ရေး CSV ထုတ်ယူခြင်း)"
+title: "07. Order Csv Export"
 description: "> Client Requirements:"
 ---
 

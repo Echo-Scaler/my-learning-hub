@@ -1,5 +1,5 @@
 ---
-title: "🌟 MySQL (DBMS) လုပ်ငန်းခွင်လက်တွေ့သုံး အခြေခံသဘောတရားများနှင့် Real-World Tasks လမ်းညွှန်"
+title: "00. Beginner Core Concepts"
 description: "1. [မိတ်ဆက် - Database နှင့် DBMS အခြေခံ](#၁-မိတ်ဆက်)"
 ---
 

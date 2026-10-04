@@ -1,5 +1,5 @@
 ---
-title: "📁 သင်ခန်းစာ (၂) - Laravel Project တည်ဆောက်ခြင်းနှင့် Directory Structure အသေးစိတ်"
+title: "02. Directory Structure"
 description: "1. [စနစ် လိုအပ်ချက်များနှင့် စတင် Install လုပ်ခြင်း](#၁-စနစ်-လိုအပ်ချက်များနှင့်-စတင်-install-လုပ်ခြင်း)"
 ---
 

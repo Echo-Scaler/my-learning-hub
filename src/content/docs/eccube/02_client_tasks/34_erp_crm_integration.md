@@ -1,5 +1,5 @@
 ---
-title: "Task 34: 基幹システム・CRM連携と顧客対応履歴管理 (ERP/CRM Integration & Customer Support History)"
+title: "34. Erp Crm Integration"
 description: "> 「基幹ERPシステムおよびコールセンターCRMとEC-CUBEを連携してください。コールセンターのオペレーターが電話やメールでお問い合わせを受けた際、顧客管理画面から『過去の注文一覧』『問い合わせ履歴』『電話対応メモ』『顧客属性』を一元的に閲覧でき、対応履歴（対応日時、担当者名、受付チャネル、対応内容、ステータス）"
 ---
 

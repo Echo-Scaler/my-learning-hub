@@ -1,5 +1,5 @@
 ---
-title: "Task 09: 商品CSVに独自項目を追加してください (Custom CSV Field for Products)"
+title: "09. Custom Csv Field"
 description: "> 「商品CSVのダウンロードおよびアップロード項目に、独自に追加した『メーカー名（manufacturername）』や『JANコード』の列を追加して、CSV経由で一括出力・編集できるようにしてください。」"
 ---
 

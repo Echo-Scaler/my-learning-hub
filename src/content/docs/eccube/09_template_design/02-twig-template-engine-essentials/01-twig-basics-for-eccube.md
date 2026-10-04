@@ -1,5 +1,5 @@
 ---
-title: "Module 02: Twig Template Engine Essentials (EC-CUBE အတွက် Twig အခြေခံများ)"
+title: "01. Twig Basics For Eccube"
 description: "Twig သည် Symfony Framework တွင် အသုံးပြုသော ခေတ်မီပြီး မြန်ဆန်လုံခြုံသည့် PHP Template Engine ဖြစ်ပါသည်။ EC-CUBE 4.x တွင် Frontend UI အားလုံးကို Twig ဖြင့် ရေးသ"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "💾 အခန်း (၄) - Storage: Docker Volumes & Bind Mounts"
+title: "04. Storage Volumes And Bind Mounts"
 description: "ယခင် အခန်း (၂) တွင် ဖော်ပြခဲ့သည့်အတိုင်း Container တစ်ခုသည် Ephemeral (ယာယီ) ဖြစ်သည်။"
 ---
 

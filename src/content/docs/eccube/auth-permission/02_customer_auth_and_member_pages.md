@@ -1,5 +1,5 @@
 ---
-title: "02 - Customer Auth & Member-Only Pages (ဖောက်သည် စိစစ်မှုနှင့် အသင်းဝင်သီးသန့် စာမျက်နှာများ)"
+title: "02. Customer Auth And Member Pages"
 description: "> Client Requirements:"
 ---
 

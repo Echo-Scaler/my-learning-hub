@@ -1,5 +1,5 @@
 ---
-title: "01 - QueryBuilder Aggregation (QueryBuilder စုစည်းတွက်ချက်မှု သဘောတရား ၅ မျိုး)"
+title: "01. Querybuilder Aggregations"
 description: "> Technical Overview:"
 ---
 

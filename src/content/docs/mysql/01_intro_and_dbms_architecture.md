@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၁) - MySQL DBMS မိတ်ဆက်နှင့် Architecture အလုပ်လုပ်ပုံ"
+title: "01. DBMS Architecture"
 description: "1. [Database နှင့် DBMS ဆိုတာဘာလဲ? (ရိုးရိုး Excel/Text File နှင့် ဘာကွာသလဲ?)](#၁-database-နှင့်-dbms-ဆိုတာဘာလဲ)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE 4.x အခြေခံမှ စတင်လေ့လာခြင်း သင်ရိုးညွှန်းတမ်း (EC-CUBE Beginner to Advanced Course)"
+title: "Overview"
 description: "> မြန်မာဘာသာဖြင့် အသေးစိတ် ရေးသားထားသော EC-CUBE 4.x သင်ရိုးညွှန်းတမ်း"
 ---
 

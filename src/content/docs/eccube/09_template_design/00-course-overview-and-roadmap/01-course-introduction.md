@@ -1,5 +1,5 @@
 ---
-title: "Module 00: Course Overview & Prerequisites (သင်တန်းမိတ်ဆက်နှင့် အခြေခံလိုအပ်ချက်များ)"
+title: "01. Course Introduction"
 description: "EC-CUBE သည် ဂျပန်နိုင်ငံတွင် အသုံးအများဆုံး Open-Source E-Commerce Platform ဖြစ်ပြီး Symfony PHP Framework ကို အခြေခံထားပါသည်။ EC-CUBE ၏ မျက်နှာစာ (Frontend Sto"
 ---
 

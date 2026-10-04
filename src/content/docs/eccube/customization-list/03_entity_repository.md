@@ -1,5 +1,5 @@
 ---
-title: "03 - Entity နှင့် Repository Customize လုပ်နည်း"
+title: "03. Entity Repository"
 description: "> အဆင့်: Intermediate | EC-Cube Version: 4.2+"
 ---
 

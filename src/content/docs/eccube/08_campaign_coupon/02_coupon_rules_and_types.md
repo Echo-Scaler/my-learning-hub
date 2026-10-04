@@ -1,5 +1,5 @@
 ---
-title: "02 - Coupon Rules & Types (ကူပွန် အမျိုးအစားများနှင့် စည်းမျဉ်းများ)"
+title: "02. Coupon Rules And Types"
 description: "> Client Requirements:"
 ---
 

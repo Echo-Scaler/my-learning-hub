@@ -1,5 +1,5 @@
 ---
-title: "Real Exam Simulation: Part 7 — Single Passages (Questions 147–175)"
+title: "03. Part7 Single Passages Simulation"
 description: "Directions: In this part you will read a selection of texts, such as notices, letters, emails, advertisements, and articles. Each text is followed by several qu"
 ---
 

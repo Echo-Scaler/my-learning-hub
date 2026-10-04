@@ -1,5 +1,5 @@
 ---
-title: "02. LINE Messaging & Transactional Notifications (LINE通知連携)"
+title: "02. Line Messaging And Notifications"
 description: "အော်ဒါတင်ပြီးချိန် သို့မဟုတ် ပစ္စည်းပို့ဆောင်လိုက်သည့်အခါ ဖောက်သည်၏ LINE Chat ထဲသို့ တိုက်ရိုက် ရောက်ရှိသွားမည့် LINE Messaging API & Flex Message အသုံးပြုပုံ ဖ"
 ---
 

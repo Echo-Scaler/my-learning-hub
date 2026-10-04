@@ -1,5 +1,5 @@
 ---
-title: "🐳☸️ သင်ခန်းစာ (၁၀) - Docker မှ Kubernetes သို့ ကူးပြောင်းခြင်း (Why Orchestration?)"
+title: "10. Why Orchestration Swarm Vs K8s"
 description: "1. [Standalone Docker & Docker Compose ၏ အကန့်အသတ်များ](#၁-standalone-docker--docker-compose-၏-အကန့်အသတ်များ)"
 ---
 

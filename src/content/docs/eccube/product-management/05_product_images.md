@@ -1,5 +1,5 @@
 ---
-title: "05 - Product Images (ကုန်ပစ္စည်း ဓာတ်ပုံများ စီမံခြင်း)"
+title: "05. Product Images"
 description: "> Client Requirement: ကုန်ပစ္စည်းတစ်ခုချင်းစီအတွက် ပင်မဓာတ်ပုံ (Main Image) နှင့် အသေးစိတ်ပုံများ (Sub Images/Gallery Slider) ကို စိတ်ကြိုက် တင်နိုင်ရမည်။ ဓာတ်"
 ---
 

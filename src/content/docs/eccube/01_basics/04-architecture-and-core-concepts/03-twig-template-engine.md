@@ -1,5 +1,5 @@
 ---
-title: "Module 04 - အခန်း ၃: Twig Template Engine နှင့် Form Rendering"
+title: "03. Twig Template Engine"
 description: "EC-CUBE 4.x တွင် Frontend UI အားလုံးကို Twig Template Engine ဖြင့် ရေးသားထားပါသည်။ Twig သည် လုံခြုံစိတ်ချရပြီး XSS Attack များကို အလိုအလျောက် Escape ပြုလုပ်ပေးသ"
 ---
 

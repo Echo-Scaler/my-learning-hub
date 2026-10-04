@@ -1,5 +1,5 @@
 ---
-title: "1,000+ Business Collocations: Volume 1 — Verb + Noun (300 Pairs)"
+title: "01. Collocations Vol1 Verb Noun 300"
 description: "ဤ Volume 1 တွင် TOEIC Part 5 & 6 တွင် ကွက်လပ်ဖြည့်ရာတွင် ကွက်လပ်ဘေးရှိ နာမ် သို့မဟုတ် ကြိယာကို ကြည့်ရုံဖြင့် ချက်ချင်း အဖြေထုတ်နိုင်သော Verb + Noun Collocations"
 ---
 

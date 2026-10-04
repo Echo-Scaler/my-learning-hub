@@ -1,5 +1,5 @@
 ---
-title: "Module 01: Template Architecture & Directory Hierarchy (ဖိုင်တည်ဆောက်ပုံနှင့် လမ်းကြောင်းများ)"
+title: "01. Template Directory Hierarchy"
 description: "EC-CUBE 4.x တွင် Template ဖိုင်များသည် အဓိကအားဖြင့် နေရာ ၃ ခု ခွဲခြားတည်ရှိပါသည်-"
 ---
 

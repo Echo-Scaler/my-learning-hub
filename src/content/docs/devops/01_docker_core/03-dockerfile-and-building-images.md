@@ -1,5 +1,5 @@
 ---
-title: "🛠️ အခန်း (၃) - Dockerfile & Image Building"
+title: "03. Dockerfile And Building Images"
 description: "Dockerfile ဆိုသည်မှာ မိမိ စိတ်ကြိုက် Docker Image တစ်ခုကို အစအဆုံး တည်ဆောက်ရန် Docker Engine အတွက် လိုအပ်သော ညွှန်ကြားချက်များ (Instructions) ကို အဆင့်ဆင့် ရေးသ"
 ---
 

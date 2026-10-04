@@ -1,5 +1,5 @@
 ---
-title: "Comparatives, Superlatives & Parallelism (比較・最上級・並列構造)"
+title: "08. Comparatives Superlatives And Parallelism"
 description: "TOEIC Part 5 & 6 တွင် နှိုင်းယှဉ်ပြစကားလုံးများ (Comparatives & Superlatives) နှင့် ဝါကျဖွဲ့စည်းပုံ တူညီမှုရှိစေရမည်ဟူသော Parallel Structure မေးခွန်းများကို မကြ"
 ---
 

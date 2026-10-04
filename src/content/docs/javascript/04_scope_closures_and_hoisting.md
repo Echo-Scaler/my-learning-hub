@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၄) - Scopes, Hoisting နှင့် Closures အတွင်းရေး သဘောတရား"
+title: "04. Scope, Closures and Hoisting"
 description: "1. [Lexical Environment နှင့် Scope Chain အတွင်းရေး ဖွဲ့စည်းပုံ](#၁-lexical-environment-နှင့်-scope-chain)"
 ---
 

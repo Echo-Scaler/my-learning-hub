@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၁၆) - Backup၊ Restore နှင့် Point-in-Time Disaster Recovery"
+title: "16. Backup, Restore and DR"
 description: "1. [Backup အမျိုးအစား ၂ မျိုး (Logical Backup vs Physical Backup)](#၁-backup-အမျိုးအစား-၂-မျိုး)"
 ---
 

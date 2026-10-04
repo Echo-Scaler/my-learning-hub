@@ -1,5 +1,5 @@
 ---
-title: "01 - Auth vs Authz & Firewall Architecture (စိစစ်ခြင်း၊ ခွင့်ပြုခြင်းနှင့် Firewall နံရံများ)"
+title: "01. Auth Vs Authz And Firewalls"
 description: "> Core Concepts:"
 ---
 

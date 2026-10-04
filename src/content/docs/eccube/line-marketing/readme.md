@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: LINE / Marketing (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) တွင် ဂျပန်နိုင်ငံ၏ အဓိက ဆက်သွယ်ရေးနှင့် ဈေးကွက်ရှာဖွေရေး စနစ်ဖြစ်သော LINE Platform နှင့် Marketing Automation (LINE連携・マーケティング自動化) က"
 ---
 

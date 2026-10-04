@@ -1,5 +1,5 @@
 ---
-title: "🩺 အခန်း (၉) - Monitoring, Logging & Production Troubleshooting"
+title: "09. Production Monitoring Logging And Troubleshooting"
 description: "Production တွင် ပြဿနာဖြစ်မှ သိရခြင်းမျိုး မဖြစ်စေရန် အောက်ပါ တိုင် ၃ တိုင် (Three Pillars of Observability) ကို မဖြစ်မနေ တပ်ဆင်ရပါမည်:"
 ---
 

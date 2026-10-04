@@ -1,5 +1,5 @@
 ---
-title: "12 - Security & Access Control Customize လုပ်နည်း"
+title: "12. Security Access Control"
 description: "> အဆင့်: Advanced | EC-Cube Version: 4.2+"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Task 08: 商品をCSVで一括登録できるようにしてください (Bulk Product CSV Import)"
+title: "08. Bulk Product Csv Import"
 description: "> 「多数の商品データを管理画面から1件ずつ登録するのは困難なため、Excelで編集したCSVファイルを使って一括で商品（基本情報、価格、在庫数、カテゴリ）を登録・更新できるようにしてください。エラーがある場合は行番号と原因を表示してください。」"
 ---
 

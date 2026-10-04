@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၇) - Subqueries နှင့် Common Table Expressions (CTEs)"
+title: "07. Subqueries and CTEs"
 description: "1. [Subquery ဆိုတာဘာလဲ? (Query အတွင်းရှိ နောက်ထပ် Query)](#၁-subquery-ဆိုတာဘာလဲ)"
 ---
 

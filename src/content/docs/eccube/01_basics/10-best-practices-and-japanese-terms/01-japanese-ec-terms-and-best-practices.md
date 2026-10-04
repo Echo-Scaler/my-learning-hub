@@ -1,5 +1,5 @@
 ---
-title: "Module 10: ဂျပန် E-Commerce အသုံးအနှုန်းများ (Glossary) နှင့် Best Practices"
+title: "01. Japanese Ec Terms And Best Practices"
 description: "ဂျပန် IT ကုမ္ပဏီများနှင့် Project များတွင် EC-CUBE ရေးသားရာတွင် မဖြစ်မနေ သိထားရမည့် ဂျပန် E-Commerce အသုံးအနှုန်းပေါင်း ၁၀၀ ကျော် (Terminology Glossary) နှင့် လ"
 ---
 

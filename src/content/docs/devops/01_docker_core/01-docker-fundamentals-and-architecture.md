@@ -1,5 +1,5 @@
 ---
-title: "🌟 အခန်း (၁) - Docker Fundamentals, Architecture & Engine"
+title: "01. Docker Fundamentals And Architecture"
 description: "သင်္ဘောကြီးများဖြင့် ကုန်ပစ္စည်းပို့ဆောင်ရာတွင် ပန်းသီး၊ ကားအပိုပစ္စည်း၊ အဝတ်အထည် စသည်တို့ကို အပုံလိုက် တင်ပို့ပါက တစ်ခုနှင့်တစ်ခု ရောထွေးပြီး ပျက်စီးလွယ်ပါသည်။"
 ---
 

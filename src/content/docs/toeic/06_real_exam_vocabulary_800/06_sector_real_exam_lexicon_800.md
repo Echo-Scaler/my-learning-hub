@@ -1,5 +1,5 @@
 ---
-title: "TOEIC 800+ Real Exam Vocabulary: Sector-Specific Exam Keywords (ကဏ္ဍအလိုက် စာမေးပွဲသုံး သီးသန့်ဝေါဟာရများ)"
+title: "06. Sector Real Exam Lexicon 800"
 description: "TOEIC စာမေးပွဲတွင် Reading Part 5/6/7 နှင့် Listening Part 3/4 တွင် အမေးများဆုံး စီးပွားရေး ကဏ္ဍကြီး ၆ ခု၏ အဓိက အခေါ်အဝေါ်များကို မြန်မာလို အသေးစိတ် ရှင်းလင်းချ"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "03. Caching & Redis Integration (キャッシュとRedis連携)"
+title: "03. Caching And Redis Integration"
 description: "Database သို့ အကြိမ်ကြိမ် မေးမြန်းနေစရာမလိုဘဲ မကြာခဏ အသုံးပြုသော ဒေတာများကို Memory (RAM) ပေါ်တွင် သိမ်းဆည်းပေးသည့် Caching နှင့် Redis တပ်ဆင်အသုံးပြုနည်း ဖြစ်ပ"
 ---
 

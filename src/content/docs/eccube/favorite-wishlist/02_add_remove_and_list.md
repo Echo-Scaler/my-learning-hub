@@ -1,5 +1,5 @@
 ---
-title: "02 - Add, Remove & Favorite List (အကြိုက်ဆုံး ထည့်ခြင်း၊ ဖျက်ခြင်းနှင့် စာရင်းကြည့်ခြင်း)"
+title: "02. Add Remove And List"
 description: "> Client Requirements:"
 ---
 

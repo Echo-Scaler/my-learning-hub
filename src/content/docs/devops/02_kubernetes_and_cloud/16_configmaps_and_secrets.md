@@ -1,5 +1,5 @@
 ---
-title: "☸️ သင်ခန်းစာ (၁၆) - ConfigMaps နှင့် Secrets ဖြင့် Configuration များ စီမံခန့်ခွဲခြင်း"
+title: "16. Configmaps And Secrets"
 description: "1. [The 12-Factor App စည်းမျဉ်း (ကုဒ်နှင့် Configuration ခွဲခြားခြင်း)](#၁-the-12-factor-app-စည်းမျဉ်း)"
 ---
 

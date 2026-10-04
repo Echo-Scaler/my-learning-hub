@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၁၀) - Stored Procedures နှင့် User-Defined Functions"
+title: "10. Stored Procedures and Functions"
 description: "1. [Stored Procedure ဆိုတာဘာလဲ? ဘာကြောင့် သုံးရသလဲ?](#၁-stored-procedure-ဆိုတာဘာလဲ)"
 ---
 

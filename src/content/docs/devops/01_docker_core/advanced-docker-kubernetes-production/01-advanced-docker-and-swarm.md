@@ -1,5 +1,5 @@
 ---
-title: "⚡ အခန်း (၁) - Advanced Docker, Security & Docker Swarm"
+title: "01. Advanced Docker And Swarm"
 description: "ပုံမှန်အားဖြင့် Docker Daemon (dockerd) သည် Linux Host စက်၏ Root User (UID 0) အခွင့်အရေးဖြင့် လည်ပတ်ပါသည်။"
 ---
 

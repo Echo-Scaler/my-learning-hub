@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၂) - ခေတ်မီ Operators များ၊ Conditions နှင့် Functions စနစ်"
+title: "02. Operators and Functions"
 description: "1. [ခေတ်မီ Modern Operators များ အသေးစိတ်](#၁-ခေတ်မီ-modern-operators-များ)"
 ---
 

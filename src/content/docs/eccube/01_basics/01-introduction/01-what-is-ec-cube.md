@@ -1,5 +1,5 @@
 ---
-title: "Module 01: EC-CUBE မိတ်ဆက်နှင့် အခြေခံသဘောတရားများ"
+title: "01. What Is Ec Cube"
 description: "EC-CUBE သည် ဂျပန်နိုင်ငံတွင် အသုံးအများဆုံး နံပါတ် (၁) Open Source E-Commerce CMS (Content Management System) ဖြစ်ပါသည်။ ၂၀၀၆ ခုနှစ်တွင် စတင် မိတ်ဆက်ခဲ့ပြီး ယခု"
 ---
 

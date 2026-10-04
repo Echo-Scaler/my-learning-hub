@@ -1,5 +1,5 @@
 ---
-title: "06. Top Client Tasks & Troubleshooting (လက်တွေ့ ပြင်ဆင်နည်းများ)"
+title: "06. Top Client Tasks And Troubleshooting"
 description: "ဂျပန် EC-CUBE Project များတွင် Client (ဆိုင်ရှင်များ) အများဆုံး တောင်းဆိုလေ့ရှိသော Performance Tuning လုပ်ငန်းစဉ် ၅ ခုနှင့် လက်တွေ့ ကုဒ်ရေးသား ဖြေရှင်းပုံများ ဖ"
 ---
 

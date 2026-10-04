@@ -1,5 +1,5 @@
 ---
-title: "Module 06 - အခန်း ၂: Event Subscribers နှင့် Hook Points အသုံးပြုပုံ"
+title: "02. Event Subscribers Hookpoints"
 description: "EC-CUBE 4 တွင် Core Code များကို မထိခိုက်စေဘဲ မူရင်း Logic များ (ဥပမာ: Product Detail Page ဖွင့်ချိန်၊ အော်ဒါတင်ပြီးချိန်၊ Customer Login ဝင်ချိန်) တွင် မိမိတို"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "01 - Shipping Methods & Regional Zones (ပို့ဆောင်ရေး နည်းလမ်းများနှင့် ဒေသများ)"
+title: "01. Shipping Methods And Regions"
 description: "> Client Requirements:"
 ---
 

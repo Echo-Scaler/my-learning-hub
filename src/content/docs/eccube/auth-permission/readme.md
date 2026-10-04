@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Authentication & Permission (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ Authentication & Permission (စိစစ်အတည်ပြုခြင်း၊ လုပ်ပိုင်ခွင့် ခွင့်ပြုချက်နှင့် အုပ်ချုပ်သူ အခန်းကဏ္ဍ စီမံခန့်ခွဲမှုစနစ်) ဆိုင်ရ"
 ---
 

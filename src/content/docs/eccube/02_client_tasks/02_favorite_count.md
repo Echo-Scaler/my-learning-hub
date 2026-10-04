@@ -1,5 +1,5 @@
 ---
-title: "Task 02: 商品一覧にお気に入り数を表示してください (Favorite Count Display)"
+title: "02. Favorite Count"
 description: "> 「商品一覧ページで、各商品が何人のユーザーからお気に入り（Wishlist）に追加されているか、お気に入り数（例: ❤️ 24）をバッジとして表示してください。」"
 ---
 

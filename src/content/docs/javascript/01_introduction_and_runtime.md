@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၁) - JavaScript မိတ်ဆက်နှင့် Engine Runtime Architecture"
+title: "01. Introduction and V8 Runtime"
 description: "1. [JavaScript ဆိုတာဘာလဲ? (ECMAScript vs JavaScript vs Web APIs)](#၁-javascript-ဆိုတာဘာလဲ)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "01 - QueryBuilder Fundamentals (QueryBuilder အခြေခံ သဘောတရား ၁၀ မျိုး)"
+title: "01. Querybuilder Fundamentals"
 description: "> Technical Overview:"
 ---
 

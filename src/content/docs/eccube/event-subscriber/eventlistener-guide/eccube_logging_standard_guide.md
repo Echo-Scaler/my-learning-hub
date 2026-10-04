@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE 4.3 Logging System & Standard Guide (EC-CUBE Log ရေးသားခြင်း စံလမ်းညွှန်)"
+title: "Eccube Logging Standard Guide"
 description: "EC-CUBE တွင် Log ရေးသားခြင်းသည် စနစ်တစ်ခုလုံး၏ ဖြစ်စဉ်များ (Events)၊ User များ၏ လုပ်ဆောင်ချက်များ၊ စနစ်ချွတ်ယွင်းမှု (Errors) များကို စောင့်ကြည့်စစ်ဆေးရာတွင် အဓ"
 ---
 

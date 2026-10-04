@@ -1,5 +1,5 @@
 ---
-title: "03 - Change Order Status & Bulk Processing (Status ပြောင်းလဲခြင်းနှင့် အစုလိုက် စီမံခြင်း)"
+title: "03. Order Status Change And Bulk"
 description: "> Client Requirements:"
 ---
 

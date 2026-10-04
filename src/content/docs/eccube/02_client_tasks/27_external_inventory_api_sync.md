@@ -1,5 +1,5 @@
 ---
-title: "Task 27: 外部在庫システムと連携してください (External Inventory API Synchronization)"
+title: "27. External Inventory Api Sync"
 description: "> 「実店舗のPOSレジ（スマレジ / スマレジAPI等）や外部の基幹ERPシステムと在庫数を自動連携してください。実店舗で商品が売れた際はEC-CUBEの在庫を減らし、逆にEC側で注文が入った際も外部へ在庫変動を通知できるようにAPIおよび定期バッチコマンド（Cron）を構築してください。」"
 ---
 

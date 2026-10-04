@@ -1,5 +1,5 @@
 ---
-title: "01 - Order Lifecycle & Status Architecture (အော်ဒါ သံသရာနှင့် Status စနစ်)"
+title: "01. Order Lifecycle And Statuses"
 description: "> Client Requirement & Technical Overview:"
 ---
 

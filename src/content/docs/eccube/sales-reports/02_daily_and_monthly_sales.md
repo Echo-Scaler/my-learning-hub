@@ -1,5 +1,5 @@
 ---
-title: "02 - Daily, Monthly Sales & Order Statistics (နေ့စဉ်/လစဉ် အရောင်းစာရင်းနှင့် စာရင်းအင်းများ)"
+title: "02. Daily And Monthly Sales"
 description: "> Client Requirements:"
 ---
 

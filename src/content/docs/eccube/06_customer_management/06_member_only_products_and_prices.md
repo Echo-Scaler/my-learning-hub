@@ -1,5 +1,5 @@
 ---
-title: "06 - Member-Only Products & Prices (အသင်းဝင် သီးသန့် ပစ္စည်းများနှင့် စျေးနှုန်းများ)"
+title: "06. Member Only Products And Prices"
 description: "> Client Requirements:"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၄) - Filtering၊ Sorting နှင့် Pagination စနစ်များ"
+title: "04. Filtering, Sorting and Pagination"
 description: "1. [WHERE Clause ဖြင့် ဒေတာများ စစ်ထုတ်ခြင်း (Comparison & Logical Operators)](#၁-where-clause-ဖြင့်-ဒေတာများ-စစ်ထုတ်ခြင်း)"
 ---
 

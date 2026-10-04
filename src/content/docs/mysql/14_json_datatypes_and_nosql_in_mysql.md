@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၁၄) - Native JSON Data Types နှင့် NoSQL စွမ်းဆောင်ရည်"
+title: "14. JSON DataTypes and NoSQL"
 description: "1. [MySQL တွင် JSON အဘယ်ကြောင့် အသုံးပြုရသလဲ? (RDBMS + NoSQL ပေါင်းစပ်မှု)](#၁-mysql-တွင်-json-အဘယ်ကြောင့်-အသုံးပြုရသလဲ)"
 ---
 

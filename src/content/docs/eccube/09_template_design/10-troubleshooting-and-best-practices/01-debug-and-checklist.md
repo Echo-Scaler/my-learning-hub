@@ -1,5 +1,5 @@
 ---
-title: "Module 10: Troubleshooting, Debugging & Launch Checklist (အမှားရှာဖွေခြင်းနှင့် Launch စစ်ဆေးချက်များ)"
+title: "01. Debug And Checklist"
 description: "Template ရေးသားရာတွင် Variable များ မည်သို့ပါဝင်လာသည်နှင့် Error များကို ရှာဖွေရန် အောက်ပါ နည်းလမ်းများကို အသုံးပြုနိုင်ပါသည်-"
 ---
 

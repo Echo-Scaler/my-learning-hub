@@ -1,5 +1,5 @@
 ---
-title: "Essential Vocabulary 800+: Medical, Health & Insurance (150 Words)"
+title: "09. Medical Health And Insurance"
 description: "TOEIC စာမေးပွဲတွင် ဝန်ထမ်း ကျန်းမာရေး အာမခံ (Health Insurance Benefits)၊ ဆေးခန်း ရက်ချိန်းယူခြင်း (Clinic Appointments)၊ ဆေးညွှန်းများ (Prescriptions)၊ အာမခံတော"
 ---
 

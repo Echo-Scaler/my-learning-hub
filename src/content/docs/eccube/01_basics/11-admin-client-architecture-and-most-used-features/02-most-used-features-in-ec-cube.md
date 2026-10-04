@@ -1,5 +1,5 @@
 ---
-title: "Module 11 - အခန်း ၂: EC-CUBE တွင် အသုံးအများဆုံး စနစ်များနှင့် EventSubscriber အသေးစိတ် ရှင်းလင်းချက်"
+title: "02. Most Used Features In Ec Cube"
 description: "> EC-CUBE 4.x Most Used Production Features & EventSubscriber Master Guide"
 ---
 

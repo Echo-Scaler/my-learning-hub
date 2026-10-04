@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၃) - Arrays နှင့် Objects ကျွမ်းကျင်မှု (Data Structures Deep Dive)"
+title: "03. Arrays and Objects"
 description: "1. [လုပ်ငန်းခွင်သုံး Array Methods များနှင့် Internal Mechanics](#၁-လုပ်ငန်းခွင်သုံး-array-methods-များ)"
 ---
 

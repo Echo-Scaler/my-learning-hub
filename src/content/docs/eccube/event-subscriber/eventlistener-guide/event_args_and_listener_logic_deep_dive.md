@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE 4.3 - EventArgs, Dependency Injection နှင့် Listener Logic အတွင်းကျကျ ရှင်းလင်းချက်"
+title: "Event Args And Listener Logic Deep Dive"
 description: "EventListener တစ်ခုကို ရေးသားသည့်အခါ Constructor တွင် Repository, Security, Logger များကို အဘယ်ကြောင့် မဖြစ်မနေ ထည့်သွင်းရသလဲ၊ ထိုသို့ လိုအပ်မှန်း မည်သို့ စတ"
 ---
 

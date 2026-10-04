@@ -1,5 +1,5 @@
 ---
-title: "💾 အခန်း (၅) - Storage (PV/PVC) & Configuration (ConfigMaps/Secrets)"
+title: "05. K8s Storage Pv Pvc And Config"
 description: "Container များ ပျက်စီးသွားသော်လည်း Data များ မပျောက်ပျက်စေရန် Kubernetes တွင် Storage အဆင့် ၃ ဆင့်ဖြင့် စီမံသည်-"
 ---
 

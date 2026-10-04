@@ -1,5 +1,5 @@
 ---
-title: "📈 အခန်း (၆) - Scaling, Self-Healing & Health Probes"
+title: "06. Scaling Self Healing And Probes"
 description: "Kubernetes သည် Container တစ်ခု အလုပ်လုပ်နိုင်ခြင်း ရှိ/မရှိကို Process အသက်ရှင်ရုံဖြင့် မဆုံးဖြတ်ပါ။ Container အတွင်းရှိ Laravel Application သည် Deadlock ဖြစ်နေ"
 ---
 

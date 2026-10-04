@@ -1,5 +1,5 @@
 ---
-title: "🐳 သင်ခန်းစာ (၄) - Docker Storage နှင့် Data Persistence (Volumes & Mounts)"
+title: "04. Docker Storage And Volumes"
 description: "1. [Container များ၏ Ephemeral သဘာဝ (Data အဘယ်ကြောင့် ပျောက်သွားသလဲ?)](#၁-container-များ၏-ephemeral-သဘာဝ)"
 ---
 

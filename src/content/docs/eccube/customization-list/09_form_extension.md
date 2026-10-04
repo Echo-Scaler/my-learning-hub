@@ -1,5 +1,5 @@
 ---
-title: "09 - Form Extension (FieldType) Customize လုပ်နည်း"
+title: "09. Form Extension"
 description: "> အဆင့်: Intermediate | EC-Cube Version: 4.2+"
 ---
 

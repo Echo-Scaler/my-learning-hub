@@ -1,5 +1,5 @@
 ---
-title: "08 - Mail Template Customize လုပ်နည်း"
+title: "08. Mail Template"
 description: "> အဆင့်: Beginner | EC-Cube Version: 4.2+"
 ---
 

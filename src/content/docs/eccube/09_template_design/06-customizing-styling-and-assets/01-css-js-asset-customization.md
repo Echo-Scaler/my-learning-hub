@@ -1,5 +1,5 @@
 ---
-title: "Module 06: Styling & Assets Customization (CSS၊ JS နှင့် Asset များ စိတ်ကြိုက်ပြင်ဆင်ခြင်း)"
+title: "01. Css Js Asset Customization"
 description: "EC-CUBE ၏ Static Assets (CSS, JS, Fonts, Images) များကို html/template/default/assets/ အောက်တွင် စီမံခန့်ခွဲပါသည်။"
 ---
 

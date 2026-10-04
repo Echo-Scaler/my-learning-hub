@@ -1,5 +1,5 @@
 ---
-title: "🐳☸️ Docker & Kubernetes Beginner to Master: လုပ်ငန်းခွင်လက်တွေ့သုံး အဆင့်ဆင့် ပြည့်စုံသော လမ်းညွှန်"
+title: "00. DevOps Course Overview"
 description: "ဤလက်စွဲစာအုပ်နှင့် သင်ခန်းစာများသည် Docker (Containerization) နှင့် Kubernetes (Container Orchestration) တို့ကို လုံးဝ မသိသေးသော အခြေခံ (Beginner Level) မှစ၍ လု"
 ---
 

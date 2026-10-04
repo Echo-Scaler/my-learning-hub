@@ -1,5 +1,5 @@
 ---
-title: "01. Event Architecture & Basics (Event ၏ အခြေခံ သဘောတရား)"
+title: "01. Event Architecture And Basics"
 description: "EC-CUBE (Symfony) ၏ Event စနစ်သည် မည်သို့ အလုပ်လုပ်သနည်းနှင့် EventSubscriber တစ်ခုကို စနစ်တကျ တည်ဆောက်ပုံ အခြေခံ ဖြစ်ပါသည်။"
 ---
 

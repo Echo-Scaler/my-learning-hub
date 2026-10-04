@@ -1,5 +1,5 @@
 ---
-title: "02. Resilience: Timeout, Retry & Logging (မြန်မာဘာသာ)"
+title: "02. Resilience Timeout Retry Logging"
 description: "External API များနှင့် ချိတ်ဆက်ရာတွင် ပြင်ပဆာဗာ နှေးကွေးခြင်း၊ ပျက်ကျခြင်း သို့မဟုတ် အင်တာနက် လိုင်းကျခြင်းများ ဖြစ်ပေါ်ပါက EC-CUBE စတိုးတစ်ခုလုံး Freeze မဖြစ်သ"
 ---
 

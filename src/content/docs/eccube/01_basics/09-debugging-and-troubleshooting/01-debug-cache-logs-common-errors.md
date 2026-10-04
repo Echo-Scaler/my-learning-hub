@@ -1,5 +1,5 @@
 ---
-title: "Module 09: Debugging, Cache Management နှင့် Error ဖြေရှင်းနည်းများ"
+title: "01. Debug Cache Logs Common Errors"
 description: "EC-CUBE 4.x ဖြင့် Development ပြုလုပ်ရာတွင် ကြုံတွေ့ရတတ်သော Error များကို ရှာဖွေစစ်ဆေးခြင်း (Debugging)၊ Cache ရှင်းထုတ်ခြင်းနှင့် အဖြစ်များဆုံး Error (၁၀) မျို"
 ---
 

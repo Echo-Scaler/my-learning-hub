@@ -1,5 +1,5 @@
 ---
-title: "05 - Customer CSV Import/Export & Account Deletion (CSV စနစ်နှင့် အသင်းဝင်မှ နုတ်ထွက်ခြင်း)"
+title: "05. Csv Import Export And Deletion"
 description: "> Client Requirements:"
 ---
 

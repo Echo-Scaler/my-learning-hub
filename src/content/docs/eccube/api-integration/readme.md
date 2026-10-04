@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: External API Integration (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ External API Integration (ပြင်ပ စနစ်များနှင့် API ချိတ်ဆက်ခြင်း) ဆိုင်ရာ Client Requirements များနှင့် Robust API Architecture ကိ"
 ---
 

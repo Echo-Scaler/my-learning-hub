@@ -1,5 +1,5 @@
 ---
-title: "Task 29: 商品一覧の表示速度を改善してください (Product List Performance Optimization)"
+title: "29. Product List Performance Optimization"
 description: "> 「商品数が数千件を超えたあたりから、商品一覧ページ（Product/list）の読み込み速度が4〜5秒以上かかり非常に重くなっています。データベースクエリの無駄（N+1問題）の解消、適切なインデックス（INDEX）の追加、キャッシュの活用により、表示速度を1秒以内に高速化してください。」"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "TOEIC 800+ Real Exam Vocabulary: High-Frequency Business Verbs (အဆင့်မြင့် စာမေးပွဲအစစ်သုံး ကြိယာများ)"
+title: "01. High Frequency 800 Verbs"
 description: "ဤစာရင်းတွင် ပါဝင်သော ကြိယာများသည် သာမန် ၅၀၀~၆၀၀ မှတ် အဆင့်တွင် မတွေ့ရဘဲ ရမှတ် ၈၀၀+ (Class A / 785~900+ Level) ရောက်ရှိရန် Part 5 ဝါစင်္ဂမေးခွန်းများ၊ Part 6 စာပ"
 ---
 

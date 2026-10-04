@@ -1,5 +1,5 @@
 ---
-title: "Essential Vocabulary 800+: Finance, Accounting & Budgeting"
+title: "02. Finance Accounting And Budgeting"
 description: "TOEIC စာမေးပွဲတွင် ဘဏ္ဍာရေး အစီရင်ခံစာများ (Financial Reports)၊ ဘတ်ဂျက် အစည်းအဝေးများ၊ စာရင်းစစ်ဆေးခြင်း (Audits) နှင့် ငွေတောင်းခံလွှာများ (Invoices) နှင့် သက်"
 ---
 

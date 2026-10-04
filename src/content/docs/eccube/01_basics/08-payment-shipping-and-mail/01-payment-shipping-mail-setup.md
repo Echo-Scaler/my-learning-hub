@@ -1,5 +1,5 @@
 ---
-title: "Module 08: Payment, Shipping နှင့် Mail Notification စနစ်များ"
+title: "01. Payment Shipping Mail Setup"
 description: "အွန်လိုင်းစတိုးတစ်ခု၏ အဓိက အသက်သွေးကြောဖြစ်သော ငွေပေးချေမှု (Payment Gateways)၊ ပို့ဆောင်ခ တွက်ချက်မှု (Shipping Fees) နှင့် အော်ဒါအတည်ပြု အီးမေးလ်များ (Transac"
 ---
 

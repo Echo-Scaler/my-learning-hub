@@ -1,5 +1,5 @@
 ---
-title: "🐳 သင်ခန်းစာ (၇) - Docker Compose Mastery (Multi-Container Fullstack Stack)"
+title: "07. Docker Compose Mastery"
 description: "1. [Docker Compose ဆိုတာဘာလဲ? ဘာကြောင့် သုံးရသလဲ?](#၁-docker-compose-ဆိုတာဘာလဲ)"
 ---
 

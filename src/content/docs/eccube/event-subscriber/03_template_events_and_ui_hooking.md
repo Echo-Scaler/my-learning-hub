@@ -1,5 +1,5 @@
 ---
-title: "03. Template Events & UI Hooking (Twig မျက်နှာပြင်များကို ကြားညှပ် တိုးချဲ့ခြင်း)"
+title: "03. Template Events And Ui Hooking"
 description: "EC-CUBE ၏ မူရင်း Twig ဖိုင်များကို တစ်စက်မျှ မထိခိုက်စေဘဲ TemplateEvent ကို အသုံးပြု၍ မျက်နှာပြင်များပေါ်တွင် ခလုတ်များ၊ ကြော်ငြာ Banner များနှင့် အချက်အလက်သစ်မ"
 ---
 

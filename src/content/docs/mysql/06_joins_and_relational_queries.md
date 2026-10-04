@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၆) - Relational Queries နှင့် SQL JOINs ကျွမ်းကျင်မှု"
+title: "06. Joins and Relations"
 description: "1. [Relational Database Relationships ၃ မျိုး (1:1, 1:N, N:M)](#၁-relational-database-relationships-၃-မျိုး)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "1,000+ Business Collocations: Volume 2 — Adjective + Noun (300 Pairs)"
+title: "01. Collocations Vol2 Adj Noun 300"
 description: "TOEIC Part 5 & 6 တွင် နာမ်တစ်ခု၏ ရှေ့တွင် Adjective ရွေးချယ်ခိုင်းသော မေးခွန်းများ၌ သဘာဝကျသော တွဲဖက်သုံးစွဲမှု (Adjective + Noun Collocations) ကို သိရှိထားခြင်း"
 ---
 

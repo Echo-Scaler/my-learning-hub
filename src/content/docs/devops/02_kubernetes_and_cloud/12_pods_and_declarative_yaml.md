@@ -1,5 +1,5 @@
 ---
-title: "☸️ သင်ခန်းစာ (၁၂) - Pods နှင့် Declarative YAML Manifests ရေးဆွဲနည်း"
+title: "12. Pods And Declarative Yaml"
 description: "1. [Pod ဆိုတာဘာလဲ? (ကွန်တိန်နာ အိမ်ထောင်စု)](#၁-pod-ဆိုတာဘာလဲ)"
 ---
 

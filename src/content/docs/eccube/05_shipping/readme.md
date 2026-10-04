@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Shipping (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ Shipping (ကုန်ပစ္စည်း ပို့ဆောင်ရေး၊ ပို့ခတွက်ချက်မှုနှင့် ချောပို့ စီမံခန့်ခွဲမှုစနစ်) ဆိုင်ရာ Client Requirements များနှင့် Ship"
 ---
 

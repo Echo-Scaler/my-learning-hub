@@ -1,5 +1,5 @@
 ---
-title: "07 - Shipping / Delivery Customize လုပ်နည်း"
+title: "07. Shipping Customization"
 description: "> အဆင့်: Intermediate | EC-Cube Version: 4.2+"
 ---
 

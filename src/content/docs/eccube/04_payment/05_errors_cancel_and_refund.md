@@ -1,5 +1,5 @@
 ---
-title: "05 - Payment Errors, Cancellation & Refund (ငွေချေမှု အမှားများ၊ ပယ်ဖျက်ခြင်းနှင့် ငွေပြန်အမ်းခြင်း)"
+title: "05. Errors Cancel And Refund"
 description: "> Client Requirements:"
 ---
 

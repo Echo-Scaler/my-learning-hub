@@ -1,5 +1,5 @@
 ---
-title: "Task 10: 商品詳細に関連商品を表示してください (Related Products on Product Detail)"
+title: "10. Related Products"
 description: "> 「商品詳細ページ（Product/detail）の下部に、現在見ている商品と同じカテゴリに属する『関連商品（おすすめ商品）』を最大4件、カルーセルまたはグリッド形式で表示してください。現在表示中の商品は除外してください。」"
 ---
 

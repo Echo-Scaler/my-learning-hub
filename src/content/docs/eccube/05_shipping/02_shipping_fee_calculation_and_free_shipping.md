@@ -1,5 +1,5 @@
 ---
-title: "02 - Shipping Fee Calculation & Free Shipping (ပို့ခ တွက်ချက်ခြင်းနှင့် ပို့ခအခမဲ့ စနစ်)"
+title: "02. Shipping Fee Calculation And Free Shipping"
 description: "> Client Requirements:"
 ---
 

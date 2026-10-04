@@ -1,5 +1,5 @@
 ---
-title: "01 - Coupon Architecture & Where Business Logic Lives (ကူပွန် ဗိသုကာနှင့် Logic တည်ရှိရာနေရာ)"
+title: "01. Coupon Architecture And Business Logic"
 description: "> Core Architectural Question:"
 ---
 

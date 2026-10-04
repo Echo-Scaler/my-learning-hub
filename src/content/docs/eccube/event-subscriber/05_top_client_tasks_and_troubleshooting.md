@@ -1,5 +1,5 @@
 ---
-title: "05. Top Client Tasks & Troubleshooting (လက်တွေ့ ပြင်ဆင်နည်းများနှင့် ပြဿနာဖြေရှင်းခြင်း)"
+title: "05. Top Client Tasks And Troubleshooting"
 description: "ဂျပန် EC-CUBE Project များတွင် Client (ဆိုင်ရှင်များ) အများဆုံး တောင်းဆိုလေ့ရှိသော EventSubscriber လုပ်ငန်းစဉ်များနှင့်၊ Event အလုပ်မလုပ်သည့်အခါ ပြဿနာရှာဖွေ ဖြေ"
 ---
 

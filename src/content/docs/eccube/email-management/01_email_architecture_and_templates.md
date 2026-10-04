@@ -1,5 +1,5 @@
 ---
-title: "01 - Email Architecture & Template Management (အီးမေးလ် ဗိသုကာနှင့် Template စီမံခန့်ခွဲမှု)"
+title: "01. Email Architecture And Templates"
 description: "> Technical & Client Overview:"
 ---
 

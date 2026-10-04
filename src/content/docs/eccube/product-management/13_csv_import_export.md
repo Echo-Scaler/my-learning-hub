@@ -1,5 +1,5 @@
 ---
-title: "13 - Product CSV Import & Export (CSV ဖြင့် ကုန်ပစ္စည်း သွင်းခြင်းနှင့် ထုတ်ယူခြင်း)"
+title: "13. Csv Import Export"
 description: "> Client Requirements:"
 ---
 

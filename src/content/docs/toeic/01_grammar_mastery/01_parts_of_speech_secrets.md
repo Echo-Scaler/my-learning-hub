@@ -1,5 +1,5 @@
 ---
-title: "Part of Speech Secrets (ဝါစင်္ဂ ခွဲခြားခြင်း လျှို့ဝှက်ချက်များနှင့် ကဏ္ဍအလိုက် စာမေးပွဲသုံး သဒ္ဒါပုံစံများ)"
+title: "01. Parts Of Speech Secrets"
 description: "TOEIC Part 5 မေးခွန်း ၃၀ အနက် ၁၀ ပုဒ်မှ ၁၂ ပုဒ် သည် ဝါစင်္ဂ (Parts of Speech: Noun, Verb, Adjective, Adverb) ရွေးချယ်ခိုင်းသည့် မေးခွန်းများ ဖြစ်ပါသည်။"
 ---
 

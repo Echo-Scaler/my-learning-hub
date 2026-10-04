@@ -1,5 +1,5 @@
 ---
-title: "🌐 Superglobals နှင့် Forms ($_GET / $_POST) ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးတာလဲ?"
+title: "05. Superglobals and Forms"
 description: "PHP တွင် Superglobals ဆိုသည်မှာ မည်သည့် Function၊ Method သို့မဟုတ် Class အတွင်း၌မဆို global keyword မလိုဘဲ အချိန်မရွေး တိုက်ရိုက် ခေါ်ယူသုံးစွဲနိုင်သော အထူး Bui"
 ---
 

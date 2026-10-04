@@ -1,5 +1,5 @@
 ---
-title: "Module 02 - အခန်း ၂: Composer & Manual Installation ဖြင့် တပ်ဆင်နည်း"
+title: "02. Manual Installation"
 description: "Docker မသုံးဘဲ မိမိ၏ Local OS (macOS / Linux / Windows XAMPP / Valet) ပေါ်တွင် တိုက်ရိုက် တပ်ဆင်အသုံးပြုလိုသူများအတွက် ဤလမ်းညွှန်ကို ဖော်ပြပေးထားပါသည်။"
 ---
 

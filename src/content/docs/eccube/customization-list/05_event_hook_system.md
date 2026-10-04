@@ -1,5 +1,5 @@
 ---
-title: "05 - Event / Hook System အသုံးပြုနည်း"
+title: "05. Event Hook System"
 description: "> အဆင့်: Intermediate | EC-Cube Version: 4.2+"
 ---
 

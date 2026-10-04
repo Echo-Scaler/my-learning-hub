@@ -1,5 +1,5 @@
 ---
-title: "Paraphrase Mastery List (TOEIC စကားလုံးအလှည့်အပြောင်း လျှို့ဝှက်ချက်များ)"
+title: "04. Paraphrase Mastery List"
 description: "TOEIC စာမေးပွဲတွင် ၆၀၀ မှတ် ရရှိသူနှင့် ၈၀၀+ မှတ် ရရှိသူတို့၏ အကြီးမားဆုံး ခြားနားချက်မှာ Paraphrasing (စကားလုံး အလှည့်အပြောင်း) ကို ရိပ်မိခြင်း ဖြစ်ပါသည်။"
 ---
 

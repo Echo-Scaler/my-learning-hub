@@ -1,5 +1,5 @@
 ---
-title: "Module 03: Layout & Frame System Deep-Dive (Layout နှင့် Frame ဖွဲ့စည်းပုံ)"
+title: "01. Layout And Frame Architecture"
 description: "EC-CUBE တွင် စာမျက်နှာအားလုံး၏ အခြေခံ အရိုးတည်ဆောက်ပုံ (Skeleton) ကို defaultframe.twig မှ ထိန်းချုပ်ထားပါသည်။"
 ---
 

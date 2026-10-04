@@ -1,5 +1,5 @@
 ---
-title: "Essential Vocabulary 800+: Corporate Management & Human Resources (120 Words)"
+title: "01. Corporate Management And Hr"
 description: "ဤဝေါဟာရများသည် TOEIC Part 3, 4, 5, 7 တို့တွင် မန်နေဂျာများ၊ ဝန်ထမ်းခေါ်ယူမှု၊ ရာထူးတိုးခြင်း၊ စွမ်းဆောင်ရည်စစ်ဆေးချက်နှင့် ကုမ္ပဏီစည်းမျဉ်းများတွင် အမြဲမပြတ် ထွ"
 ---
 

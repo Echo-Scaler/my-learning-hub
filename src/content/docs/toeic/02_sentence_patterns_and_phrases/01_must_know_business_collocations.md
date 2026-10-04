@@ -1,5 +1,5 @@
 ---
-title: "Must-Know Business Collocations (မဖြစ်မနေသိထားရမည့် စီးပွားရေးသုံး စကားလုံးအတွဲအစပ်များ)"
+title: "01. Must Know Business Collocations"
 description: "TOEIC Part 5 & 6 တွင် စကားလုံးတစ်လုံးချင်းစီ၏ အဓိပ္ပာယ်ထက် စကားလုံးနှစ်လုံး သို့မဟုတ် သုံးလုံး တွဲဖက်သုံးစွဲသည့် အလေ့အထ (Collocations) ကို မေးခွန်းထုတ်လေ့ရှိပါသ"
 ---
 

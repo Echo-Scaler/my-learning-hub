@@ -1,5 +1,5 @@
 ---
-title: "02 - Search & Filter Conditions (ရှာဖွေခြင်းနှင့် စစ်ထုတ်ခြင်း စည်းမျဉ်းများ)"
+title: "02. Search And Filter Conditions"
 description: "> Client Requirements:"
 ---
 

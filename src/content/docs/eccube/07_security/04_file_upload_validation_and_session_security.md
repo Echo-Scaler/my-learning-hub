@@ -1,5 +1,5 @@
 ---
-title: "04. File Upload & Session Security (ファイル検証とセッション管理)"
+title: "04. File Upload Validation And Session Security"
 description: "ဆာဗာတစ်ခုလုံးကို Hacker က ထိန်းချုပ်ခွင့်ရသွားစေနိုင်သော Malicious File Upload (Web Shell) အန္တရာယ်နှင့် Session Security (Cookie လုံခြုံရေး) ကာကွယ်နည်းများ ဖြစ"
 ---
 

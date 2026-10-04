@@ -1,5 +1,5 @@
 ---
-title: "Task 40: 毎朝の受注自動処理バッチシステム (Automated Daily Order Processing Batch)"
+title: "40. Automated Order Processing Batch"
 description: "> 「毎朝8時00分に、前日深夜までに決済が完了している新規注文（クレジットカード決済済、後払い審査通過済等）を自動的に抽出・検証し、ステータスを『対応中』へ自動変更、外部倉庫の出荷APIへ連携、処理結果をログおよび管理者へ自動メール報告する定期バッチコマンド（Cron）を構築してください。」"
 ---
 

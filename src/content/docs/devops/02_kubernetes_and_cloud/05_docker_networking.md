@@ -1,5 +1,5 @@
 ---
-title: "🐳 သင်ခန်းစာ (၅) - Docker Networking နှင့် Service Discovery"
+title: "05. Docker Networking"
 description: "1. [Container Networking ဆိုတာဘာလဲ? ဘာကြောင့် လိုအပ်သလဲ?](#၁-container-networking-ဆိုတာဘာလဲ)"
 ---
 

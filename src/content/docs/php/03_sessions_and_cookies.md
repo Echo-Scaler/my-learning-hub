@@ -1,9 +1,9 @@
 ---
-title: "🔐 Session (ဆက်ရှင်) နှင့် Cookie ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးတာလဲ?"
+title: "03. Sessions and Cookies"
 description: "Internet ပေါ်တွင် Web Browser နှင့် Server တို့ အချင်းချင်း ဆက်သွယ်ရာတွင် HTTP Protocol ကို အသုံးပြုပါသည်။"
 ---
 
-## 🔐 Session (ဆက်ရှင်) နှင့် Cookie ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးတာလဲ?
+## 🔐 Session နှင့် Cookie ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးတာလဲ?
 ### (What is a Session, What is a Cookie and Why do we use them?)
 
 ---
@@ -19,7 +19,7 @@ Internet ပေါ်တွင် Web Browser နှင့် Server တို�
 
 ---
 
-## 🍪 ၂။ Cookie (ကွတ်ကီး) ဆိုတာဘာလဲ?
+## 🍪 ၂။ Cookie ဆိုတာဘာလဲ?
 
 **Cookie** ဆိုသည်မှာ Web Server က အသုံးပြုသူ၏ ကွန်ပျူတာ (Browser) ထဲသို့ လှမ်း၍ သိမ်းဆည်းခိုင်းလိုက်သော **"သေးငယ်သည့် စာသားအချက်အလက်ဖိုင် (Small text file)"** ဖြစ်ပါသည်။
 
@@ -29,7 +29,7 @@ Internet ပေါ်တွင် Web Browser နှင့် Server တို�
 
 ---
 
-## 🔒 ၃။ Session (ဆက်ရှင်) ဆိုတာဘာလဲ?
+## 🔒 ၃။ Session ဆိုတာဘာလဲ?
 
 **Session** ဆိုသည်မှာ အသုံးပြုသူတစ်ဦး၏ အရေးကြီးသော အချက်အလက်များကို **Web Server ပေါ်တွင်သာ လုံခြုံစွာ သိမ်းဆည်းပေးသော စနစ်** ဖြစ်ပါသည်။
 
@@ -44,7 +44,7 @@ Internet ပေါ်တွင် Web Browser နှင့် Server တို�
 
 ## ⚖️ ၄။ Session နှင့် Cookie ဘာကွာသလဲ? (Comparison Table)
 
-| အချက်အလက် (Feature) | Cookie (ကွတ်ကီး) | Session (ဆက်ရှင်) |
+| အချက်အလက် (Feature) | Cookie | Session |
 | :--- | :--- | :--- |
 | **ဒေတာသိမ်းဆည်းသည့်နေရာ** | Client စက် (Browser ထဲတွင်) | Web Server ပေါ်တွင်သာ |
 | **လုံခြုံရေးအဆင့် (Security)** | အားနည်းသည် (User က ကြည့်ရှု/ပြင်ဆင်နိုင်သည်) | အလွန်မြင့်မားသည် (User တိုက်ရိုက် မထိတွေ့နိုင်ပါ) |

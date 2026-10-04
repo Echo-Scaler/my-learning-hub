@@ -1,5 +1,5 @@
 ---
-title: "Task 16: 注文一覧に独自の検索条件を追加してください (Custom Order Search Condition)"
+title: "16. Custom Order Search"
 description: "> 「管理画面の受注一覧（Order List）において、特定の『配送伝票番号（Tracking Number）』や『顧客が入力したお問い合わせ欄の備考（Message）』、あるいは『決済方法（Payment Method）』で注文をピンポイント検索できるようにしてください。」"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE 4.3.1 - EventListener & EventSubscriber အသုံးပြုနည်း ပြည့်စုံသော လက်စွဲလမ်းညွှန်"
+title: "Eccube Event Listener Complete Guide"
 description: "ဤလက်စွဲစာအုပ်သည် EC-CUBE 4.3.1 တွင် Core Files (src/ နှင့် vendor/) များကို လုံးဝ မထိခိုက်စေဘဲ စနစ်လှုပ်ရှားမှုများကို စောင့်ကြည့်ဖမ်းယူကာ မိမိတို့ လိုလားသော Cu"
 ---
 

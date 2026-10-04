@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE 4.3 - Feature တစ်ခု စတင်တည်ဆောက်ရာတွင် တွေးခေါ်စဉ်းစားနည်းနှင့် ချဉ်းကပ်ပုံ လက်စွဲလမ်းညွှန်"
+title: "Eccube Feature Development Mental Model Guide"
 description: "Feature တစ်ခုခု သို့မဟုတ် Business Logic အသစ်တစ်ခုခုကို ရေးသားတော့မည်ဆိုပါက Code တန်းမရေးမီ ဘယ်လို စတင်စဉ်းစားရမလဲ (How to Think First)၊ ဒေတာနှင့် လုပ်ဆောင်ခ"
 ---
 

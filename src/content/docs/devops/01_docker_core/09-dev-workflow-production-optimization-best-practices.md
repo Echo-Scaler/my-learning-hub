@@ -1,5 +1,5 @@
 ---
-title: "🚀 အခန်း (၉) - Development Workflow, Production, Optimization & Best Practices"
+title: "09. Dev Workflow Production Optimization Best Practices"
 description: "Local Development လုပ်ဆောင်ရာတွင် အဆင်ပြေ အချောမွေ့ဆုံး ဖြစ်စေမည့် Workflow မှာ အောက်ပါအတိုင်း ဖြစ်သည်-"
 ---
 

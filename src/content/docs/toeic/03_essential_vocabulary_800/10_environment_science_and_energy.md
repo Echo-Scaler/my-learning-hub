@@ -1,5 +1,5 @@
 ---
-title: "Essential Vocabulary 800+: Environment, Science & Energy (150 Words)"
+title: "10. Environment Science And Energy"
 description: "မျက်မှောက်ခေတ် TOEIC စာမေးပွဲတွင် ESG (Environmental, Social, Governance) စီမံခန့်ခွဲမှု၊ ပြန်လည်ပြည့်ဖြိုးမြဲစွမ်းအင် (Renewable Energy)၊ ကာဗွန်လျှော့ချရေး (Ca"
 ---
 

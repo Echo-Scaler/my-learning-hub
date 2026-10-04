@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၁၉) - Query ရေးသားရာတွင် တွေးခေါ်ရမည့် အခြေခံ အတွေးအခေါ် (Mental Model) နှင့် လုပ်ငန်းခွင်သုံး အရှုပ်ထွေးဆုံး DB Architecture နမူနာ"
+title: "19. Query Architecture"
 description: "1. [Query ရေးသားရာတွင် Senior Engineer တစ်ဦး၏ အတွေးအခေါ် (The 6-Step Mental Model)](#၁-query-ရေးသားရာတွင်-အတွေးအခေါ်)"
 ---
 

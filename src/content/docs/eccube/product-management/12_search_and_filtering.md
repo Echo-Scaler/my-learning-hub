@@ -1,5 +1,5 @@
 ---
-title: "12 - Product Search & Filtering (ကုန်ပစ္စည်း ရှာဖွေခြင်းနှင့် စစ်ထုတ်ခြင်း)"
+title: "12. Search And Filtering"
 description: "> Client Requirements:"
 ---
 

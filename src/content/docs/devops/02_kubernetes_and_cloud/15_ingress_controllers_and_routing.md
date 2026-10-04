@@ -1,5 +1,5 @@
 ---
-title: "☸️ သင်ခန်းစာ (၁၅) - Ingress Controllers နှင့် HTTP Traffic Routing"
+title: "15. Ingress Controllers And Routing"
 description: "1. [Ingress ဆိုတာဘာလဲ? ဘာကြောင့် LoadBalancer Service ထက် သာလွန်သလဲ?](#၁-ingress-ဆိုတာဘာလဲ)"
 ---
 

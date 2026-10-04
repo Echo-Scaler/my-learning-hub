@@ -1,5 +1,5 @@
 ---
-title: "TOEIC 800+ Real Exam Vocabulary: Polysemous Words & Exam Traps (အဓိပ္ပာယ်အမျိုးမျိုး စာမေးပွဲထောင်ချောက် စကားလုံးများ)"
+title: "04. Polysemous 800 Exam Traps"
 description: "TOEIC စာမေးပွဲတွင် သာမန်နေ့စဉ်သုံး အဓိပ္ပာယ်မဟုတ်ဘဲ စီးပွားရေးနှင့် လုပ်ငန်းခွင်သုံး သီးသန့် အဓိပ္ပာယ် (Business Meaning) ဖြင့် ထောင်ချောက်ဆင် မေးမြန်းလေ့ရှိသော"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၁၄) - Production Deployment, Performance Optimization နှင့် Security"
+title: "14. Production Optimization"
 description: "1. [Production Deployment ကြိုတင်ပြင်ဆင်ခြင်း Checklist (ဘာကြောင့် စစ်ဆေးရသလဲ?)](#၁-production-deployment-ကြိုတင်ပြင်ဆင်ခြင်း-checklist)"
 ---
 

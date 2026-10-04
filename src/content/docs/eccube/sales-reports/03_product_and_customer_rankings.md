@@ -1,5 +1,5 @@
 ---
-title: "03 - Product & Customer Rankings (ကုန်ပစ္စည်းနှင့် ဖောက်သည် အဆင့်သတ်မှတ်ချက်များ)"
+title: "03. Product And Customer Rankings"
 description: "> Client Requirements:"
 ---
 

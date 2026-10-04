@@ -1,5 +1,5 @@
 ---
-title: "🔄 အခန်း (၈) - Real-World CI/CD & GitOps Workflow (ArgoCD & GitHub Actions)"
+title: "08. Real World Cicd Gitops Workflow"
 description: "ခေတ်မီ Tech Company ကြီးများတွင် Developer သည် Server ပေါ်သို့ Manual မည်သည့်အရာမှ ဝင်ရောက် လုပ်ဆောင်ခြင်း မရှိပါ။ အရာအားလုံးသည် Automated CI/CD & GitOps စနစ်ဖြ"
 ---
 

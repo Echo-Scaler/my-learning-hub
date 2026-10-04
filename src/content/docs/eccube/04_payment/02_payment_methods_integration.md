@@ -1,5 +1,5 @@
 ---
-title: "02 - Payment Methods Integration (ငွေပေးချေမှု နည်းလမ်းများ ထည့်သွင်းခြင်း)"
+title: "02. Payment Methods Integration"
 description: "> Client Requirements:"
 ---
 

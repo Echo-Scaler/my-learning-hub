@@ -1,5 +1,5 @@
 ---
-title: "Task 25: 商品購入時に在庫を自動更新してください (Stock Auto-Update & Inventory Locking)"
+title: "25. Purchase Stock Auto Update"
 description: "> 「お客様が注文を確定した瞬間、対象商品の在庫数（ProductClass stock）を自動的に減算（在庫引き当て）してください。また、同一商品にアクセスが集中した際でも、在庫数以上の注文が入ってしまう『売り越し（Overselling）』を絶対に防止できるよう排他制御を行ってください。」"
 ---
 

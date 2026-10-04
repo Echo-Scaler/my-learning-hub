@@ -1,5 +1,5 @@
 ---
-title: "🏗️ သင်ခန်းစာ (၁၃) - Enterprise Architecture (Service Layer & Repository Pattern)"
+title: "13. Service Repository Pattern"
 description: "1. [Fat Controller ပြဿနာနှင့် Clean Architecture လိုအပ်ပုံ (ဘာကြောင့် သုံးရသလဲ?)](#၁-fat-controller-ပြဿနာနှင့်-clean-architecture)"
 ---
 

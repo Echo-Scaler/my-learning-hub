@@ -1,5 +1,5 @@
 ---
-title: "04 - Multiple Shipping Destinations (အော်ဒါတစ်ခုတည်းဖြင့် လိပ်စာများစွာ ခွဲပို့ခြင်း - 複数配送)"
+title: "04. Multiple Shipping Destinations"
 description: "> Client Requirements:"
 ---
 

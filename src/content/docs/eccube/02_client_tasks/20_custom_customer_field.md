@@ -1,5 +1,5 @@
 ---
-title: "Task 20: 顧客情報に独自項目を追加してください (Custom Customer Field Extension)"
+title: "20. Custom Customer Field"
 description: "> 「BtoB取引や法人向け販売に対応するため、会員登録画面（Entry）およびマイページ、管理画面の顧客マスターに『会社名（法人名: companyname）』と『部署名（departmentname）』の入力欄を追加し、データベースに保存・閲覧できるようにしてください。」"
 ---
 

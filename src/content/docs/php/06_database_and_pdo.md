@@ -1,5 +1,5 @@
 ---
-title: "🗄️ Database နှင့် PDO ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးတာလဲ?"
+title: "06. Database and PDO"
 description: "Website တစ်ခုတွင် သာမန် Variable များသည် Page refresh ပြုလုပ်လိုက်သည်နှင့် Memory ပေါ်မှ ပျောက်ကွယ်သွားပါသည်။"
 ---
 
@@ -12,7 +12,7 @@ description: "Website တစ်ခုတွင် သာမန် Variable မ�
 
 ### (က) Database ဆိုတာဘာလဲ?
 Website တစ်ခုတွင် သာမန် Variable များသည် Page refresh ပြုလုပ်လိုက်သည်နှင့် Memory ပေါ်မှ ပျောက်ကွယ်သွားပါသည်။
-- ထို့ကြောင့် User စာရင်းများ၊ Blog Posts များ၊ ကုန်ပစ္စည်းစာရင်းများ၊ ငွေလွှဲမှတ်တမ်းများကို ကွန်ပျူတာ Storage (Hard Drive) ပေါ်တွင် အမြဲတမ်း စနစ်တကျ သိမ်းဆည်းထားရန် **Database (ဒေတာဘေ့စ်)** (ဥပမာ- MySQL, MariaDB, PostgreSQL) ကို အသုံးပြုပါသည်။
+- ထို့ကြောင့် User စာရင်းများ၊ Blog Posts များ၊ ကုန်ပစ္စည်းစာရင်းများ၊ ငွေလွှဲမှတ်တမ်းများကို ကွန်ပျူတာ Storage (Hard Drive) ပေါ်တွင် အမြဲတမ်း စနစ်တကျ သိမ်းဆည်းထားရန် **Database** (ဥပမာ- MySQL, MariaDB, PostgreSQL) ကို အသုံးပြုပါသည်။
 
 ### (ခ) PDO (PHP Data Objects) ဆိုတာဘာလဲ?
 **PDO** ဆိုသည်မှာ PHP Application မှနေ၍ မတူညီသော Database အမျိုးမျိုး (MySQL, PostgreSQL, SQLite, Oracle) သို့ တူညီသော Code ရေးသားဟန်ဖြင့် လုံခြုံစွာ ချိတ်ဆက်ဆက်သွယ်နိုင်ရန် ဖန်တီးပေးထားသော **စံချိန်မီ Database Abstraction Layer (Class Library)** ဖြစ်ပါသည်။

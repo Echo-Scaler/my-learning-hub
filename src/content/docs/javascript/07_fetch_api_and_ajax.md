@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၇) - Fetch API နှင့် REST API ချိတ်ဆက်ခြင်း"
+title: "07. Fetch API and AJAX"
 description: "1. [fetch() API ၏ သဘောတရားနှင့် အရေးကြီးဆုံး စည်းမျဉ်း](#၁-fetch-api-၏-သဘောတရား)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "☸️ သင်ခန်းစာ (၁၈) - Helm Package Manager (Kubernetes ၏ Apt / Composer)"
+title: "18. Helm Package Manager"
 description: "1. [ပြဿနာ - YAML Hell (YAML ဖိုင် ရာနှင့်ချီ ပွားများရှုပ်ထွေးလာခြင်း)](#၁-ပြဿနာ---yaml-hell)"
 ---
 

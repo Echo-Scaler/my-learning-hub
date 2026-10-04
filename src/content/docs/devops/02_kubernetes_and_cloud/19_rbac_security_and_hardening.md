@@ -1,5 +1,5 @@
 ---
-title: "☸️ သင်ခန်းစာ (၁၉) - RBAC၊ Cluster Security နှင့် Network Policies"
+title: "19. Rbac Security And Hardening"
 description: "1. [Kubernetes Security ၏ အဓိက အခြေခံ (Authentication vs Authorization)](#၁-authentication-vs-authorization)"
 ---
 

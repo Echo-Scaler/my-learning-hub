@@ -1,5 +1,5 @@
 ---
-title: "Essential Vocabulary 800+: Workplace Communication & Office (150 Words)"
+title: "11. Workplace Communication And Office"
 description: "TOEIC စာမေးပွဲတွင် ရုံးတွင်း ဆက်သွယ်ရေး (Internal Communication)၊ အစည်းအဝေးများ (Meetings & Minutes)၊ အီးမေးလ် ရေးသားပုံ (Business Correspondence) နှင့် လုပ်ဖော"
 ---
 

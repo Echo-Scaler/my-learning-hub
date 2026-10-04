@@ -1,5 +1,5 @@
 ---
-title: "🐙 အခန်း (၆) - Docker Compose & Multi-Container Applications"
+title: "06. Docker Compose And Multi Container"
 description: "သင်သည် Laravel Application အပြည့်အစုံတစ်ခု Run လိုပါက အောက်ပါအတိုင်း Command ပေါင်းများစွာကို တစ်ခုပြီးတစ်ခု အရှည်ကြီး ရိုက်ထည့်ရပါမည်-"
 ---
 

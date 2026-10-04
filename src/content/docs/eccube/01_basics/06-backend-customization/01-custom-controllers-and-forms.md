@@ -1,5 +1,5 @@
 ---
-title: "Module 06 - အခန်း ၁: Custom Controllers, Forms နှင့် Validation"
+title: "01. Custom Controllers And Forms"
 description: "EC-CUBE 4.x တွင် ဝန်ဆောင်မှုအသစ်များ (ဥပမာ: Custom Inquiry/Contact Form, Quotation Request, Custom Survey) တည်ဆောက်ရန်အတွက် Custom Controller, Symfony Form Type"
 ---
 

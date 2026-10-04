@@ -1,5 +1,5 @@
 ---
-title: "🌐 အခန်း (၄) - Networking, Services & Ingress (SSL/TLS)"
+title: "04. K8s Networking Services And Ingress"
 description: "Kubernetes တွင် Pod တစ်ခုသည် Restart ဖြစ်သွားတိုင်း သို့မဟုတ် Node အသစ်ပေါ်သို့ ရွှေ့သွားတိုင်း IP Address အသစ် အလိုအလျောက် ပြောင်းလဲသွားပါသည်။"
 ---
 

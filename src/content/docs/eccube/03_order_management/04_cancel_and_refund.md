@@ -1,5 +1,5 @@
 ---
-title: "04 - Cancel Order & Refund Handling (အော်ဒါ ဖျက်သိမ်းခြင်းနှင့် ငွေပြန်အမ်းခြင်း)"
+title: "04. Cancel And Refund"
 description: "> Client Requirements:"
 ---
 

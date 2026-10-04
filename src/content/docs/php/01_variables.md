@@ -1,9 +1,9 @@
 ---
-title: "📦 Variable (ဗေရီယဘယ်) ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးတာလဲ?"
+title: "01. Variables"
 description: "Variable ဆိုသည်မှာ ကွန်ပျူတာ Memory (RAM) ပေါ်တွင် ဒေတာ (Data/Information) များကို ခေတ္တ သိမ်းဆည်းထားရန် သတ်မှတ်ပေးထားသော တန်ဖိုးထည့်သည့် သေတ္တာ (သို့မဟုတ်) အမ"
 ---
 
-## 📦 Variable (ဗေရီယဘယ်) ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးတာလဲ?
+## 📦 Variable ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးတာလဲ?
 ### (What is a Variable and Why do we use it?)
 
 ---

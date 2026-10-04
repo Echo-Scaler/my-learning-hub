@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၂) - Data Types များနှင့် ဇယားများ စနစ်တကျ ဒီဇိုင်းရေးဆွဲခြင်း"
+title: "02. Schema Design and DataTypes"
 description: "1. [MySQL Data Types အမျိုးအစားများ အသေးစိတ်](#၁-mysql-data-types-အမျိုးအစားများ)"
 ---
 

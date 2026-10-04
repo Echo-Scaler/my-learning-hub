@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Event & EventSubscriber (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) တွင် မူရင်း Core ဖိုင်များကို လုံးဝ ပြင်ဆင်စရာမလိုဘဲ (No Core Modification) စတိုးဆိုင်၏ လုပ်ဆောင်ချက်များနှင့် မျက်နှာပြင်များကို စ"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "🐘 PHP Beginner to Master: ပြည့်စုံသော သင်တန်းသင်ရိုးညွှန်းတမ်းနှင့် အသေးစိတ်ရှင်းလင်းချက် လမ်းညွှန်"
+title: "00. Course Overview"
 description: "| အချက်အလက် (Item) | အသေးစိတ်ဖော်ပြချက် (Details) |"
 ---
 

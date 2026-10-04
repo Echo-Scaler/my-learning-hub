@@ -1,5 +1,5 @@
 ---
-title: "05 - Favorite Admin Screen (Admin ဘက်ခြမ်း အကြိုက်ဆုံး စာရင်းနှင့် စာရင်းဇယားများ)"
+title: "05. Favorite Admin Screen"
 description: "> Client Requirements:"
 ---
 

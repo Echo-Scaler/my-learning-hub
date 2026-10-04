@@ -1,5 +1,5 @@
 ---
-title: "Module 08: Hands-On: Building a Custom Template from Scratch (Custom Template အသစ်တစ်ခု အစမှအဆုံး တည်ဆောက်ခြင်း)"
+title: "01. Hands On Custom Theme"
 description: "ဤသင်ခန်းစာတွင် EC-CUBE 4.x အတွက် Modern Minimal Store Theme (Theme Code: modernminimal) ဟုခေါ်သော Commercial-Ready Custom Template အသစ်တစ်ခုကို အစမှအဆုံး တည်ဆ"
 ---
 

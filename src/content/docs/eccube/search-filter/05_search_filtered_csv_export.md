@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Standard: 検索条件で絞り込む CSV Export စနစ် နားလည်သဘောပေါက်ခြင်းနှင့် လက်တွေ့အသုံးချမှု လမ်းညွှန်"
+title: "05. Search Filtered Csv Export"
 description: "> Client Requirement (ဂျပန်လုပ်ငန်းခွင် လိုအပ်ချက်):"
 ---
 

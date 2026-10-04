@@ -1,5 +1,5 @@
 ---
-title: "🌐 သင်ခန်းစာ (၁၀) - RESTful API တည်ဆောက်ခြင်းနှင့် Laravel Sanctum"
+title: "10. REST API and Sanctum"
 description: "1. [RESTful API ဆိုတာဘာလဲ? ဘာကြောင့် သုံးရသလဲ?](#၁-restful-api-ဆိုတာဘာလဲ)"
 ---
 

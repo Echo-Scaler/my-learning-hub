@@ -1,5 +1,5 @@
 ---
-title: "Task 18: 注文完了時にメールを送信してください (Automatic Order Confirmation Email)"
+title: "18. Order Complete Automatic Email"
 description: "> 「お客様が注文を完了した直後（サンクスページ表示時）に、注文明細が記載された『ご注文完了メール（サンクスメール）』をお客様に自動送信すると同時に、倉庫担当者または管理者用メーリングリスト（warehouse@example.com）にもBCCまたは別送で自動通知してください。」"
 ---
 

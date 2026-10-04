@@ -1,5 +1,5 @@
 ---
-title: "Negation, Cleft Sentences & Special Syntax (否定・強調構文・特殊構文)"
+title: "11. Negation Cleft And Special Syntax"
 description: "ဤအခန်းတွင် ဖော်ပြထားသော သဒ္ဒါများသည် အဆင့်မြင့် စာဖတ်စွမ်းရည်နှင့် Part 5/6 တွင် အမှတ်ပြည့်ရရှိစေရန် အထူးလိုအပ်သော သဒ္ဒါစည်းမျဉ်းများ ဖြစ်ပါသည်။"
 ---
 

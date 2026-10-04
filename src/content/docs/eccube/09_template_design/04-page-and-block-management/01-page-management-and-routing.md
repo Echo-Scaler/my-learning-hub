@@ -1,5 +1,5 @@
 ---
-title: "Module 04: Page & Block Management (စာမျက်နှာနှင့် Block များ ဖန်တီးစီမံခြင်း)"
+title: "01. Page Management And Routing"
 description: "EC-CUBE တွင် စာမျက်နှာအသစ်များ (ဥပမာ- Campaign Page, Brand Story, FAQ Page) ဖန်တီးရာတွင် နည်းလမ်း ၂ မျိုး ရှိပါသည်-"
 ---
 

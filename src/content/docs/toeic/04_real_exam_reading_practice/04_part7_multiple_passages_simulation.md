@@ -1,5 +1,5 @@
 ---
-title: "Real Exam Simulation: Part 7 — Multiple Passages (Questions 176–200)"
+title: "04. Part7 Multiple Passages Simulation"
 description: "Directions: In this part you will read multi-text sets, such as combinations of letters, forms, emails, invoices, and articles. Each set is followed by five que"
 ---
 

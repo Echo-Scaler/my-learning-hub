@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၉) - Database Views နှင့် Generated Columns"
+title: "09. Views and Generated Columns"
 description: "1. [Database View ဆိုတာဘာလဲ? (Virtual Table သဘောတရား)](#၁-database-view-ဆိုတာဘာလဲ)"
 ---
 

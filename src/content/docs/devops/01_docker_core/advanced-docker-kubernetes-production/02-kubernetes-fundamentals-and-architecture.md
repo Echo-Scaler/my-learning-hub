@@ -1,5 +1,5 @@
 ---
-title: "☸️ အခန်း (၂) - Kubernetes Fundamentals & Architecture"
+title: "02. Kubernetes Fundamentals And Architecture"
 description: "Docker Compose သည် စက်တစ်လုံးတည်း (Single Server) တွင် Development လုပ်ရန် အလွန်ကောင်းမွန်ပါသည်။ သို့သော် Production သို့ ရောက်သောအခါ အောက်ပါ ပြဿနာများကို ရင်ဆိ"
 ---
 

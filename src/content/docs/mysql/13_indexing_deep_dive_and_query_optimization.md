@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၁၃) - B-Tree Indexing Deep Dive နှင့် Query Optimization"
+title: "13. Indexing and Query Optimization"
 description: "1. [Database Index ဆိုတာဘာလဲ? (စာအုပ်မာတိကာ ဥပမာ)](#၁-database-index-ဆိုတာဘာလဲ)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE 4.3 - EventListener အစအဆုံး တည်ဆောက်နည်း၊ စစ်ဆေးနည်းနှင့် သတိထားရမည့် စည်းမျဉ်းများ မဟာလက်စွဲ"
+title: "Eccube Event Listener Master Creation And Pitfalls Guide"
 description: "EC-CUBE 4.3 တွင် EventListener (Event Subscriber) တစ်ခုကို အစအဆုံး ရေးသားခြင်း၊ တခြား Event အသစ်များကို စုံစမ်းစစ်ဆေးခြင်း၊ အမှားအယွင်းမရှိ စိတ်ချရစေရန် သတိပြုရ"
 ---
 

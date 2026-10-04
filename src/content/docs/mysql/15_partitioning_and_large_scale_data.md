@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၁၅) - Table Partitioning နှင့် သန်းပေါင်းများစွာသော Big Data များ စီမံခန့်ခွဲခြင်း"
+title: "15. Partitioning and Large-Scale Data"
 description: "1. [Table Partitioning ဆိုတာဘာလဲ? (ဖိုင်တွဲ အခန်းကန့်များ ဥပမာ)](#၁-table-partitioning-ဆိုတာဘာလဲ)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Essential Vocabulary 800+: Real Estate & Facilities (150 Words)"
+title: "08. Real Estate And Facilities"
 description: "TOEIC စာမေးပွဲတွင် ရုံးခန်းသစ် ပြောင်းရွှေ့ခြင်း (Relocation)၊ အဆောက်အအုံ ငှားရမ်းမှု စာချုပ်များ (Lease Agreements)၊ ပြုပြင်မွမ်းမံခြင်း (Renovations) နှင့် ရေ"
 ---
 

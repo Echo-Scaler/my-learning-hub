@@ -1,5 +1,5 @@
 ---
-title: "☁️ သင်ခန်းစာ (၁၇) - AWS Cloud Features အသုံးချခြင်း (S3, SES, SQS & CloudFront)"
+title: "17. AWS Cloud Integration"
 description: "1. [Enterprise Laravel တွင် AWS Cloud ကို ဘာကြောင့် မဖြစ်မနေ သုံးရသလဲ?](#၁-aws-cloud-ကို-ဘာကြောင့်-မဖြစ်မနေ-သုံးရသလဲ)"
 ---
 

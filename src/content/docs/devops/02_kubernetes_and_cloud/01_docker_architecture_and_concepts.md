@@ -1,5 +1,5 @@
 ---
-title: "🐳 သင်ခန်းစာ (၁) - Docker Architecture နှင့် အခြေခံသဘောတရားများ"
+title: "01. Docker Architecture And Concepts"
 description: "1. [Containerization ဆိုတာဘာလဲ? (Traditional Deployment vs Containerization)](#၁-containerization-ဆိုတာဘာလဲ)"
 ---
 

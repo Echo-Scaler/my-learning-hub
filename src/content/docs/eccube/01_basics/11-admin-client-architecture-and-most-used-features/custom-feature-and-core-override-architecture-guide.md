@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE 4.x Custom Feature တည်ဆောက်ခြင်းနှင့် Core Override ပြုလုပ်ခြင်းဆိုင်ရာ Folder Structure စံသတ်မှတ်ချက် လမ်းညွှန်"
+title: "Custom Feature And Core Override Architecture Guide"
 description: "> EC-CUBE 4.x Development Guide: Feature Creation, Core Overriding, Folder Architecture & Clean Code Standards"
 ---
 

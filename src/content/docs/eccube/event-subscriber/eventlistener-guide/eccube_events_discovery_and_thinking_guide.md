@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE 4.3 - EccubeEvents ရှာဖွေရွေးချယ်နည်းနှင့် တွေးခေါ်စဉ်းစားနည်း လက်စွဲလမ်းညွှန်"
+title: "Eccube Events Discovery And Thinking Guide"
 description: "EC-CUBE တွင် Feature သစ်များ ထည့်သွင်းခြင်း၊ User လှုပ်ရှားမှုများကို ခြေရာခံခြင်း သို့မဟုတ် Business Logic များ ချိတ်ဆက်ရာတွင် Core Files များကို တိုက်ရိုက် မပ"
 ---
 

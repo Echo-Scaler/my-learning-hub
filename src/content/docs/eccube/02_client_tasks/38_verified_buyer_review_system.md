@@ -1,5 +1,5 @@
 ---
-title: "Task 38: 購入者限定レビュー・評価システム (Verified Buyer Review & Rating System)"
+title: "38. Verified Buyer Review System"
 description: "> 「商品への口コミ・レビュー機能を追加してください。いたずら投稿や競合からの誹謗中傷を防ぐため、『実際にその商品を購入した会員のみ』が投稿できるように制限（購入者認証）してください。また、星評価（★1〜5）、レビュー画像の添付、管理者による事前承認制（承認後に公開）、『参考になった（Helpful votes）』ボタ"
 ---
 

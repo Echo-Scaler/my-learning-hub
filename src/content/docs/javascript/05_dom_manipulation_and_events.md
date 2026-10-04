@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၅) - DOM Manipulation နှင့် Event Handling ကျွမ်းကျင်မှု"
+title: "05. DOM and Events"
 description: "1. [DOM Tree Architecture နှင့် Node Types](#၁-dom-tree-architecture)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "04. Image & Frontend Asset Optimization (画像最適化と高速化)"
+title: "04. Image And Frontend Asset Optimization"
 description: "E-Commerce ဆိုက်များတွင် ဒေတာပမာဏ (Page Weight) ၏ ၇၀% ကျော်သည် ကုန်ပစ္စည်း ဓာတ်ပုံများ ဖြစ်ကြသည်။ ဆိုင်ရှင်များက မူရင်း 5MB သို့မဟုတ် 10MB အရွယ်အစားရှိသော ဓာတ်ပ"
 ---
 

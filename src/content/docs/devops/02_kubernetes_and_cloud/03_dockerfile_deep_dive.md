@@ -1,5 +1,5 @@
 ---
-title: "🐳 သင်ခန်းစာ (၃) - Dockerfile Deep Dive နှင့် ကိုယ်ပိုင် Image များ တည်ဆောက်ခြင်း"
+title: "03. Dockerfile Deep Dive"
 description: "1. [Dockerfile ဆိုတာဘာလဲ? (Blueprint for Images)](#၁-dockerfile-ဆိုတာဘာလဲ)"
 ---
 

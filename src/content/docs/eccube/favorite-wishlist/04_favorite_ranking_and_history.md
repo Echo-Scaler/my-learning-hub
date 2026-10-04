@@ -1,5 +1,5 @@
 ---
-title: "04 - Favorite Ranking & Marketing History (Favorite Ranking နှင့် Marketing စနစ်များ)"
+title: "04. Favorite Ranking And History"
 description: "> Client Requirements:"
 ---
 

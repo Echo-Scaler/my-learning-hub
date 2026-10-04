@@ -1,5 +1,5 @@
 ---
-title: "Essential Vocabulary 800+: Contracts, Legal & Agreements (150 Words)"
+title: "06. Contracts Legal And Agreements"
 description: "TOEIC စာမေးပွဲတွင် စာချုပ်ပါ စည်းကမ်းသတ်မှတ်ချက်များ (Contract Clauses)၊ အာမခံချက်များ၊ စည်းမျဉ်းလိုက်နာမှု (Compliance) နှင့် တရားစွဲဆိုမှုဆိုင်ရာ အသုံးအနှုန်း"
 ---
 

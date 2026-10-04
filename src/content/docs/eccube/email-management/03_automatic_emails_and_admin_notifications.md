@@ -1,5 +1,5 @@
 ---
-title: "03 - Automatic Emails & Admin Notifications (အလိုအလျောက် ပေးပို့ခြင်းနှင့် Admin သတိပေးချက်များ)"
+title: "03. Automatic Emails And Admin Notifications"
 description: "> Client Requirements:"
 ---
 

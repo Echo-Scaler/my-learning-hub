@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၈) - Window Functions နှင့် ခေတ်သစ် Data Analytics (MySQL 8.0)"
+title: "08. Window Functions"
 description: "1. [Window Functions ဆိုတာဘာလဲ? (GROUP BY နှင့် အဓိက ကွာခြားချက်)](#၁-window-functions-ဆိုတာဘာလဲ)"
 ---
 

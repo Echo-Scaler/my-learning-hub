@@ -1,5 +1,5 @@
 ---
-title: "08 - Stock Management (လက်ကျန်ပစ္စည်း စီမံခန့်ခွဲမှု)"
+title: "08. Stock Management"
 description: "> Client Requirement: ကုန်ပစ္စည်းများ၏ လက်ကျန်အရေအတွက် (Stock) ကို တိကျစွာ စီမံနိုင်ရမည်။ Customer က ဝယ်ယူလိုက်ပါက စတော့ အလိုအလျောက် လျော့သွားရမည်ဖြစ်ပြီး၊ ပစ္"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Payment (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ Payment (ငွေပေးချေမှုစနစ် / 決済機能) ဆိုင်ရာ Client Requirements များနှင့် Payment Architecture ကို အခြေခံမှစ၍ အသေးစိတ် ရှင်းလင်းထား"
 ---
 

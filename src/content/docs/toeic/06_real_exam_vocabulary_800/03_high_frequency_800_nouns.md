@@ -1,5 +1,5 @@
 ---
-title: "TOEIC 800+ Real Exam Vocabulary: High-Frequency Business Nouns (အဆင့်မြင့် စာမေးပွဲအစစ်သုံး နာမ်များ)"
+title: "03. High Frequency 800 Nouns"
 description: "TOEIC စာမေးပွဲတွင် နာမ် (Noun) မေးခွန်းများသည် စီးပွားရေးစာချုပ်များ၊ စီမံခန့်ခွဲမှု၊ ဘဏ္ဍာရေးစာရင်းစစ်ချက်များနှင့် ဝန်ထမ်းရေးရာ ဆက်သွယ်မှုများတွင် အသုံးပြုသော"
 ---
 

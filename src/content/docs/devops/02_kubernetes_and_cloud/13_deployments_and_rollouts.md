@@ -1,5 +1,5 @@
 ---
-title: "☸️ သင်ခန်းစာ (၁၃) - Deployments, ReplicaSets နှင့် Zero-Downtime Rollouts"
+title: "13. Deployments And Rollouts"
 description: "1. [Deployment ဆိုတာဘာလဲ? ရိုးရိုး Pod နှင့် ဘာကွာသလဲ?](#၁-deployment-ဆိုတာဘာလဲ)"
 ---
 

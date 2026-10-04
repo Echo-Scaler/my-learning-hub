@@ -1,5 +1,5 @@
 ---
-title: "03. Authentication, Authorization & Access Control (認証・認可とアクセス制御)"
+title: "03. Authentication Authorization And Access Control"
 description: "စနစ်သို့ မည်သူဖြစ်ကြောင်း စစ်ဆေးခြင်း (Authentication)、မည်သည့် လုပ်ပိုင်ခွင့်ရှိကြောင်း စစ်ဆေးခြင်း (Authorization) နှင့် အခြားသူ၏ အချက်အလက်များကို ခိုးယူကြည့်ရ"
 ---
 

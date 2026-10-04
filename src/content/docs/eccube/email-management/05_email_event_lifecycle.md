@@ -1,5 +1,5 @@
 ---
-title: "05 - Email Event Pipeline (အီးမေးလ် ထွက်ရှိသွားပုံ အဆင့် ၅ ဆင့်)"
+title: "05. Email Event Lifecycle"
 description: "> Core Flow:"
 ---
 

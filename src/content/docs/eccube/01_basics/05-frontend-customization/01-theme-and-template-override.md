@@ -1,5 +1,5 @@
 ---
-title: "Module 05 - အခန်း ၁: Theme & Template Override ပြုလုပ်နည်း"
+title: "01. Theme And Template Override"
 description: "EC-CUBE တွင် Frontend UI ဒီဇိုင်းကို စိတ်ကြိုက် ပြင်ဆင်လိုသည့်အခါ Core Code များကို မထိခိုက်စေဘဲ Template Override စနစ် ဖြင့် ဘေးကင်းလုံခြုံစွာ ပြင်ဆင်ရပါမည်။"
 ---
 

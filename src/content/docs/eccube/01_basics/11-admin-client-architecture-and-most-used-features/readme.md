@@ -1,5 +1,5 @@
 ---
-title: "Module 11: Admin & Client Side Architecture and Most Used Features in EC-CUBE"
+title: "Overview"
 description: "> EC-CUBE 4.x Admin Side (管理画面), UI Client Side (フロント画面) နှင့် အသုံးအများဆုံး စနစ်များ လမ်းညွှန်"
 ---
 

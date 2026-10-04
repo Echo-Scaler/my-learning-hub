@@ -1,5 +1,5 @@
 ---
-title: "01 - Payment Status vs Order Status vs Shipping Status (Status ၃ မျိုး၏ ကွာခြားချက်)"
+title: "01. Payment Status Vs Order Vs Shipping"
 description: "> Core Architectural Concept:"
 ---
 

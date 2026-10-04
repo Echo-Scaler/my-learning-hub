@@ -1,5 +1,5 @@
 ---
-title: "Module 03 - အခန်း ၂: အော်ဒါနှင့် Customer စီမံခန့်ခွဲမှု (受注・会員・店舗設定)"
+title: "02. Order And Customer Management"
 description: "E-Commerce လုပ်ငန်းတစ်ခု၏ နေ့စဉ် အဓိက လည်ပတ်မှုဖြစ်သော အော်ဒါလက်ခံခြင်း၊ အခြေအနေပြောင်းလဲခြင်း (Order Processing Workflow)၊ Customer စီမံခန့်ခွဲမှု (Customer Ma"
 ---
 

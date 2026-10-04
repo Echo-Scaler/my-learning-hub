@@ -1,5 +1,5 @@
 ---
-title: "🌐 အခန်း (၅) - Networking, Ports & Environment Variables"
+title: "05. Networking Ports And Dns"
 description: "Container များသည် သီးခြား အခန်းခွဲများ (Isolated Environments) ဖြစ်ကြသည်။ Container တစ်ခုနှင့် တစ်ခု ချိတ်ဆက်နိုင်ရန် Docker Networking စနစ်ကို အသုံးပြုသည်။"
 ---
 

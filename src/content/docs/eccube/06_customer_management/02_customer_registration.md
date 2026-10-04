@@ -1,5 +1,5 @@
 ---
-title: "02 - Customer Registration (ဖောက်သည် အသင်းဝင် စာရင်းသွင်းခြင်း)"
+title: "02. Customer Registration"
 description: "> Client Requirements:"
 ---
 

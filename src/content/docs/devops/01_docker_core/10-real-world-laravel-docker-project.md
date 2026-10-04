@@ -1,5 +1,5 @@
 ---
-title: "🏗️ အခန်း (၁၀) - Real-World Laravel Docker Project (လက်တွေ့ ပရောဂျက် တည်ဆောက်ခြင်း)"
+title: "10. Real World Laravel Docker Project"
 description: "ဤအခန်းတွင် Nginx Web Server, PHP 8.3-FPM (Composer ပါဝင်သော), MySQL 8.0 Database, Redis In-Memory Cache နှင့် Local Email စမ်းသပ်နိုင်သော Mailpit ပါဝင်သည့် အသင့"
 ---
 

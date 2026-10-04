@@ -1,5 +1,5 @@
 ---
-title: "⏰ သင်ခန်းစာ (၁၈) - Task Scheduling (Laravel Cron) နှင့် Real-Time WebSockets"
+title: "18. Task Scheduling and Realtime"
 description: "1. [Laravel Task Scheduling ဆိုတာဘာလဲ? ဘာကြောင့် သုံးရသလဲ?](#၁-laravel-task-scheduling-ဆိုတာဘာလဲ-ဘာကြောင့်-သုံးရသလဲ)"
 ---
 

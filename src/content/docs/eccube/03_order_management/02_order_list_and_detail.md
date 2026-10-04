@@ -1,5 +1,5 @@
 ---
-title: "02 - Order List & Order Detail (အော်ဒါ စာရင်းနှင့် အသေးစိတ် အချက်အလက်)"
+title: "02. Order List And Detail"
 description: "> Client Requirements:"
 ---
 

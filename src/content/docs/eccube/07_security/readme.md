@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Security (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ Security Architecture (ဝဘ်ဆိုက် လုံခြုံရေး စနစ်များ)၊ ဖြစ်ပေါ်တတ်သော အဓိက လုံခြုံရေး ချို့ယွင်းချက်များ (Vulnerabilities) နှင့် C"
 ---
 

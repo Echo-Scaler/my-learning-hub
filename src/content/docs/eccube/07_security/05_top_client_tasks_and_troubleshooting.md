@@ -1,5 +1,5 @@
 ---
-title: "05. Top Client Tasks & Troubleshooting (Security Audits တုန့်ပြန်ခြင်း)"
+title: "05. Top Client Tasks And Troubleshooting"
 description: "ဂျပန်နိုင်ငံရှိ E-Commerce လုပ်ငန်းများတွင် ပြင်ပ လုံခြုံရေး စစ်ဆေးရေး အဖွဲ့အစည်းများ (IPA / Third-party Security Audit Companies) ထံမှ ကျဆင်းလာသော လုံခြုံရေး အ"
 ---
 

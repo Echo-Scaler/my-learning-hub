@@ -1,5 +1,5 @@
 ---
-title: "02. Database Indexing & Pagination (インデックス設計とページネーション)"
+title: "02. Database Indexing And Pagination"
 description: "အချက်အလက် အရေအတွက် သိန်းချီ များပြားလာချိန်တွင် Database Search နှေးကွေးသွားခြင်းကို ကာကွယ်ပေးမည့် Index Design နှင့် Deep Pagination Optimization ဖြစ်ပါသည်။"
 ---
 

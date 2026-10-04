@@ -1,5 +1,5 @@
 ---
-title: "Task 37: 多軸商品ランキングシステム (Multi-Criteria Product Ranking: Sales, Favorites, Views, CVR)"
+title: "37. Multi Criteria Product Ranking"
 description: "> 「トップページにランキングタブ（タブ切り替えUI）を新設し、『① 週間売上ランキング』『② お気に入り登録数ランキング』『③ 閲覧数（PV）ランキング』『④ 総合ランキング（売上＋お気に入り＋PVの加重スコア）』をそれぞれ1位〜20位まで自動集計してバッジ（🥇1位、🥈2位、🥉3位）付きで表示してください。」"
 ---
 

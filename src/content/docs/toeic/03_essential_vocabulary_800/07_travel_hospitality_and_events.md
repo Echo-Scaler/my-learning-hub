@@ -1,5 +1,5 @@
 ---
-title: "Essential Vocabulary 800+: Travel, Hospitality & Events (150 Words)"
+title: "07. Travel Hospitality And Events"
 description: "TOEIC စာမေးပွဲတွင် စီးပွားရေးခရီးစဉ်များ (Business Trips)၊ ဟိုတယ်တည်းခိုခြင်း (Accommodations)၊ လေယာဉ်နှင့် ရထားခရီးစဉ်များ၊ အပြည်ပြည်ဆိုင်ရာ ညီလာခံများ (Confer"
 ---
 

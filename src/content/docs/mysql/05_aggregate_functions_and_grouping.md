@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၅) - Aggregate Functions နှင့် GROUP BY Grouping စနစ်"
+title: "05. Aggregations and Grouping"
 description: "1. [Aggregate Functions ဆိုတာဘာလဲ? (COUNT, SUM, AVG, MIN, MAX)](#၁-aggregate-functions-ဆိုတာဘာလဲ)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "💛 JavaScript Beginner to Master: လုပ်ငန်းခွင်လက်တွေ့သုံး အဆင့်ဆင့် လမ်းညွှန်"
+title: "00. Course Overview"
 description: "ဤလမ်းညွှန်သည် JavaScript ကို အခြေခံ (Beginner) မှစ၍ လုပ်ငန်းခွင်တွင် တကယ့် Software Engineer / Frontend / Fullstack Developer တစ်ဦးအဖြစ် ရပ်တည်နိုင်သည်အထိ (Mast"
 ---
 

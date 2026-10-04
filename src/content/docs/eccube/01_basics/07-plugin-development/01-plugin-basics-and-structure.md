@@ -1,5 +1,5 @@
 ---
-title: "Module 07 - အခန်း ၁: Plugin အခြေခံသဘောတရားနှင့် ဖွဲ့စည်းပုံ (Plugin Architecture)"
+title: "01. Plugin Basics And Structure"
 description: "EC-CUBE တွင် Feature အသစ်တစ်ခုကို အခြား EC-CUBE Website များတွင်ပါ အလွယ်တကူ ပြန်လည်အသုံးပြုနိုင်ရန် (Reusable Package) သို့မဟုတ် EC-CUBE Owners Store တွင် ရောင်"
 ---
 

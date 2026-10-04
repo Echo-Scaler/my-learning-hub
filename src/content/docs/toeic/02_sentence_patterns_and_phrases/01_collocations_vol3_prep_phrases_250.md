@@ -1,5 +1,5 @@
 ---
-title: "1,000+ Business Collocations: Volume 3 — Prepositional & Fixed Phrases (250 Pairs)"
+title: "01. Collocations Vol3 Prep Phrases 250"
 description: "TOEIC Part 5 တွင် in, on, at, under, with စသော Preposition များနှင့် တွဲဖက်သုံးစွဲသည့် ပုံသေစကားစုများ (Prepositional Phrases) သည် မျက်စိထဲ စွဲနေပါက ကွက်လပ်ကို"
 ---
 

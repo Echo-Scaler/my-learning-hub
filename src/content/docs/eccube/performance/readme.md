@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Performance Optimization (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ Performance Optimization (စွမ်းဆောင်ရည် မြှင့်တင်ခြင်းနှင့် ဆိုက်မြန်ဆန်အောင် ပြုပြင်ခြင်း) ဆိုင်ရာ နည်းပညာများ၊ Client Requireme"
 ---
 

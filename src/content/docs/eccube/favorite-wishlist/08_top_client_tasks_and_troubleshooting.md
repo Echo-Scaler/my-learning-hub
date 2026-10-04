@@ -1,5 +1,5 @@
 ---
-title: "08. Top Client Tasks & Troubleshooting (Favorite လက်တွေ့ ပြင်ဆင်နည်းများ)"
+title: "08. Top Client Tasks And Troubleshooting"
 description: "ဂျပန် EC-CUBE Project များတွင် Favorite / Wishlist (お気に入り機能) နှင့် ပတ်သက်၍ Client (ဆိုင်ရှင်များ) အများဆုံး တောင်းဆိုလေ့ရှိသော အဓိက Task ၅ ခုနှင့် လက်တွေ့ ကုဒ်ပ"
 ---
 

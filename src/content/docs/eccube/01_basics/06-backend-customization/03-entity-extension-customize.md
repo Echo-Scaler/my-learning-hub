@@ -1,5 +1,5 @@
 ---
-title: "Module 06 - အခန်း ၃: Entity Extension (Trait ဖြင့် Table Column အသစ်များ ထည့်သွင်းခြင်း)"
+title: "03. Entity Extension Customize"
 description: "ဂျပန် Project များတွင် အသုံးအများဆုံး Customization တစ်ခုမှာ မူရင်း EC-CUBE Database Table များ (ဥပမာ: dtbproduct, dtbcustomer, dtborder) တွင် Column အသစ်များ ("
 ---
 

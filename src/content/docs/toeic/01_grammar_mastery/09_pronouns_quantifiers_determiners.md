@@ -1,5 +1,5 @@
 ---
-title: "Pronouns, Quantifiers & Determiners (代名詞・数量詞・限定詞)"
+title: "09. Pronouns Quantifiers Determiners"
 description: "TOEIC စာမေးပွဲတွင် another, other, the other, others ကဲ့သို့သော နာမ်စားရွေးချယ်မှုများနှင့် few, little, each, every ကဲ့သို့သော ရေတွက်ရနာမ်/ရေတွက်မရနာမ် ခွဲခြား"
 ---
 

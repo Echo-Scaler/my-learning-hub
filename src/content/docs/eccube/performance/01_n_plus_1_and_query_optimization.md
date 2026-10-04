@@ -1,5 +1,5 @@
 ---
-title: "01. N+1 Problem & Query Optimization (N+1問題とクエリ最適化)"
+title: "01. N Plus 1 And Query Optimization"
 description: "Doctrine ORM ကို အသုံးပြုသော EC-CUBE စနစ်များတွင် ဆိုက်လေးလံရခြင်း၏ အဓိက တရားခံဖြစ်သည့် N+1 Query Problem နှင့် ၎င်းကို ဖြေရှင်းနည်းများ ဖြစ်ပါသည်။"
 ---
 

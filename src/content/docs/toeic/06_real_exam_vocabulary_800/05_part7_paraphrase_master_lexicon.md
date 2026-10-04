@@ -1,5 +1,5 @@
 ---
-title: "TOEIC 800+ Real Exam Vocabulary: Part 7 Paraphrase Master Lexicon (စာပိုဒ်ဖတ် အဓိပ္ပာယ်တူ လှည့်စားစကားလုံးများ)"
+title: "05. Part7 Paraphrase Master Lexicon"
 description: "TOEIC Part 7 တွင် ရမှတ် ၈၀၀+ မရရှိနိုင်ခြင်း၏ အဓိက အကြောင်းရင်းမှာ စာပိုဒ် (Passage) ထဲတွင် သုံးထားသော စကားလုံးနှင့် မေးခွန်း/အဖြေ (Questions & Options) ထဲရှိ စ"
 ---
 

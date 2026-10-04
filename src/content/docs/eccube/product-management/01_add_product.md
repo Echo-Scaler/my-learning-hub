@@ -1,5 +1,5 @@
 ---
-title: "01 - Add Product (ကုန်ပစ္စည်း အသစ်ထည့်သွင်းခြင်း)"
+title: "01. Add Product"
 description: "> Client Requirement: Admin Dashboard ကနေ ကုန်ပစ္စည်းအသစ်တွေကို နာမည်၊ စျေးနှုန်း၊ စတော့၊ ဓာတ်ပုံ၊ Category တွေ ထည့်သွင်းပြီး Website ပေါ်မှာ ရောင်းချနိုင်အောင"
 ---
 

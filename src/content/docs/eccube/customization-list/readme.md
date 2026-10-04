@@ -1,5 +1,5 @@
 ---
-title: "EC-Cube Customization List (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-Cube တွင် အသုံးများသော Real-world Customization များကို အဆင့်ဆင့် ရှင်းပြထားသည့် သင်ခန်းစာများ စုစည်းမှု။"
 ---
 

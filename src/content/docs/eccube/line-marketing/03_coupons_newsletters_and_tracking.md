@@ -1,5 +1,5 @@
 ---
-title: "03. Coupons, Newsletters & Campaign Tracking (LINE クーポン・配信・計測)"
+title: "03. Coupons Newsletters And Tracking"
 description: "ဖောက်သည်များကို ဆွဲဆောင်ရန် LINE မှတစ်ဆင့် ကူပွန်များ ပေးပို့ခြင်း၊ Newsletter (သတင်းလွှာ) များ ပေးပို့ခြင်းနှင့် စီးပွားရေးအရ ရလဒ်ကောင်းမွန်မှု ရှိ/မရှိ တိုင်း"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "☸️ သင်ခန်းစာ (၁၇) - Kubernetes Storage (PV, PVC & StorageClasses)"
+title: "17. Persistent Volumes And Storage"
 description: "1. [Kubernetes တွင် Storage ၏ စိန်ခေါ်မှု (Stateless vs Stateful Workloads)](#၁-kubernetes-တွင်-storage-၏-စိန်ခေါ်မှု)"
 ---
 

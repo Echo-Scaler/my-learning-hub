@@ -1,5 +1,5 @@
 ---
-title: "📁 သင်ခန်းစာ (၉) - File Storage နှင့် File Uploads စနစ်"
+title: "09. File Storage and Uploads"
 description: "1. [Laravel Filesystem Abstraction ဆိုတာဘာလဲ? ဘာကြောင့် သုံးရသလဲ?](#၁-laravel-filesystem-abstraction-ဆိုတာဘာလဲ)"
 ---
 

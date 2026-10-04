@@ -1,5 +1,5 @@
 ---
-title: "🎨 သင်ခန်းစာ (၄) - Blade Template Engine (Frontend UI တည်ဆောက်ခြင်း)"
+title: "04. Blade Template Engine"
 description: "1. [Blade Template Engine ဆိုတာဘာလဲ? ဘာကြောင့် သုံးရသလဲ?](#၁-blade-template-engine-ဆိုတာဘာလဲ)"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "🐳 သင်ခန်းစာ (၈) - Docker Security နှင့် Container Hardening"
+title: "08. Docker Security And Hardening"
 description: "1. [Container Security အဘယ်ကြောင့် အရေးကြီးသနည်း?](#၁-container-security-အဘယ်ကြောင့်-အရေးကြီးသနည်း)"
 ---
 

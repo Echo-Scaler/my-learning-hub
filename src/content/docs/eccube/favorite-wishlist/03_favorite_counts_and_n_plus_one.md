@@ -1,5 +1,5 @@
 ---
-title: "03 - Favorite Counts & Solving N+1 Queries (အရေအတွက် ပြသခြင်းနှင့် N+1 ပြဿနာ ဖြေရှင်းနည်း)"
+title: "03. Favorite Counts And N Plus One"
 description: "> Client Requirements:"
 ---
 

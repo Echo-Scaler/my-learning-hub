@@ -1,5 +1,5 @@
 ---
-title: "EC-CUBE Client Requirements: Email System (မြန်မာဘာသာ)"
+title: "Overview"
 description: "EC-CUBE (Version 4.x / 4.2+) ၏ Email System (အီးမေးလ် ပေးပို့မှု၊ Template စီမံခန့်ခွဲမှုနှင့် အလိုအလျောက် သတိပေးချက်စနစ်) ဆိုင်ရာ Client Requirements များနှင့်"
 ---
 

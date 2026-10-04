@@ -1,5 +1,5 @@
 ---
-title: "🚀 သင်ခန်းစာ (၁၀) - Browser Storage စနစ်နှင့် လုံခြုံရေး ဗိသုကာ"
+title: "10. Storage and State"
 description: "1. [Storage နည်းပညာ (၄) မျိုး အသေးစိတ် နှိုင်းယှဉ်ချက်](#၁-storage-နည်းပညာ-၄-မျိုး)"
 ---
 

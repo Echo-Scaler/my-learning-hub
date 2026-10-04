@@ -1,5 +1,5 @@
 ---
-title: "Real Exam Simulation: Part 5 — Incomplete Sentences (Questions 101–130)"
+title: "01. Part5 Incomplete Sentences Simulation"
 description: "Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each sentence. Select the best answer to complete th"
 ---
 

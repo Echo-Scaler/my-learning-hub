@@ -1,5 +1,5 @@
 ---
-title: "Essential Vocabulary 800+: Advanced 800-900 Master Lexicon (200 Words)"
+title: "12. Advanced 800 900 Master Lexicon"
 description: "ဤ Master Lexicon တွင် ပါဝင်သော စကားလုံး ၂၀၀ သည် သာမန် ၆၀၀-၇၀၀ အဆင့် အင်္ဂလိပ်စာ သင်ယူသူများ မသိရှိကြဘဲ၊ TOEIC 850 မှ 900+ ရမှတ် ရရှိသူများသာ ကျွမ်းကျင်စွာ အသုံး"
 ---
 

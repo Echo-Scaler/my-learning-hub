@@ -1,5 +1,5 @@
 ---
-title: "10 - Product Variations (規格 - Variations နှင့် Size/Color စနစ်)"
+title: "10. Product Variations"
 description: "> Client Requirements:"
 ---
 

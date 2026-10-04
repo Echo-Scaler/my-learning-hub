@@ -1,5 +1,5 @@
 ---
-title: "Gerunds & Infinitives Mastery (動名詞 vs 不定詞)"
+title: "07. Gerunds And Infinitives Mastery"
 description: "TOEIC မေးခွန်းများတွင် ကြိယာတစ်ခု၏ နောက်တွင် to + Verb လိုက်ရမည်လား သို့မဟုတ် V-ing (Gerund) လိုက်ရမည်လားဟူသော မေးခွန်းများသည် မကြာခဏ အမေးများသော မေးခွန်းများ ဖ"
 ---
 

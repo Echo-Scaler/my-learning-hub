@@ -1,5 +1,5 @@
 ---
-title: "04 - Admin Page ထပ်ဆောင်းနည်း (Admin Page Extension)"
+title: "04. Admin Page Extension"
 description: "> အဆင့်: Intermediate | EC-Cube Version: 4.2+"
 ---
 

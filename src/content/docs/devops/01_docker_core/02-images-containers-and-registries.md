@@ -1,5 +1,5 @@
 ---
-title: "📦 အခန်း (၂) - Images, Containers & Registries"
+title: "02. Images Containers And Registries"
 description: "- Docker Image ဆိုသည်မှာ အိမ်တစ်လုံး ဆောက်လုပ်ရန် ရေးဆွဲထားသော ဗိသုကာ ပုံစံကြမ်း (Blueprint) နှင့် တူပါသည်။"
 ---
 

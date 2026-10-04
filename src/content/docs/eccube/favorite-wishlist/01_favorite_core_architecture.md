@@ -1,5 +1,5 @@
 ---
-title: "01 - Favorite Core Architecture:「お気に入り登録されている商品に印を表示する」"
+title: "01. Favorite Core Architecture"
 description: "> Practical Example Requirement (လက်တွေ့ စံပြ လေ့လာမှု):"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "🐬 သင်ခန်းစာ (၁၈) - MySQL Security၊ User Privileges နှင့် Database Hardening"
+title: "18. User Privileges and Hardening"
 description: "1. [Database Security ၏ အခြေခံစည်းမျဉ်း (Principle of Least Privilege)](#၁-database-security-အခြေခံစည်းမျဉ်း)"
 ---
 

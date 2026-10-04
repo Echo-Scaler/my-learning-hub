@@ -1,5 +1,5 @@
 ---
-title: "04 - Customer Purchase History & Groups (ဝယ်ယူမှု ရာဇဝင်နှင့် အသင်းဝင် အဆင့်အတန်းများ)"
+title: "04. Customer Purchase History And Groups"
 description: "> Client Requirements:"
 ---
 
