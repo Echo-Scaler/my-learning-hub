@@ -102,7 +102,7 @@ Explore the world of modern software engineering with comprehensive learning res
 <div class="stat-label">In-Depth Topics</div>
 </div>
 <div class="stat-cell">
-<div class="stat-number">7 Tracks</div>
+<div class="stat-number">8 Tracks</div>
 <div class="stat-label">Beginner to Senior Level</div>
 </div>
 <div class="stat-cell">
@@ -206,6 +206,18 @@ Explore the world of modern software engineering with comprehensive learning res
 </div>
 <div class="catalog-card-footer">
 <span>70+ Tests &amp; Guides</span>
+<span>Start Program ↗</span>
+</div>
+</a>
+
+<a href="/japanese/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/" class="catalog-card">
+<div>
+<span class="catalog-card-tag">Track 08 • Japanese JLPT N1</span>
+<h3>Japanese JLPT N1 Mastery Hub</h3>
+<p>JLPT N1 အဆင့်မြင့် သဒ္ဒါ (၁၀၀ ကျော်)၊ Essential Vocab (၅၇၀ ကျော်)၊ 四字熟語၊ အသံတုအမူအရာပြ ဝေါဟာရများနှင့် စာမေးပွဲအစစ် ထောင်ချောက်များ (မြန်မာလို ရှင်းလင်းချက် + Romaji အပြည့်အစုံ)။</p>
+</div>
+<div class="catalog-card-footer">
+<span>20 Modules &amp; Tests (570+ Vocabs)</span>
 <span>Start Program ↗</span>
 </div>
 </a>

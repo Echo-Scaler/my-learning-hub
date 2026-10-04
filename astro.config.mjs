@@ -12,6 +12,7 @@ const courses = [
 	{ label: 'EC-CUBE', directory: 'eccube' },
 	{ label: 'Docker & DevOps', directory: 'devops' },
 	{ label: 'TOEIC', directory: 'toeic' },
+	{ label: 'Japanese N1', directory: 'japanese' },
 ];
 
 // https://astro.build/config

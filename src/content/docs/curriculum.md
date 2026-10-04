@@ -148,4 +148,31 @@ description: Overview of all 7 tracks, 398 lessons, chapter breakdown, and compe
   - [04. Essential Business Vocabulary 800 (12 Sectors)](/toeic/03_essential_vocabulary_800/01_corporate_management_and_hr/)
   - [05. 26 Real Exam Grammar Simulation Tests](/toeic/05_grammar_real_exam/01_grammar_real_exam_test1/)
 
+---
+
+## ⛩️ 8. Japanese JLPT N1 Mastery Track
+- **စုစုပေါင်း အခန်းရေ**: ၂၀ ခန်း (Exam Guide, 7 Grammar Modules, 10 Vocab & Idiom Modules, 2 Real Exams)
+- **အဆင့်**: JLPT N1 (Advanced Japanese Certification) - 570+ Vocabulary Words
+- **အဓိက ခေါင်းစဉ်များ**:
+  - [01. JLPT N1 Exam Structure & 12-Week Study Strategy](/japanese/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/)
+  - [02. N1 Time & Simultaneity Grammar (~なり, ~そばから, ~や否や)](/japanese/01_n1_grammar_mastery/01_time_relationship_and_simultaneity/)
+  - [03. N1 Cause, Reason & Basis (~ゆえに, ~とあって, ~手前, ~ばこそ)](/japanese/01_n1_grammar_mastery/02_cause_reason_and_basis/)
+  - [04. N1 Conditions & Limits (~とあれば, ~なくしては, ~ならでは, ~あっての)](/japanese/01_n1_grammar_mastery/03_conditions_assumptions_and_limits/)
+  - [05. N1 Contrast & Concession (~とはいえ, ~と思いきや, ~にもまして)](/japanese/01_n1_grammar_mastery/04_contrast_concession_and_unrelatedness/)
+  - [06. N1 Extreme Degree & Emotion (~極まる, ~の至り, ~に堪えない, ~てやまない)](/japanese/01_n1_grammar_mastery/05_emphasis_extreme_degree_and_state/)
+  - [07. N1 Obligation & Impossibility (~を余儀なくされる, ~てしかるべき, ~まじき)](/japanese/01_n1_grammar_mastery/06_obligation_judgment_and_impossibility/)
+  - [08. N1 Written & Archaic Forms (~ごとき, ~んばかり, ~んがため, ~ずにはおかない)](/japanese/01_n1_grammar_mastery/07_formal_written_and_archaic_patterns/)
+  - [09. High-Frequency N1 Verbs Vol 1 (60 Words)](/japanese/02_n1_vocabulary_mastery/01_high_frequency_verbs/)
+  - [10. High-Frequency N1 Verbs Vol 2 (60 Words)](/japanese/02_n1_vocabulary_mastery/01b_high_frequency_verbs_vol2/)
+  - [11. High-Frequency Nouns & Concepts Vol 1 (70 Words)](/japanese/02_n1_vocabulary_mastery/02_high_frequency_nouns_and_concepts/)
+  - [12. High-Frequency Nouns & Concepts Vol 2 (70 Words)](/japanese/02_n1_vocabulary_mastery/02b_high_frequency_nouns_vol2/)
+  - [13. High-Frequency Adjectives & Expressions (60 Words)](/japanese/02_n1_vocabulary_mastery/03_high_frequency_adjectives_and_adverbs/)
+  - [14. High-Frequency Adverbs & Discourse Markers (60 Words)](/japanese/02_n1_vocabulary_mastery/03b_high_frequency_adverbs_and_conjunctions/)
+  - [15. N1 Yojijukugo Idioms 50 (四字熟語: 試行錯誤, 臨機応変, 単刀直入)](/japanese/02_n1_vocabulary_mastery/04_yojijukugo_four_character_idioms/)
+  - [16. N1 Onomatopoeia & Mimetics 50 (ぎっしり, うっすら, てきぱき, めきめき)](/japanese/02_n1_vocabulary_mastery/05_onomatopoeia_and_mimetic_words/)
+  - [17. N1 Confusing Synonyms & Nuances 20 Pairs (執着 vs 固執, 是正 vs 改善)](/japanese/02_n1_vocabulary_mastery/06_confusing_words_nuance_and_synonyms/)
+  - [18. Sector Specialized Business & IT Lexicon 60 Words (稟議, 根回し, 買収)](/japanese/02_n1_vocabulary_mastery/07_n1_sector_specialized_business_and_it_lexicon/)
+  - [19. N1 Grammar Real Exam Simulation Test 1](/japanese/03_n1_real_exam_grammar_practice/01_n1_grammar_exam_simulation_test1/)
+  - [20. N1 Sentence Composition Star Questions (★ 星付き問題)](/japanese/03_n1_real_exam_grammar_practice/02_n1_sentence_composition_star_questions/)
+
 </div>
