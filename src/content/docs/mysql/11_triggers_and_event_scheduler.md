@@ -145,4 +145,4 @@ SHOW EVENTS;
 | **Trigger Performance** | Trigger ထဲတွင် လေးလံသော Query များ မရေးရန် သတိပြုမိသလား? (Trigger ကြောင့် Main INSERT/UPDATE နှေးသွားနိုင်သည်) | [ ] |
 | **Event Scheduler** | `event_scheduler = ON` ဖွင့်ထားခြင်း ရှိ/မရှိ စစ်ဆေးပြီးပြီလား? | [ ] |
 
-နောက်သင်ခန်းစာ [12_transactions_acid_and_concurrency.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/mysql_lessons/12_transactions_acid_and_concurrency.md) တွင် ဘဏ်လုပ်ငန်းသုံး ငွေလွှဲပြောင်းမှုများ မမှားယွင်းစေရန် အာမခံပေးသည့် ACID Transactions, Locking များနှင့် Deadlocks အကြောင်းကို ဆက်လက်လေ့လာပါမည်။
+နောက်သင်ခန်းစာ [12_transactions_acid_and_concurrency.md](/mysql/12_transactions_acid_and_concurrency/) တွင် ဘဏ်လုပ်ငန်းသုံး ငွေလွှဲပြောင်းမှုများ မမှားယွင်းစေရန် အာမခံပေးသည့် ACID Transactions, Locking များနှင့် Deadlocks အကြောင်းကို ဆက်လက်လေ့လာပါမည်။

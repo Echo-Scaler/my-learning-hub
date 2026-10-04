@@ -144,4 +144,4 @@ Enterprise အဆင့်တွင် လက်ဖြင့် Failover မလ�
 | **Replica Read Only** | Replica ပေါ်တွင် မှားယွင်းစွာ Write မမိစေရန် `read_only = ON` ပေးထားသလား? | [ ] |
 | **Replication Lag** | `SHOW REPLICA STATUS` တွင် `Seconds_Behind_Source` ကို စောင့်ကြည့်သလား? | [ ] |
 
-နောက်ဆုံးသင်ခန်းစာ [18_security_user_privileges_and_hardening.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/mysql_lessons/18_security_user_privileges_and_hardening.md) တွင် Hacker များ မဖောက်ထွင်းနိုင်စေရန် MySQL Users, Privileges, SQL Injection ကာကွယ်ခြင်းနှင့် Server Hardening နည်းလမ်းများကို လေ့လာပါမည်။
+နောက်ဆုံးသင်ခန်းစာ [18_security_user_privileges_and_hardening.md](/mysql/18_security_user_privileges_and_hardening/) တွင် Hacker များ မဖောက်ထွင်းနိုင်စေရန် MySQL Users, Privileges, SQL Injection ကာကွယ်ခြင်းနှင့် Server Hardening နည်းလမ်းများကို လေ့လာပါမည်။

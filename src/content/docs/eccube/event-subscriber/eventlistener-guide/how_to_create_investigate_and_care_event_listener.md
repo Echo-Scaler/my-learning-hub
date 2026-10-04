@@ -35,7 +35,7 @@ flowchart TD
 ```
 
 ### လက်တွေ့ ကုဒ်တည်ဆောက်ပုံ အပြည့်အစုံ:
-📁 **ဖိုင်တည်နေရာ:** [app/Customize/EventListener/FavoriteEventListener.php](file:///Users/kyawwaiyan/Documents/my-Home-tech/eccube-4.3.1/app/Customize/EventListener/FavoriteEventListener.php)
+📁 **ဖိုင်တည်နေရာ:** [app/Customize/EventListener/FavoriteEventListener.php](./app/Customize/EventListener/FavoriteEventListener.php)
 
 ```php
 <?php

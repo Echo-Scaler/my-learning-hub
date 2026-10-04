@@ -157,7 +157,7 @@ class UserService extends CanEmit(CanLog(BaseService)) {
 }
 
 const service = new UserService();
-service.register("Kyaw Kyaw");
+service.register("Aung Aung");
 ```
 
 ---

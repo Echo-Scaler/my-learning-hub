@@ -165,4 +165,4 @@ LIMIT 20;
 | **LIKE Optimization** | `LIKE '%keyword%'` (ရှေ့တွင် `%` ပါခြင်း) သည် Index မသုံးနိုင်ဘဲ Full Table Scan ဖြစ်စေကြောင်း သတိပြုမိသလား? | [ ] |
 | **Big Data Pagination** | ဒေတာ သန်းချီရှိသော ဇယားများတွင် `OFFSET` အစား Keyset Pagination (`WHERE id > last_id`) သုံးထားသလား? | [ ] |
 
-နောက်သင်ခန်းစာ [05_aggregate_functions_and_grouping.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/mysql_lessons/05_aggregate_functions_and_grouping.md) တွင် ဒေတာများကို ပေါင်းရုံးတွက်ချက်ပေးသည့် Aggregate Functions များနှင့် `GROUP BY`, `HAVING` အကြောင်းကို ဆက်လက်လေ့လာပါမည်။
+နောက်သင်ခန်းစာ [05_aggregate_functions_and_grouping.md](/mysql/05_aggregate_functions_and_grouping/) တွင် ဒေတာများကို ပေါင်းရုံးတွက်ချက်ပေးသည့် Aggregate Functions များနှင့် `GROUP BY`, `HAVING` အကြောင်းကို ဆက်လက်လေ့လာပါမည်။

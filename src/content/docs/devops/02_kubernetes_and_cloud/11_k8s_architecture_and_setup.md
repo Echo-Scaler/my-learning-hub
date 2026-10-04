@@ -168,4 +168,4 @@ Default အားဖြင့် `default`, `kube-system`, `kube-public`, `kube-
 | **`kubelet`** | Node ပေါ်တွင် Container များ အမှန်တကယ် Run ပေးသူ |
 | **`kubectl`** | Developer များ Cluster အား ခိုင်းစေရန် သုံးသော CLI |
 
-နောက်သင်ခန်းစာ [12_pods_and_declarative_yaml.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/docker_kubernetes_lessons/12_pods_and_declarative_yaml.md) တွင် Kubernetes ၏ အခြေခံအကျဆုံး အယူအဆဖြစ်သော Pods များနှင့် YAML Manifest ရေးသားပုံကို လေ့လာပါမည်။
+နောက်သင်ခန်းစာ [12_pods_and_declarative_yaml.md](./docker_kubernetes_lessons/12_pods_and_declarative_yaml.md) တွင် Kubernetes ၏ အခြေခံအကျဆုံး အယူအဆဖြစ်သော Pods များနှင့် YAML Manifest ရေးသားပုံကို လေ့လာပါမည်။

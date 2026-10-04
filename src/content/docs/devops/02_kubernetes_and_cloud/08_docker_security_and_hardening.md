@@ -201,4 +201,4 @@ services:
 | **Drop Capabilities** | မလိုအပ်သော Linux Capabilities များကို `cap-drop: ALL` ဖြင့် ဖြုတ်ချထားသလား? | [ ] |
 | **No Secrets in Dockerfile** | API Keys နှင့် Passwords များကို Dockerfile ထဲတွင် Hardcode မထည့်ထားဘူး မဟုတ်လား? | [ ] |
 
-နောက်သင်ခန်းစာ [09_docker_cicd_and_registries.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/docker_kubernetes_lessons/09_docker_cicd_and_registries.md) တွင် Docker Image များကို GitHub Actions ဖြင့် Build လုပ်၍ Docker Hub / AWS ECR သို့ အလိုအလျောက် Push ပြုလုပ်သည့် CI/CD Pipeline ကို လေ့လာပါမည်။
+နောက်သင်ခန်းစာ [09_docker_cicd_and_registries.md](./docker_kubernetes_lessons/09_docker_cicd_and_registries.md) တွင် Docker Image များကို GitHub Actions ဖြင့် Build လုပ်၍ Docker Hub / AWS ECR သို့ အလိုအလျောက် Push ပြုလုပ်သည့် CI/CD Pipeline ကို လေ့လာပါမည်။

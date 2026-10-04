@@ -122,4 +122,4 @@ Lock မကျပါ၊ Undo Log မရေးရပါ၊ CPU 0% ဖြင့်
 | **Future Partition** | အသစ်ဝင်လာမည့် ဒေတာများအတွက် `MAXVALUE` ထည့်ထားသလား? | [ ] |
 | **Instant Purge** | Log အဟောင်းများ ဖျက်ရန် `DELETE` အစား `DROP PARTITION` ကို အသုံးပြုသလား? | [ ] |
 
-နောက်သင်ခန်းစာ [16_mysql_backup_restore_and_disaster_recovery.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/mysql_lessons/16_mysql_backup_restore_and_disaster_recovery.md) တွင် Database ပျက်စီးသွားပါက မည်သည့် Data မျှ မဆုံးရှုံးစေရန် `mysqldump` နှင့် Binary Logs (Binlog) အသုံးပြုပုံကို လေ့လာပါမည်။
+နောက်သင်ခန်းစာ [16_mysql_backup_restore_and_disaster_recovery.md](/mysql/16_mysql_backup_restore_and_disaster_recovery/) တွင် Database ပျက်စီးသွားပါက မည်သည့် Data မျှ မဆုံးရှုံးစေရန် `mysqldump` နှင့် Binary Logs (Binlog) အသုံးပြုပုံကို လေ့လာပါမည်။

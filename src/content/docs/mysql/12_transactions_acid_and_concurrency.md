@@ -144,4 +144,4 @@ MySQL InnoDB သည် Deadlock ကို အလိုအလျောက် ခ�
 | **MySQL Default Isolation** | `REPEATABLE READ` ဖြစ်ကြောင်း သဘောပေါက်ပါ |
 | **Deadlock Prevention** | Transaction များကို တိုတိုတုတ်တုတ်နှင့် အမြန်ဆုံး ပြီးအောင် စီမံပါ |
 
-နောက်သင်ခန်းစာ [13_indexing_deep_dive_and_query_optimization.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/mysql_lessons/13_indexing_deep_dive_and_query_optimization.md) တွင် သန်းပေါင်းများစွာသော Data များကို ၁ စက္ကန့်အတွင်း ရှာဖွေနိုင်သည့် B-Tree Indexing နှင့် `EXPLAIN ANALYZE` Query Optimization အကြောင်းကို လေ့လာပါမည်။
+နောက်သင်ခန်းစာ [13_indexing_deep_dive_and_query_optimization.md](/mysql/13_indexing_deep_dive_and_query_optimization/) တွင် သန်းပေါင်းများစွာသော Data များကို ၁ စက္ကန့်အတွင်း ရှာဖွေနိုင်သည့် B-Tree Indexing နှင့် `EXPLAIN ANALYZE` Query Optimization အကြောင်းကို လေ့လာပါမည်။

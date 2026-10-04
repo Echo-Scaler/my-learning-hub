@@ -167,4 +167,4 @@ spec:
 | **Network Isolation** | Database များဆီသို့ Frontend မှ တိုက်ရိုက် မခေါ်နိုင်အောင် NetworkPolicy သတ်မှတ်ထားသလား? | [ ] |
 | **Non-Root Pods** | Pod များတွင် `runAsNonRoot: true` ထည့်သွင်းထားသလား? | [ ] |
 
-နောက်ဆုံးသင်ခန်းစာ [20_observability_gitops_and_cloud.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/docker_kubernetes_lessons/20_observability_gitops_and_cloud.md) တွင် Monitoring (Prometheus & Grafana), GitOps (ArgoCD) နှင့် Cloud Managed K8s (AWS EKS) အကြောင်းကို လေ့လာပါမည်။
+နောက်ဆုံးသင်ခန်းစာ [20_observability_gitops_and_cloud.md](./docker_kubernetes_lessons/20_observability_gitops_and_cloud.md) တွင် Monitoring (Prometheus & Grafana), GitOps (ArgoCD) နှင့် Cloud Managed K8s (AWS EKS) အကြောင်းကို လေ့လာပါမည်။

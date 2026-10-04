@@ -85,14 +85,14 @@ Data Analysis နှင့် Database Records များကို စီမ�
 - **ဘာလုပ်သလဲ**: Multidimensional Array သို့မဟုတ် Database Query Record များထဲမှ မိမိလိုချင်သော Column တစ်ခုတည်းကိုသာ သီးသန့် ခွဲထုတ်ပေးသည်။
 ```php
 $users = [
-    ["id" => 1, "name" => "Kyaw Kyaw", "email" => "kyaw@gmail.com"],
+    ["id" => 1, "name" => "Aung Aung", "email" => "aung@gmail.com"],
     ["id" => 2, "name" => "Aye Aye",   "email" => "aye@gmail.com"],
     ["id" => 3, "name" => "Zaw Zaw",   "email" => "zaw@gmail.com"],
 ];
 
 // Email များကိုသာ သီးခြား Array အဖြစ် ထုတ်ယူခြင်း
 $emails = array_column($users, 'email');
-// ရလဒ်: ["kyaw@gmail.com", "aye@gmail.com", "zaw@gmail.com"]
+// ရလဒ်: ["aung@gmail.com", "aye@gmail.com", "zaw@gmail.com"]
 ```
 
 ### ၂. `array_map($callback, $array)`

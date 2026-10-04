@@ -167,4 +167,4 @@ LIMIT 10;
 | **WHERE vs HAVING** | Group မဖွဲ့မီ စစ်ထုတ်နိုင်သော Filter များကို `HAVING` တွင် မထည့်ဘဲ `WHERE` ထဲ ထည့်ထားသလား? | [ ] |
 | **Full Group By Rule** | `SELECT` ထဲရှိ ကော်လံများသည် `GROUP BY` ထဲတွင် ပါဝင်မှု ရှိသလား? | [ ] |
 
-နောက်သင်ခန်းစာ [06_joins_and_relational_queries.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/mysql_lessons/06_joins_and_relational_queries.md) တွင် ဇယားများစွာကို အတူတကွ ချိတ်ဆက်မေးမြန်းနိုင်သည့် `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, `CROSS JOIN` များကို ဆက်လက်လေ့လာပါမည်။
+နောက်သင်ခန်းစာ [06_joins_and_relational_queries.md](/mysql/06_joins_and_relational_queries/) တွင် ဇယားများစွာကို အတူတကွ ချိတ်ဆက်မေးမြန်းနိုင်သည့် `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, `CROSS JOIN` များကို ဆက်လက်လေ့လာပါမည်။

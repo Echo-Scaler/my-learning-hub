@@ -198,4 +198,4 @@ Git Repository ထဲသို့ Secret များကို Commit တင်�
 | **Configuration ဖိုင်တစ်ခုလုံး ထည့်သွင်းရန်** | `Volume Mount` (`mountPath`) |
 | **Git Repository ထဲ Secret များ မပါသွားစေရန်** | `.gitignore` သို့မဟုတ် `SealedSecrets` သုံးပါ |
 
-နောက်သင်ခန်းစာ [17_persistent_volumes_and_storage.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/docker_kubernetes_lessons/17_persistent_volumes_and_storage.md) တွင် Pod များ သေဆုံးသော်လည်း Database Data များ Cloud Disk ပေါ်တွင် အမြဲတည်တံ့စေမည့် PV, PVC & StorageClasses အကြောင်းကို လေ့လာပါမည်။
+နောက်သင်ခန်းစာ [17_persistent_volumes_and_storage.md](./docker_kubernetes_lessons/17_persistent_volumes_and_storage.md) တွင် Pod များ သေဆုံးသော်လည်း Database Data များ Cloud Disk ပေါ်တွင် အမြဲတည်တံ့စေမည့် PV, PVC & StorageClasses အကြောင်းကို လေ့လာပါမည်။

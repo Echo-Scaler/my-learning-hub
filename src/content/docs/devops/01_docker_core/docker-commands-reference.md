@@ -251,7 +251,7 @@ description: "ဤဖိုင်တွင် Docker CLI နှင့် Docker C
   ```
 - **Real-World Example:**
   ```bash
-  docker tag laravel-app:latest kyawwaiyan/laravel-app:1.0.0
+  docker tag laravel-app:latest learnstack/laravel-app:1.0.0
   ```
 
 ---
@@ -334,7 +334,7 @@ description: "ဤဖိုင်တွင် Docker CLI နှင့် Docker C
   - `--push` : Build ပြီးသည်နှင့် Registry သို့ တိုက်ရိုက် push တင်ရန်
 - **Real-World Example:**
   ```bash
-  docker buildx build --platform linux/amd64,linux/arm64 -t kyawwaiyan/laravel-app:v1.0 --push .
+  docker buildx build --platform linux/amd64,linux/arm64 -t learnstack/laravel-app:v1.0 --push .
   ```
 
 ---

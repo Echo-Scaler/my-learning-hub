@@ -47,8 +47,8 @@ PHP တွင် Variable ထဲသို့ အောက်ပါ အချက�
 ```php
 <?php
 // Variable များ သတ်မှတ်ခြင်း
-$firstName = "ကျော်";
-$lastName = "ဝေယံ";
+$firstName = "သီဟ";
+$lastName = "အောင်";
 $age = 23;
 $city = "ရန်ကုန်";
 

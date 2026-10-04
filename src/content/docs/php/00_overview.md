@@ -59,20 +59,20 @@ description: "| အချက်အလက် (Item) | အသေးစိတ်ဖ
 
 | စဉ် | ခေါင်းစဉ် (Topic) | အသေးစိတ် လေ့လာရန် ဖိုင်လမ်းကြောင်း | အဓိက ရှင်းလင်းချက်များ |
 | :---: | :--- | :--- | :--- |
-| **01** | **Variables & Data Types** | [01_variables.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/01_variables.md) | Variable ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးရသလဲ၊ Data Types များနှင့် တွက်ချက်မှုနမူနာများ |
-| **02** | **Arrays** | [02_arrays.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/02_arrays.md) | Array ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးရသလဲ၊ Indexed, Associative, Multidimensional အသုံးချပုံ |
-| **03** | **Sessions & Cookies** | [03_sessions_and_cookies.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/03_sessions_and_cookies.md) | Session ဆိုတာဘာလဲ၊ Cookie ဆိုတာဘာလဲ၊ Login Auth flow နှင့် Session လုံခြုံရေး |
-| **04** | **OOP & Objects** | [04_oop_and_objects.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/04_oop_and_objects.md) | OOP ဆိုတာဘာလဲ၊ Class နှင့် Object ဘာကွာသလဲ၊ Encapsulation, Inheritance နမူနာများ |
-| **05** | **Superglobals & Forms** | [05_superglobals_and_forms.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/05_superglobals_and_forms.md) | Superglobals ဆိုတာဘာလဲ၊ `$_GET` နှင့် `$_POST` ဘာကွာသလဲ၊ Input sanitization |
-| **06** | **Database & PDO** | [06_database_and_pdo.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/06_database_and_pdo.md) | Database ဆိုတာဘာလဲ၊ mysqli ထက် PDO ကို ဘာကြောင့် သုံးသင့်သလဲ၊ SQL Injection ကာကွယ်ခြင်း |
-| **07** | **Functions** | [07_functions.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/07_functions.md) | Function ဆိုတာဘာလဲ၊ DRY Principle၊ Parameters, Return Types နှင့် Arrow Functions |
-| **08** | **Web Security** | [08_web_security.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/08_web_security.md) | Web Security ဆိုတာဘာလဲ၊ XSS, CSRF, Password Hashing (`password_hash`) လုံခြုံရေးစနစ် |
-| **09** | **REST API & JSON** | [09_rest_api.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/09_rest_api.md) | API ဆိုတာဘာလဲ၊ JSON ဒေတာဖလှယ်ပုံ၊ HTTP Methods & Status Codes, Postman နမူနာ |
-| **10** | **MVC Architecture** | [10_mvc_architecture.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/10_mvc_architecture.md) | MVC ဆိုတာဘာလဲ၊ Enterprise Request Lifecycle၊ Service & Repository Layer စနစ်များ |
-| **11** | **Default Built-in Functions** | [11_most_used_built_in_functions.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/11_most_used_built_in_functions.md) | လုပ်ငန်းခွင်သုံး မဖြစ်မနေ Built-in Functions များ (Strings, Arrays, DateTime, Files, JSON) |
-| **12** | **Modern PHP 8+ Features** | [12_modern_php8_features.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/12_modern_php8_features.md) | Match expression, Nullsafe (?->), Enums, Readonly classes, Attributes (#[Route]) |
-| **13** | **Design Patterns & Structures** | [13_design_patterns_in_php.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/lessons/13_design_patterns_in_php.md) | Repository Pattern, Dependency Injection, DTO, Factory, Singleton, Event-Driven Architecture |
-| **14** | **🚀 Laravel Beginner to Master** | [LARAVEL_BEGINNER_TO_MASTER.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/LARAVEL_BEGINNER_TO_MASTER.md) | Laravel အစမှ အဆုံး လုပ်ငန်းခွင်သုံး အဆင့်ဆင့်လမ်းညွှန် (Routing, Eloquent ORM, Blade, API, Sanctum, Queues, Helpers) |
+| **01** | **Variables & Data Types** | [01_variables.md](/php/01_variables/) | Variable ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးရသလဲ၊ Data Types များနှင့် တွက်ချက်မှုနမူနာများ |
+| **02** | **Arrays** | [02_arrays.md](/php/02_arrays/) | Array ဆိုတာဘာလဲ၊ ဘာကြောင့် သုံးရသလဲ၊ Indexed, Associative, Multidimensional အသုံးချပုံ |
+| **03** | **Sessions & Cookies** | [03_sessions_and_cookies.md](/php/03_sessions_and_cookies/) | Session ဆိုတာဘာလဲ၊ Cookie ဆိုတာဘာလဲ၊ Login Auth flow နှင့် Session လုံခြုံရေး |
+| **04** | **OOP & Objects** | [04_oop_and_objects.md](/php/04_oop_and_objects/) | OOP ဆိုတာဘာလဲ၊ Class နှင့် Object ဘာကွာသလဲ၊ Encapsulation, Inheritance နမူနာများ |
+| **05** | **Superglobals & Forms** | [05_superglobals_and_forms.md](/php/05_superglobals_and_forms/) | Superglobals ဆိုတာဘာလဲ၊ `$_GET` နှင့် `$_POST` ဘာကွာသလဲ၊ Input sanitization |
+| **06** | **Database & PDO** | [06_database_and_pdo.md](/php/06_database_and_pdo/) | Database ဆိုတာဘာလဲ၊ mysqli ထက် PDO ကို ဘာကြောင့် သုံးသင့်သလဲ၊ SQL Injection ကာကွယ်ခြင်း |
+| **07** | **Functions** | [07_functions.md](/php/07_functions/) | Function ဆိုတာဘာလဲ၊ DRY Principle၊ Parameters, Return Types နှင့် Arrow Functions |
+| **08** | **Web Security** | [08_web_security.md](/php/08_web_security/) | Web Security ဆိုတာဘာလဲ၊ XSS, CSRF, Password Hashing (`password_hash`) လုံခြုံရေးစနစ် |
+| **09** | **REST API & JSON** | [09_rest_api.md](/php/09_rest_api/) | API ဆိုတာဘာလဲ၊ JSON ဒေတာဖလှယ်ပုံ၊ HTTP Methods & Status Codes, Postman နမူနာ |
+| **10** | **MVC Architecture** | [10_mvc_architecture.md](/php/10_mvc_architecture/) | MVC ဆိုတာဘာလဲ၊ Enterprise Request Lifecycle၊ Service & Repository Layer စနစ်များ |
+| **11** | **Default Built-in Functions** | [11_most_used_built_in_functions.md](/php/11_most_used_built_in_functions/) | လုပ်ငန်းခွင်သုံး မဖြစ်မနေ Built-in Functions များ (Strings, Arrays, DateTime, Files, JSON) |
+| **12** | **Modern PHP 8+ Features** | [12_modern_php8_features.md](/php/12_modern_php8_features/) | Match expression, Nullsafe (?->), Enums, Readonly classes, Attributes (#[Route]) |
+| **13** | **Design Patterns & Structures** | [13_design_patterns_in_php.md](/php/13_design_patterns_in_php/) | Repository Pattern, Dependency Injection, DTO, Factory, Singleton, Event-Driven Architecture |
+| **14** | **🚀 Laravel Beginner to Master** | [LARAVEL_BEGINNER_TO_MASTER.md](./LARAVEL_BEGINNER_TO_MASTER.md) | Laravel အစမှ အဆုံး လုပ်ငန်းခွင်သုံး အဆင့်ဆင့်လမ်းညွှန် (Routing, Eloquent ORM, Blade, API, Sanctum, Queues, Helpers) |
 
 ---
 
@@ -82,25 +82,25 @@ Laravel Framework ကို အခြေခံမှ စတင်၍ လုပ�
 
 | စဉ် | သင်ခန်းစာ ခေါင်းစဉ် | သီးသန့် လေ့လာရန် ဖိုင်လမ်းကြောင်း | အဓိက သင်ယူရမည့် အချက်များ |
 | :---: | :--- | :--- | :--- |
-| **01** | **Intro & Request Lifecycle** | [01_intro_and_request_lifecycle.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/01_intro_and_request_lifecycle.md) | Laravel ဆိုတာဘာလဲ၊ Architecture & Request Lifecycle အဆင့်ဆင့် Diagram |
-| **02** | **Installation & Directory** | [02_installation_and_directory_structure.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/02_installation_and_directory_structure.md) | Setup ပြုလုပ်ခြင်း၊ Directory Structure တစ်ခုချင်း၏ တာဝန်၊ `.env` ဖိုင် |
-| **03** | **Routing & Controllers** | [03_routing_and_controllers.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/03_routing_and_controllers.md) | Route Parameters, Resource Controllers, Route Model Binding |
-| **04** | **Blade Template Engine** | [04_blade_template_engine.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/04_blade_template_engine.md) | Layouts, Components, Slots, Blade Directives, XSS Protection |
-| **05** | **Migrations, Seeders & Factories** | [05_migrations_seeders_and_factories.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/05_migrations_seeders_and_factories.md) | Schema Design, Foreign Keys, Cascade Delete, Faker Dummy Data |
-| **06** | **Eloquent ORM & Relationships** | [06_eloquent_orm_and_relationships.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/06_eloquent_orm_and_relationships.md) | CRUD, Relationships (1:1, 1:N, N:N), **N+1 Problem ကို Eager Loading ဖြင့် ဖြေရှင်းပုံ** |
-| **07** | **Requests & Validation** | [07_requests_and_validation.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/07_requests_and_validation.md) | Form Requests, Validation Rules, မြန်မာလို Error Messages |
-| **08** | **Middleware & Authentication** | [08_middleware_and_authentication.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/08_middleware_and_authentication.md) | Custom Middlewares, Session Auth, Laravel Breeze, Gates & Policies |
-| **09** | **File Storage & Uploads** | [09_file_storage_and_uploads.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/09_file_storage_and_uploads.md) | Filesystem Disks, `storage:link`, ပုံဟောင်း auto ဖျက်ပြီး အသစ်တင်ပုံ |
-| **10** | **RESTful API & Sanctum** | [10_restful_api_and_sanctum.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/10_restful_api_and_sanctum.md) | API Resources, Sanctum Bearer Token, JSON Response Standards |
-| **11** | **Queues, Jobs & Mail** | [11_queues_jobs_and_mail.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/11_queues_jobs_and_mail.md) | Background Jobs (`ShouldQueue`), Queue Worker, Mailables, Events |
-| **12** | **Helpers, Collections & Facades** | [12_most_used_helpers_and_facades.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/12_most_used_helpers_and_facades.md) | Collections Methods (`map`, `filter`, `pluck`), `Str`, `Arr`, Carbon Date |
-| **13** | **Service Layer & DB Transactions** | [13_service_repository_pattern.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/13_service_repository_pattern.md) | Fat Controllers ရှင်းထုတ်ခြင်း၊ Clean Service Layer, Database Transactions |
-| **14** | **Production & Security** | [14_production_optimization_and_security.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/14_production_optimization_and_security.md) | `optimize`, `config:cache`, Rate Limiting, `.env` Security Hardening |
-| **15** | **Advanced Mail & Notifications** | [15_advanced_mail_and_notifications.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/15_advanced_mail_and_notifications.md) | Markdown Mailables, Attachments, Queued Mail, Multi-Channel Notifications (Mail, DB, SMS) |
-| **16** | **Redis Mastery & Caching** | [16_redis_mastery_and_caching.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/16_redis_mastery_and_caching.md) | Redis In-memory Cache, Cache Tags, Shared Sessions, Horizon Queues, Atomic Locks (`Cache::lock`) |
-| **17** | **AWS Cloud Integration** | [17_aws_cloud_integration.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/17_aws_cloud_integration.md) | AWS S3 Public/Private Media, Pre-signed Temporary URLs, AWS SES Bulk Mail, SQS Queues, CloudFront CDN |
-| **18** | **Task Scheduling & WebSockets** | [18_task_scheduling_and_realtime.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/18_task_scheduling_and_realtime.md) | Laravel Task Scheduling (Cron Jobs), `withoutOverlapping()`, Real-time WebSockets, Laravel Reverb |
-| **19** | **🛡️⚡ Security & Performance Mastery** | [19_security_and_performance_mastery.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/laravel_lessons/19_security_and_performance_mastery.md) | SQLi, XSS, CSRF, Mass Assignment, N+1 Query Problem, Indexing, Caching, Chunking & Production Optimization |
+| **01** | **Intro & Request Lifecycle** | [01_intro_and_request_lifecycle.md](/laravel/01_intro_and_request_lifecycle/) | Laravel ဆိုတာဘာလဲ၊ Architecture & Request Lifecycle အဆင့်ဆင့် Diagram |
+| **02** | **Installation & Directory** | [02_installation_and_directory_structure.md](/laravel/02_installation_and_directory_structure/) | Setup ပြုလုပ်ခြင်း၊ Directory Structure တစ်ခုချင်း၏ တာဝန်၊ `.env` ဖိုင် |
+| **03** | **Routing & Controllers** | [03_routing_and_controllers.md](/laravel/03_routing_and_controllers/) | Route Parameters, Resource Controllers, Route Model Binding |
+| **04** | **Blade Template Engine** | [04_blade_template_engine.md](/laravel/04_blade_template_engine/) | Layouts, Components, Slots, Blade Directives, XSS Protection |
+| **05** | **Migrations, Seeders & Factories** | [05_migrations_seeders_and_factories.md](/laravel/05_migrations_seeders_and_factories/) | Schema Design, Foreign Keys, Cascade Delete, Faker Dummy Data |
+| **06** | **Eloquent ORM & Relationships** | [06_eloquent_orm_and_relationships.md](/laravel/06_eloquent_orm_and_relationships/) | CRUD, Relationships (1:1, 1:N, N:N), **N+1 Problem ကို Eager Loading ဖြင့် ဖြေရှင်းပုံ** |
+| **07** | **Requests & Validation** | [07_requests_and_validation.md](/laravel/07_requests_and_validation/) | Form Requests, Validation Rules, မြန်မာလို Error Messages |
+| **08** | **Middleware & Authentication** | [08_middleware_and_authentication.md](/laravel/08_middleware_and_authentication/) | Custom Middlewares, Session Auth, Laravel Breeze, Gates & Policies |
+| **09** | **File Storage & Uploads** | [09_file_storage_and_uploads.md](/laravel/09_file_storage_and_uploads/) | Filesystem Disks, `storage:link`, ပုံဟောင်း auto ဖျက်ပြီး အသစ်တင်ပုံ |
+| **10** | **RESTful API & Sanctum** | [10_restful_api_and_sanctum.md](/laravel/10_restful_api_and_sanctum/) | API Resources, Sanctum Bearer Token, JSON Response Standards |
+| **11** | **Queues, Jobs & Mail** | [11_queues_jobs_and_mail.md](/laravel/11_queues_jobs_and_mail/) | Background Jobs (`ShouldQueue`), Queue Worker, Mailables, Events |
+| **12** | **Helpers, Collections & Facades** | [12_most_used_helpers_and_facades.md](/laravel/12_most_used_helpers_and_facades/) | Collections Methods (`map`, `filter`, `pluck`), `Str`, `Arr`, Carbon Date |
+| **13** | **Service Layer & DB Transactions** | [13_service_repository_pattern.md](/laravel/13_service_repository_pattern/) | Fat Controllers ရှင်းထုတ်ခြင်း၊ Clean Service Layer, Database Transactions |
+| **14** | **Production & Security** | [14_production_optimization_and_security.md](/laravel/14_production_optimization_and_security/) | `optimize`, `config:cache`, Rate Limiting, `.env` Security Hardening |
+| **15** | **Advanced Mail & Notifications** | [15_advanced_mail_and_notifications.md](/laravel/15_advanced_mail_and_notifications/) | Markdown Mailables, Attachments, Queued Mail, Multi-Channel Notifications (Mail, DB, SMS) |
+| **16** | **Redis Mastery & Caching** | [16_redis_mastery_and_caching.md](/laravel/16_redis_mastery_and_caching/) | Redis In-memory Cache, Cache Tags, Shared Sessions, Horizon Queues, Atomic Locks (`Cache::lock`) |
+| **17** | **AWS Cloud Integration** | [17_aws_cloud_integration.md](/laravel/17_aws_cloud_integration/) | AWS S3 Public/Private Media, Pre-signed Temporary URLs, AWS SES Bulk Mail, SQS Queues, CloudFront CDN |
+| **18** | **Task Scheduling & WebSockets** | [18_task_scheduling_and_realtime.md](/laravel/18_task_scheduling_and_realtime/) | Laravel Task Scheduling (Cron Jobs), `withoutOverlapping()`, Real-time WebSockets, Laravel Reverb |
+| **19** | **🛡️⚡ Security & Performance Mastery** | [19_security_and_performance_mastery.md](/laravel/19_security_and_performance_mastery/) | SQLi, XSS, CSRF, Mass Assignment, N+1 Query Problem, Indexing, Caching, Chunking & Production Optimization |
 
 ---
 
@@ -544,7 +544,7 @@ Laravel Framework ကို အခြေခံမှ စတင်၍ လုပ�
   switch ($method) {
       case "GET":
           $users = [
-              ["id" => 1, "name" => "Kyaw Kyaw", "role" => "Developer"],
+              ["id" => 1, "name" => "Aung Aung", "role" => "Developer"],
               ["id" => 2, "name" => "Aye Aye", "role" => "Designer"]
           ];
           http_response_code(200);
@@ -636,10 +636,10 @@ Laravel Framework ကို အခြေခံမှ စတင်၍ လုပ�
 ## 🚀 ၇။ သင်တန်းအောင်မြင်ပြီးနောက် ရှေ့ဆက်ရမည့် လမ်းညွှန် (Next Steps & Companion Guides)
 
 ဤသင်တန်းကို ပြီးမြောက်ပါက PHP Core & Backend Architecture ဆိုင်ရာ အခြေခံများ ခိုင်မာသွားပြီ ဖြစ်သောကြောင့် အောက်ပါ လက်တွေ့လမ်းညွှန်များကို ဆက်လက်တက်လှမ်းနိုင်ပါပြီ:
-1. **[LARAVEL_BEGINNER_TO_MASTER.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/LARAVEL_BEGINNER_TO_MASTER.md)**: ခေတ်မီ PHP ၏ နံပါတ် ၁ Framework ဖြစ်ပြီး အလုပ်အကိုင် အပေါများဆုံး နယ်ပယ်သို့ ဝင်ရောက်နိုင်သော ပြည့်စုံသည့် သင်ရိုးညွှန်းတမ်း။
-2. **[JAVASCRIPT_BEGINNER_TO_MASTER.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/JAVASCRIPT_BEGINNER_TO_MASTER.md)**: Full-Stack Developer တစ်ဦးဖြစ်ရန် မရှိမဖြစ်လိုအပ်သော Modern JavaScript (ES6+ to ESNext) အဆင့်ဆင့် လမ်းညွှန်။
-3. **[DOCKER_KUBERNETES_BEGINNER_TO_MASTER.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/DOCKER_KUBERNETES_BEGINNER_TO_MASTER.md)**: Docker Containerization အခြေခံမှစ၍ Production Cloud ပေါ်တွင် Microservices များကို Kubernetes Orchestration ဖြင့် မောင်းနှင်ထိန်းကျောင်းနိုင်သည့် Enterprise Guide။
-4. **[MYSQL_BEGINNER_TO_MASTER.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/MYSQL_BEGINNER_TO_MASTER.md)**: MySQL (DBMS) အခြေခံမှစ၍ Advanced Indexing, Query Optimization, ACID Transactions, Replication နှင့် Production Security အထိ ပြည့်စုံသော လမ်းညွှန်။
+1. **[LARAVEL_BEGINNER_TO_MASTER.md](./LARAVEL_BEGINNER_TO_MASTER.md)**: ခေတ်မီ PHP ၏ နံပါတ် ၁ Framework ဖြစ်ပြီး အလုပ်အကိုင် အပေါများဆုံး နယ်ပယ်သို့ ဝင်ရောက်နိုင်သော ပြည့်စုံသည့် သင်ရိုးညွှန်းတမ်း။
+2. **[JAVASCRIPT_BEGINNER_TO_MASTER.md](./JAVASCRIPT_BEGINNER_TO_MASTER.md)**: Full-Stack Developer တစ်ဦးဖြစ်ရန် မရှိမဖြစ်လိုအပ်သော Modern JavaScript (ES6+ to ESNext) အဆင့်ဆင့် လမ်းညွှန်။
+3. **[DOCKER_KUBERNETES_BEGINNER_TO_MASTER.md](./DOCKER_KUBERNETES_BEGINNER_TO_MASTER.md)**: Docker Containerization အခြေခံမှစ၍ Production Cloud ပေါ်တွင် Microservices များကို Kubernetes Orchestration ဖြင့် မောင်းနှင်ထိန်းကျောင်းနိုင်သည့် Enterprise Guide။
+4. **[MYSQL_BEGINNER_TO_MASTER.md](./MYSQL_BEGINNER_TO_MASTER.md)**: MySQL (DBMS) အခြေခံမှစ၍ Advanced Indexing, Query Optimization, ACID Transactions, Replication နှင့် Production Security အထိ ပြည့်စုံသော လမ်းညွှန်။
 
 ---
 *PHP Beginner to Master သင်တန်းသည် ပရိုဂရမ်မာအသစ်များအား ကျွမ်းကျင် Backend Developer ဘဝသို့ ရောက်ရှိစေရန် အကောင်းဆုံး ပို့ဆောင်ပေးမည် ဖြစ်ပါသည်။* 💡

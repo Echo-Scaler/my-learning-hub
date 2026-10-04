@@ -1,0 +1,151 @@
+---
+title: Complete Engineering Curriculum
+description: Overview of all 7 tracks, 398 lessons, chapter breakdown, and competencies
+---
+
+<div class="curriculum-container">
+
+<div class="curriculum-intro">
+  <p class="lead-text">
+    LearnStack တွင် ပါဝင်သော သင်ရိုးညွှန်းတမ်းအားလုံး (စုစုပေါင်း <strong>၃၉၈ ခန်း</strong>) ၏ ကဏ္ဍအလိုက် အသေးစိတ် မာတိကာနှင့် လေ့လာရမည့် ခေါင်းစဉ်များ ဖြစ်ပါသည်။
+  </p>
+</div>
+
+---
+
+## 🐘 1. PHP Core & Design Patterns Track
+- **စုစုပေါင်း အခန်းရေ**: ၁၄ ခန်း
+- **အဆင့်**: Beginner မှ Senior Architecture အထိ
+- **လေ့လာရန်ကြာချိန်**: ၂ ပတ် မှ ၃ ပတ်
+- **အဓိက ခေါင်းစဉ်များ**:
+  1. [00. Course Overview & Mindset](/php/00_overview/)
+  2. [01. Variables & Data Types](/php/01_variables/)
+  3. [02. Arrays (Indexed, Associative, Multidimensional)](/php/02_arrays/)
+  4. [03. Sessions, Cookies & Auth Security](/php/03_sessions_and_cookies/)
+  5. [04. OOP, Classes, Interfaces & Inheritance](/php/04_oop_and_objects/)
+  6. [05. Superglobals & Form Sanitization](/php/05_superglobals_and_forms/)
+  7. [06. Database & PDO SQL Injection Prevention](/php/06_database_and_pdo/)
+  8. [07. Functions, Scope & Arrow Functions](/php/07_functions/)
+  9. [08. Web Security (XSS, CSRF, Password Hashing)](/php/08_web_security/)
+  10. [09. RESTful API & JSON Standards](/php/09_rest_api/)
+  11. [10. MVC Architecture Deep Dive](/php/10_mvc_architecture/)
+  12. [11. Most Used Built-in Functions](/php/11_most_used_built_in_functions/)
+  13. [12. Modern PHP 8.x Features](/php/12_modern_php8_features/)
+  14. [13. Design Patterns (Singleton, Factory, Repository, Strategy)](/php/13_design_patterns_in_php/)
+
+---
+
+## ⚡ 2. Modern JavaScript Track (ES6+ to V8)
+- **စုစုပေါင်း အခန်းရေ**: ၁၃ ခန်း
+- **အဆင့်**: Beginner မှ V8 Engine Internals အထိ
+- **လေ့လာရန်ကြာချိန်**: ၂ ပတ် မှ ၃ ပတ်
+- **အဓိက ခေါင်းစဉ်များ**:
+  1. [00. Course Overview](/javascript/00_overview/)
+  2. [01. Introduction & V8 Runtime Engine](/javascript/01_introduction_and_runtime/)
+  3. [02. Operators, Conditions & Functions](/javascript/02_operators_conditions_and_functions/)
+  4. [03. Arrays & Objects Mastery](/javascript/03_arrays_and_objects_mastery/)
+  5. [04. Scope, Closures & Hoisting](/javascript/04_scope_closures_and_hoisting/)
+  6. [05. DOM Manipulation & Event Delegation](/javascript/05_dom_manipulation_and_events/)
+  7. [06. Asynchronous JS, Promises & Event Loop](/javascript/06_asynchronous_javascript/)
+  8. [07. Fetch API, Headers & AJAX Integration](/javascript/07_fetch_api_and_ajax/)
+  9. [08. OOP, Prototypes & ES6 Classes](/javascript/08_oop_prototypes_and_classes/)
+  10. [09. Modern ES6+ to ESNext Features](/javascript/09_modern_es6_to_esnext/)
+  11. [10. Browser Storage & State Management](/javascript/10_storage_and_state/)
+  12. [11. Real-World Helper Functions (Debounce, Throttle)](/javascript/11_most_used_real_world_functions/)
+  13. [12. Performance, Security & Debugging](/javascript/12_performance_security_and_debugging/)
+
+---
+
+## 🔺 3. Laravel Enterprise Framework Track
+- **စုစုပေါင်း အခန်းရေ**: ၂၀ ခန်း
+- **အဆင့်**: Intermediate မှ 4+ Years Senior Production အထိ
+- **လေ့လာရန်ကြာချိန်**: ၃ ပတ် မှ ၄ ပတ်
+- **အဓိက ခေါင်းစဉ်များ**:
+  1. [00. Course Overview](/laravel/00_overview/)
+  2. [01. Request Lifecycle & IoC Service Container](/laravel/01_intro_and_request_lifecycle/)
+  3. [02. Installation & Directory Architecture](/laravel/02_installation_and_directory_structure/)
+  4. [03. Routing, Resource Controllers & Model Binding](/laravel/03_routing_and_controllers/)
+  5. [04. Blade Template Engine & Components](/laravel/04_blade_template_engine/)
+  6. [05. Migrations, Seeders & Model Factories](/laravel/05_migrations_seeders_and_factories/)
+  7. [06. Eloquent ORM, Relationships & N+1 Prevention](/laravel/06_eloquent_orm_and_relationships/)
+  8. [07. Form Requests & Multi-language Validation](/laravel/07_requests_and_validation/)
+  9. [08. Middleware & Authentication Systems](/laravel/08_middleware_and_authentication/)
+  10. [09. File Storage & Cloud Disks](/laravel/09_file_storage_and_uploads/)
+  11. [10. RESTful API & Laravel Sanctum Tokens](/laravel/10_restful_api_and_sanctum/)
+  12. [11. Async Queues, Background Jobs & Mail](/laravel/11_queues_jobs_and_mail/)
+  13. [12. Built-in Helpers, Collections & Facades](/laravel/12_most_used_helpers_and_facades/)
+  14. [13. Service Layer & Database Transactions](/laravel/13_service_repository_pattern/)
+  15. [14. Production Optimization & Security Hardening](/laravel/14_production_optimization_and_security/)
+  16. [15. Advanced Mail & Multi-Channel Notifications](/laravel/15_advanced_mail_and_notifications/)
+  17. [16. Redis Mastery, In-memory Caching & Tags](/laravel/16_redis_mastery_and_caching/)
+  18. [17. AWS Cloud Integration (S3, SES, SQS)](/laravel/17_aws_cloud_integration/)
+  19. [18. Task Scheduling (Cron) & WebSockets](/laravel/18_task_scheduling_and_realtime/)
+  20. [19. High Performance Security Architecture](/laravel/19_security_and_performance_mastery/)
+
+---
+
+## 🗄️ 4. MySQL Production Database Track
+- **စုစုပေါင်း အခန်းရေ**: ၂၁ ခန်း
+- **အဆင့်**: Beginner မှ DBA Performance Optimization အထိ
+- **လေ့လာရန်ကြာချိန်**: ၂ ပတ် မှ ၃ ပတ်
+- **အဓိက ခေါင်းစဉ်များ**:
+  1. [00. Beginner MySQL Core Concepts & Real Work Guide](/mysql/00_beginner_mysql_core_concepts_and_real_work_guide/)
+  2. [01. Architecture, InnoDB vs MyISAM Engine](/mysql/01_intro_and_dbms_architecture/)
+  3. [02. Data Types & Normalized Table Design](/mysql/02_datatypes_and_table_schema_design/)
+  4. [03. CRUD & SQL Essentials](/mysql/03_crud_and_sql_essentials/)
+  5. [04. Filtering, Sorting & Pagination Strategies](/mysql/04_filtering_sorting_and_pagination/)
+  6. [05. Aggregate Functions & GROUP BY Queries](/mysql/05_aggregate_functions_and_grouping/)
+  7. [06. Multi-table JOINs & Relational Design](/mysql/06_joins_and_relational_queries/)
+  8. [07. Subqueries & CTEs (Common Table Expressions)](/mysql/07_subqueries_and_common_table_expressions_ctes/)
+  9. [08. Window Functions (OVER, PARTITION BY, RANK)](/mysql/08_window_functions_and_analytical_queries/)
+  10. [09. Views & Auto-computed Generated Columns](/mysql/09_views_and_generated_columns/)
+  11. [10. Stored Procedures & User Defined Functions](/mysql/10_stored_procedures_and_functions/)
+  12. [11. Database Triggers & Event Scheduler](/mysql/11_triggers_and_event_scheduler/)
+  13. [12. ACID Transactions, Concurrency & Deadlocks](/mysql/12_transactions_acid_and_concurrency/)
+  14. [13. B-Tree Indexing Deep Dive & EXPLAIN Analysis](/mysql/13_indexing_deep_dive_and_query_optimization/)
+  15. [14. JSON Data Types & NoSQL Queries in MySQL](/mysql/14_json_datatypes_and_nosql_in_mysql/)
+  16. [15. Large Scale Table Partitioning Strategies](/mysql/15_partitioning_and_large_scale_data/)
+  17. [16. Backup, Point-in-time Recovery & Disaster Drills](/mysql/16_mysql_backup_restore_and_disaster_recovery/)
+  18. [17. Primary-Replica Replication & Clustering](/mysql/17_replication_high_availability_and_clustering/)
+  19. [18. Enterprise Database Security & Roles](/mysql/18_mysql_security_users_and_privileges/)
+  20. [19. Performance Tuning (Buffer Pool, Slow Queries)](/mysql/19_mysql_performance_tuning_and_monitoring/)
+  21. [20. Real-world Troubleshooting & Case Studies](/mysql/20_real_world_case_studies_and_troubleshooting/)
+
+---
+
+## 🛍️ 5. EC-CUBE 4 Special Enterprise Track
+- **စုစုပေါင်း အခန်းရေ**: ၂၀၇ ခန်း (Core Architecture, Template Engine, 40+ Client Tasks)
+- **အဆင့်**: Production E-Commerce Developer
+- **အဓိက ခေါင်းစဉ်များ**:
+  - [01. What is EC-CUBE & Architecture Overview](/eccube/01_basics/01-introduction/01-what-is-ec-cube/)
+  - [02. Event Subscribers & Hook Points](/eccube/01_basics/06-backend-customization/02-event-subscribers-hookpoints/)
+  - [03. 40 Real-World Japanese Client Production Tasks](/eccube/02_client_tasks/01_custom_product_specifications/)
+  - [04. Payment Gateway Integration & Webhooks](/eccube/04_payment/02_payment_methods_integration/)
+  - [05. Template & Twig Theme Design System](/eccube/09_template_design/readme/)
+  - [06. High Performance & 100k Order CSV Tuning](/eccube/performance/05_large_csv_and_admin_performance/)
+
+---
+
+## 🐳 6. Docker & DevOps Cloud Track
+- **စုစုပေါင်း အခန်းရေ**: ၄၆ ခန်း
+- **အဆင့်**: Intermediate မှ Cloud Architect အထိ
+- **အဓိက ခေါင်းစဉ်များ**:
+  - [01. Docker Fundamentals & Engine Architecture](/devops/01_docker_core/01-docker-fundamentals-and-architecture/)
+  - [02. Multi-stage Dockerfile Builds & Caching](/devops/02_kubernetes_and_cloud/06_multistage_builds_and_optimization/)
+  - [03. Docker Compose Orchestration for LEMP Stacks](/devops/02_kubernetes_and_cloud/07_docker_compose_mastery/)
+  - [04. Kubernetes Pods, Deployments & Declarative YAML](/devops/02_kubernetes_and_cloud/12_pods_and_declarative_yaml/)
+  - [05. Ingress Controllers, Helm & Production Cloud](/devops/02_kubernetes_and_cloud/15_ingress_controllers_and_routing/)
+
+---
+
+## 🎯 7. TOEIC Exam Preparation Hub Track
+- **စုစုပေါင်း အခန်းရေ**: ၇၅ ခန်း (Study Plans, Grammar Secrets, 800 Vocab, Real Exams)
+- **အဆင့်**: Target 800+ Score
+- **အဓိက ခေါင်းစဉ်များ**:
+  - [01. 800+ Score Breakdown & Test Strategy](/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/)
+  - [02. 10-Week December Study Schedule](/toeic/00_study_plan_roadmap/02_10_week_december_study_schedule/)
+  - [03. Part 5 & 6 Grammar Secrets (12 Chapters)](/toeic/01_grammar_mastery/01_parts_of_speech_secrets/)
+  - [04. Essential Business Vocabulary 800 (12 Sectors)](/toeic/03_essential_vocabulary_800/01_corporate_management_and_hr/)
+  - [05. 26 Real Exam Grammar Simulation Tests](/toeic/05_grammar_real_exam/01_grammar_real_exam_test1/)
+
+</div>

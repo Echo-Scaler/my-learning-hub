@@ -57,8 +57,8 @@ flowchart TD
 
 ### အဆင့် (၂) - ထို URL ကို ကိုင်တွယ်သော Core Controller ကို ရှာပါ
 EC-CUBE Core Controllers များသည် `src/Eccube/Controller/` အောက်တွင် ရှိသည်:
-- `/products/add_favorite/{id}` ➔ [src/Eccube/Controller/ProductController.php](file:///Users/kyawwaiyan/Documents/my-Home-tech/eccube-4.3.1/src/Eccube/Controller/ProductController.php) ၏ `addFavorite()` method
-- `/mypage/favorite/{id}/delete` ➔ [src/Eccube/Controller/Mypage/MypageController.php](file:///Users/kyawwaiyan/Documents/my-Home-tech/eccube-4.3.1/src/Eccube/Controller/Mypage/MypageController.php) ၏ `delete()` method
+- `/products/add_favorite/{id}` ➔ [src/Eccube/Controller/ProductController.php](./src/Eccube/Controller/ProductController.php) ၏ `addFavorite()` method
+- `/mypage/favorite/{id}/delete` ➔ [src/Eccube/Controller/Mypage/MypageController.php](./src/Eccube/Controller/Mypage/MypageController.php) ၏ `delete()` method
 
 ### အဆင့် (၃) - Controller ထဲတွင် `dispatch()` ခေါ်ထားသော နေရာကို ကြည့်ပါ
 အဆိုပါ Controller method များထဲတွင် `eventDispatcher->dispatch(...)` ဟု ရေးထားသော နေရာကို ရှာဖွေပါ:
@@ -147,7 +147,7 @@ $$\mathbf{EccubeEvents::[AREA]\_[CONTROLLER]\_[ACTION]\_[TIMING]}$$
 
 EC-CUBE တွင် အသုံးပြုနိုင်သော Event Constant ပေါင်း ရာနှင့်ချီကို အောက်ပါ **ပင်မဖိုင်တစ်ခုတည်း** တွင် စုစည်းပြဌာန်းထားပါသည်-
 
-📁 **ဖိုင်တည်နေရာ:** [src/Eccube/Event/EccubeEvents.php](file:///Users/kyawwaiyan/Documents/my-Home-tech/eccube-4.3.1/src/Eccube/Event/EccubeEvents.php)
+📁 **ဖိုင်တည်နေရာ:** [src/Eccube/Event/EccubeEvents.php](./src/Eccube/Event/EccubeEvents.php)
 
 ဤဖိုင်ကို IDE တွင် ဖွင့်ကြည့်ပါက Controller အလိုက်၊ လုပ်ဆောင်ချက်အလိုက် အောက်ပါအတိုင်း စနစ်တကျ အုပ်စုဖွဲ့ထားသည်ကို တွေ့မြင်နိုင်ပါသည်။
 

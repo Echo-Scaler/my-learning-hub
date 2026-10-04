@@ -99,7 +99,7 @@ JavaScript သည် Dynamically Typed ဖြစ်သည်။ အကယ်၍ 
 │   ┌──────────────── MEMORY HEAP ───────────────┐                       │
 │   │                                            │                       │
 │   │  Object, Array, Function Definitions       │                       │
-│   │  [0x0012A]: { name: "Kyaw", age: 28 }      │                       │
+│   │  [0x0012A]: { name: "Alex", age: 28 }      │                       │
 │   │  [0x0012B]: [ 100, 200, 300 ]             │                       │
 │   │                                            │                       │
 │   └────────────────────────────────────────────┘                       │

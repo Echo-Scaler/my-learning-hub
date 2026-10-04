@@ -72,7 +72,7 @@ session_start();
 
 // User Login အချက်အလက် မှန်ကန်သည်ဟု ယူဆပါစို့
 $userId = 101;
-$userName = "ကိုကျော်ဝေယံ";
+$userName = "ကိုသီဟဇော်";
 $userRole = "admin";
 
 // Session ထဲသို့ အချက်အလက်များ ထည့်သွင်းခြင်း

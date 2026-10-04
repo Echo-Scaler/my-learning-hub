@@ -189,19 +189,19 @@ function introduce(greeting, punctuation) {
   console.log(`${greeting}, I am ${this.name}${punctuation}`);
 }
 
-const developer = { name: "Kyaw Wai Yan" };
+const developer = { name: "Alex Harrison" };
 
 // 1. call: တစ်ခုချင်း ပေးပို့ပြီး ချက်ချင်း run သည်
 introduce.call(developer, "Hello", "!"); 
-// Output: Hello, I am Kyaw Wai Yan!
+// Output: Hello, I am Alex Harrison!
 
 // 2. apply: Array ဖြင့် ပေးပို့ပြီး ချက်ချင်း run သည်
 introduce.apply(developer, ["Mingalarba", "."]);
-// Output: Mingalarba, I am Kyaw Wai Yan.
+// Output: Mingalarba, I am Alex Harrison.
 
 // 3. bind: နောက်မှ ခေါ်သုံးရန် ချည်နှောင်ထားသော function အသစ် ထုတ်ယူသည်
 const boundIntroduce = introduce.bind(developer, "Hi");
-boundIntroduce("!!"); // Output: Hi, I am Kyaw Wai Yan!!
+boundIntroduce("!!"); // Output: Hi, I am Alex Harrison!!
 ```
 
 ### ၄။ `new` Binding

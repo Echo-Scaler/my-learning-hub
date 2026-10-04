@@ -90,7 +90,7 @@ Explore the world of modern software engineering with comprehensive learning res
 <div class="devlab-stats-grid">
 <div class="stat-cell">
 <div class="avatars-group">
-<div class="avatar-circle">KY</div>
+<div class="avatar-circle">LS</div>
 <div class="avatar-circle">Dev</div>
 <div class="avatar-circle">Pro</div>
 </div>

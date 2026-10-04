@@ -156,7 +156,7 @@ class Admin extends User {
 $user = new User("မောင်မောင်");
 echo $user->getRole() . "<br>";
 
-$admin = new Admin("ကိုကျော်ဝေယံ");
+$admin = new Admin("ကိုသီဟဇော်");
 echo $admin->getRole() . "<br>";
 $admin->deleteDatabase();
 ?>

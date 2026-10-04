@@ -30,6 +30,7 @@ export default defineConfig({
 			components: {
 				Header: './src/components/CustomHeader.astro',
 				Sidebar: './src/components/EmptySidebar.astro',
+				Pagination: './src/components/CustomPagination.astro',
 			},
 		}),
 	],

@@ -161,4 +161,4 @@ StatefulSet တွင် **`volumeClaimTemplates`** ပါဝင်ပြီး�
 | **Claim Status** | `kubectl get pvc` တွင် `Bound` ဖြစ်မဖြစ် သေချာစစ်ဆေးပြီးပြီလား? | [ ] |
 | **Stateful Data** | Database အတွက် StatefulSet သုံးထားသလား? | [ ] |
 
-နောက်သင်ခန်းစာ [18_helm_package_manager.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/docker_kubernetes_lessons/18_helm_package_manager.md) တွင် Kubernetes YAML ဖိုင် ဒါဇင်ပေါင်းများစွာကို Package တစ်ခုတည်းအဖြစ် လွယ်ကူစွာ စီမံပေးနိုင်သည့် Helm Package Manager အကြောင်းကို လေ့လာပါမည်။
+နောက်သင်ခန်းစာ [18_helm_package_manager.md](./docker_kubernetes_lessons/18_helm_package_manager.md) တွင် Kubernetes YAML ဖိုင် ဒါဇင်ပေါင်းများစွာကို Package တစ်ခုတည်းအဖြစ် လွယ်ကူစွာ စီမံပေးနိုင်သည့် Helm Package Manager အကြောင်းကို လေ့လာပါမည်။

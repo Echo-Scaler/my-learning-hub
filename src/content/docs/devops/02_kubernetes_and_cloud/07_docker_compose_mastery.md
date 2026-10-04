@@ -278,4 +278,4 @@ IP Address များကို လုံးဝ စိုးရိမ်စရ�
 | **Startup Order** | Database Crash မဖြစ်စေရန် `healthcheck` နှင့် `condition: service_healthy` သုံးထားသလား? | [ ] |
 | **One-Command Setup** | Developer အသစ်သည် `docker compose up -d` တစ်ချက်တည်းဖြင့် App စတင်နိုင်သလား? | [ ] |
 
-နောက်သင်ခန်းစာ [08_docker_security_and_hardening.md](file:///Users/kyawwaiyan/Documents/my-Home-tech/php-beginnerTomaster/docker_kubernetes_lessons/08_docker_security_and_hardening.md) တွင် Docker Container များကို Production ပေါ်တွင် လုံခြုံစိတ်ချစွာ Run နိုင်ရန် Container Hardening & Security နည်းလမ်းများကို လေ့လာပါမည်။
+နောက်သင်ခန်းစာ [08_docker_security_and_hardening.md](./docker_kubernetes_lessons/08_docker_security_and_hardening.md) တွင် Docker Container များကို Production ပေါ်တွင် လုံခြုံစိတ်ချစွာ Run နိုင်ရန် Container Hardening & Security နည်းလမ်းများကို လေ့လာပါမည်။
