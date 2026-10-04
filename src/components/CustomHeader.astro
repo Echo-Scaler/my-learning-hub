@@ -1,0 +1,561 @@
+---
+import Search from 'virtual:starlight/components/Search';
+import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
+---
+
+<header class="learnstack-navbar">
+  <div class="nav-container">
+    <!-- Brand / Logo -->
+    <div class="nav-left">
+      <a href="/" class="brand-link" aria-label="LearnStack Home">
+        <span class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="4" width="20" height="4" rx="2" fill="#ff5b00"/>
+            <rect x="2" y="10" width="14" height="4" rx="2" fill="#ff5b00" opacity="0.8"/>
+            <rect x="2" y="16" width="18" height="4" rx="2" fill="#ff5b00" opacity="0.6"/>
+          </svg>
+        </span>
+        <span class="brand-title">LearnStack</span>
+        <span class="brand-badge">PRO</span>
+      </a>
+
+      <!-- Desktop Nav Items with Dropdown -->
+      <nav class="desktop-nav">
+        <!-- Courses Dropdown Trigger -->
+        <div class="nav-dropdown-wrapper">
+          <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false" id="coursesDropdownBtn">
+            <span>Explore Courses</span>
+            <svg class="chevron-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+
+          <!-- Rich Mega Dropdown Menu -->
+          <div class="mega-menu" role="menu" aria-labelledby="coursesDropdownBtn">
+            <div class="mega-menu-inner">
+              <div class="menu-column">
+                <div class="column-header">SOFTWARE ENGINEERING</div>
+                <a href="/php/01_variables/" class="course-menu-item">
+                  <div class="item-icon-box php-bg">🐘</div>
+                  <div class="item-text">
+                    <span class="item-title">PHP Core & Patterns</span>
+                    <span class="item-desc">PHP 8.x, OOP, MVC & GoF Design Patterns</span>
+                  </div>
+                </a>
+                <a href="/javascript/01_introduction_and_runtime/" class="course-menu-item">
+                  <div class="item-icon-box js-bg">⚡</div>
+                  <div class="item-text">
+                    <span class="item-title">Modern JavaScript</span>
+                    <span class="item-desc">ES6+, V8 Engine, Async/Await & Closures</span>
+                  </div>
+                </a>
+                <a href="/laravel/01_intro_and_request_lifecycle/" class="course-menu-item">
+                  <div class="item-icon-box laravel-bg">🔺</div>
+                  <div class="item-text">
+                    <span class="item-title">Laravel Enterprise</span>
+                    <span class="item-desc">IoC Container, Eloquent, Queues & APIs</span>
+                  </div>
+                </a>
+                <a href="/mysql/00_beginner_mysql_core_concepts_and_real_work_guide/" class="course-menu-item">
+                  <div class="item-icon-box mysql-bg">🗄️</div>
+                  <div class="item-text">
+                    <span class="item-title">MySQL Architecture</span>
+                    <span class="item-desc">InnoDB, B-Tree Indexes & Query Optimization</span>
+                  </div>
+                </a>
+              </div>
+
+              <div class="menu-column">
+                <div class="column-header">PRODUCTION & SPECIALIZATIONS</div>
+                <a href="/devops/01_docker_core/01-docker-fundamentals-and-architecture/" class="course-menu-item">
+                  <div class="item-icon-box devops-bg">🐳</div>
+                  <div class="item-text">
+                    <span class="item-title">Docker & DevOps Cloud</span>
+                    <span class="item-desc">Containers, Compose, Kubernetes & CI/CD</span>
+                  </div>
+                </a>
+                <a href="/eccube/01_basics/01-introduction/01-what-is-ec-cube/" class="course-menu-item">
+                  <div class="item-icon-box eccube-bg">🛍️</div>
+                  <div class="item-text">
+                    <span class="item-title">EC-CUBE 4 Enterprise</span>
+                    <span class="item-desc">Symfony, Doctrine & Japanese Client Tasks</span>
+                  </div>
+                </a>
+                <a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="course-menu-item">
+                  <div class="item-icon-box toeic-bg">🎯</div>
+                  <div class="item-text">
+                    <span class="item-title">TOEIC Exam 800+ Hub</span>
+                    <span class="item-desc">Grammar Secrets, 800 Vocab & Real Exams</span>
+                  </div>
+                </a>
+
+                <div class="menu-footer-callout">
+                  <a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="callout-link">
+                    <span>📌 View 10-Week Study Schedule</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="nav-direct-link">
+          Roadmaps
+        </a>
+        <a href="/php/01_variables/" class="nav-direct-link">
+          Curriculum
+        </a>
+      </nav>
+    </div>
+
+    <!-- Actions Right -->
+    <div class="nav-right">
+      <div class="search-box">
+        <Search />
+      </div>
+      <div class="theme-box">
+        <ThemeSelect />
+      </div>
+      <a href="/php/01_variables/" class="nav-cta-btn">
+        Start Learning ↗
+      </a>
+      
+      <!-- Mobile Menu Toggle Button -->
+      <button class="mobile-toggle-btn" id="mobileMenuBtn" aria-label="Toggle menu" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Dropdown Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-section-title">ALL LEARNING TRACKS</div>
+      <div class="mobile-track-list">
+        <a href="/php/01_variables/" class="mobile-nav-item">🐘 PHP Core & Architecture</a>
+        <a href="/javascript/01_introduction_and_runtime/" class="mobile-nav-item">⚡ Modern JavaScript (ES6+ to V8)</a>
+        <a href="/laravel/01_intro_and_request_lifecycle/" class="mobile-nav-item">🔺 Laravel Enterprise Architecture</a>
+        <a href="/mysql/00_beginner_mysql_core_concepts_and_real_work_guide/" class="mobile-nav-item">🗄️ MySQL Production Database</a>
+        <a href="/devops/01_docker_core/01-docker-fundamentals-and-architecture/" class="mobile-nav-item">🐳 Docker & DevOps Cloud</a>
+        <a href="/eccube/01_basics/01-introduction/01-what-is-ec-cube/" class="mobile-nav-item">🛍️ EC-CUBE 4 Special Enterprise</a>
+        <a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="mobile-nav-item">🎯 TOEIC Exam 800+ Prep</a>
+      </div>
+      <div class="mobile-actions">
+        <a href="/php/01_variables/" class="mobile-cta-btn">Start Learning ↗</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  // Mobile drawer and dropdown toggle support
+  const mobileBtn = document.getElementById('mobileMenuBtn');
+  const mobileDrawer = document.getElementById('mobileDrawer');
+  
+  if (mobileBtn && mobileDrawer) {
+    mobileBtn.addEventListener('click', () => {
+      const isOpen = mobileDrawer.classList.toggle('active');
+      mobileBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+
+  // Click toggle support for desktop dropdown button
+  const dropdownWrapper = document.querySelector('.nav-dropdown-wrapper');
+  const dropdownBtn = document.getElementById('coursesDropdownBtn');
+
+  if (dropdownBtn && dropdownWrapper) {
+    dropdownBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      dropdownWrapper.classList.toggle('is-open');
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!dropdownWrapper.contains(e.target as Node)) {
+        dropdownWrapper.classList.remove('is-open');
+      }
+    });
+  }
+</script>
+
+<style>
+  .learnstack-navbar {
+    width: 100%;
+    height: 4.25rem;
+    background: var(--sl-color-bg);
+    border-bottom: 1px solid var(--sl-color-hairline);
+    position: relative;
+    z-index: 100;
+  }
+
+  .nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .nav-left {
+    display: flex;
+    align-items: center;
+    gap: 2.25rem;
+  }
+
+  .brand-link {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    text-decoration: none !important;
+    color: var(--sl-color-gray-1) !important;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .brand-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    color: var(--sl-color-gray-1);
+  }
+
+  .brand-badge {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    background: #ff5b00;
+    color: #ffffff;
+    padding: 0.15rem 0.45rem;
+    border-radius: 9999px;
+  }
+
+  .desktop-nav {
+    display: none;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  @media (min-width: 820px) {
+    .desktop-nav {
+      display: flex;
+    }
+  }
+
+  /* Courses Dropdown Button */
+  .nav-dropdown-wrapper {
+    position: relative;
+  }
+
+  .dropdown-trigger {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--sl-color-gray-2);
+    padding: 0.5rem 0.75rem;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+  }
+
+  .dropdown-trigger:hover,
+  .nav-dropdown-wrapper.is-open .dropdown-trigger,
+  .nav-dropdown-wrapper:hover .dropdown-trigger {
+    color: #ff5b00;
+    background: var(--sl-color-hairline);
+  }
+
+  .chevron-icon {
+    transition: transform 0.2s ease;
+  }
+
+  .nav-dropdown-wrapper:hover .chevron-icon,
+  .nav-dropdown-wrapper.is-open .chevron-icon {
+    transform: rotate(180deg);
+  }
+
+  /* Mega Menu Panel */
+  .mega-menu {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    left: -1rem;
+    width: 660px;
+    background: var(--sl-color-bg);
+    border: 1px solid var(--sl-color-hairline);
+    border-radius: 14px;
+    box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.25), 0 0 1px 1px rgba(0, 0, 0, 0.06);
+    padding: 1.5rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    pointer-events: none;
+    z-index: 200;
+  }
+
+  .nav-dropdown-wrapper:hover .mega-menu,
+  .nav-dropdown-wrapper.is-open .mega-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .mega-menu-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .column-header {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--sl-color-gray-4);
+    margin-bottom: 0.75rem;
+    padding-left: 0.5rem;
+  }
+
+  .course-menu-item {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.65rem 0.75rem;
+    border-radius: 10px;
+    text-decoration: none !important;
+    transition: background 0.15s ease;
+  }
+
+  .course-menu-item:hover {
+    background: var(--sl-color-hairline);
+  }
+
+  .item-icon-box {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+    background: var(--sl-color-hairline);
+  }
+
+  .item-text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .item-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--sl-color-gray-1);
+    line-height: 1.3;
+  }
+
+  .course-menu-item:hover .item-title {
+    color: #ff5b00;
+  }
+
+  .item-desc {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.75rem;
+    color: var(--sl-color-gray-3);
+    line-height: 1.25;
+    margin-top: 0.15rem;
+  }
+
+  .menu-footer-callout {
+    margin-top: 0.5rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--sl-color-hairline);
+  }
+
+  .callout-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #ff5b00 !important;
+    text-decoration: none !important;
+    padding: 0.4rem 0.5rem;
+    border-radius: 6px;
+  }
+
+  .callout-link:hover {
+    text-decoration: underline !important;
+  }
+
+  .nav-direct-link {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--sl-color-gray-2);
+    text-decoration: none !important;
+    transition: color 0.15s ease;
+  }
+
+  .nav-direct-link:hover {
+    color: #ff5b00;
+  }
+
+  /* Right Action Elements */
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+  }
+
+  .search-box {
+    display: flex;
+    align-items: center;
+  }
+
+  .theme-box {
+    display: flex;
+    align-items: center;
+  }
+
+  .nav-cta-btn {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 0.55rem 1.35rem;
+    background: #ff5b00;
+    color: #ffffff !important;
+    border-radius: 9999px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none !important;
+    box-shadow: 0 4px 12px rgba(255, 91, 0, 0.28);
+    transition: all 0.2s ease;
+    white-space: nowrap;
+  }
+
+  @media (min-width: 640px) {
+    .nav-cta-btn {
+      display: inline-flex;
+    }
+  }
+
+  .nav-cta-btn:hover {
+    background: #e65100;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(255, 91, 0, 0.4);
+  }
+
+  /* Mobile toggle */
+  .mobile-toggle-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: 1px solid var(--sl-color-hairline);
+    border-radius: 8px;
+    width: 38px;
+    height: 38px;
+    cursor: pointer;
+    color: var(--sl-color-gray-1);
+    transition: all 0.15s ease;
+  }
+
+  @media (min-width: 820px) {
+    .mobile-toggle-btn {
+      display: none;
+    }
+  }
+
+  .mobile-toggle-btn:hover {
+    color: #ff5b00;
+    border-color: #ff5b00;
+  }
+
+  /* Mobile Drawer */
+  .mobile-drawer {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--sl-color-bg);
+    border-bottom: 1px solid var(--sl-color-hairline);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    padding: 1.25rem 1.5rem 1.75rem;
+    z-index: 150;
+  }
+
+  .mobile-drawer.active {
+    display: block;
+  }
+
+  .mobile-section-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--sl-color-gray-4);
+    margin-bottom: 0.75rem;
+  }
+
+  .mobile-track-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .mobile-nav-item {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--sl-color-gray-1);
+    text-decoration: none !important;
+    padding: 0.6rem 0.75rem;
+    border-radius: 8px;
+    background: var(--sl-color-hairline);
+  }
+
+  .mobile-nav-item:hover {
+    color: #ff5b00;
+  }
+
+  .mobile-actions {
+    margin-top: 1.25rem;
+  }
+
+  .mobile-cta-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0.75rem;
+    background: #ff5b00;
+    color: #ffffff !important;
+    border-radius: 9999px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none !important;
+  }
+</style>

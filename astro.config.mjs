@@ -2,42 +2,35 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
+// Course groups: the sidebar column is never rendered (see src/routeData.ts),
+// but this data powers prev/next pagination and the lesson picker.
+const courses = [
+	{ label: 'PHP', directory: 'php' },
+	{ label: 'JavaScript', directory: 'javascript' },
+	{ label: 'Laravel', directory: 'laravel' },
+	{ label: 'MySQL', directory: 'mysql' },
+	{ label: 'EC-CUBE', directory: 'eccube' },
+	{ label: 'Docker & DevOps', directory: 'devops' },
+	{ label: 'TOEIC', directory: 'toeic' },
+];
+
 // https://astro.build/config
 export default defineConfig({
 	integrations: [
 		starlight({
-			title: 'Learning Hub',
+			title: 'LearnStack',
 			customCss: ['./src/styles/custom.css'],
-			sidebar: [
-				{
-					label: '🐘 PHP Course',
-					items: [{ autogenerate: { directory: 'php' } }],
-				},
-				{
-					label: '⚡ JavaScript Course',
-					items: [{ autogenerate: { directory: 'javascript' } }],
-				},
-				{
-					label: '🔥 Laravel Framework',
-					items: [{ autogenerate: { directory: 'laravel' } }],
-				},
-				{
-					label: '🐬 MySQL Database',
-					items: [{ autogenerate: { directory: 'mysql' } }],
-				},
-				{
-					label: '🛍️ EC-CUBE Special Course',
-					items: [{ autogenerate: { directory: 'eccube' } }],
-				},
-				{
-					label: '🐳 Docker & DevOps',
-					items: [{ autogenerate: { directory: 'devops' } }],
-				},
-				{
-					label: '🎯 TOEIC Preparation',
-					items: [{ autogenerate: { directory: 'toeic' } }],
-				},
-			],
+			tableOfContents: false,
+			routeMiddleware: './src/routeData.ts',
+			sidebar: courses.map(({ label, directory }) => ({
+				label,
+				collapsed: true,
+				items: [{ autogenerate: { directory } }],
+			})),
+			components: {
+				Header: './src/components/CustomHeader.astro',
+				Sidebar: './src/components/EmptySidebar.astro',
+			},
 		}),
 	],
 });
