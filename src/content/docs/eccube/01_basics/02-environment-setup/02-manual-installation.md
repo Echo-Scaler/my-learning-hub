@@ -156,4 +156,4 @@ Production သို့မဟုတ် Local Virtual Host ပြုလုပ်�
 
 ---
 
-နောက်အခန်းတွင် **[Module 02 - အခန်း ၃: Directory Structure နှင့် CLI Commands များ](./03-directory-structure-and-cli.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 02 - အခန်း ၃: Directory Structure နှင့် CLI Commands များ](/eccube/01_basics/02-environment-setup/03-directory-structure-and-cli/)** ကို ဆက်လက်လေ့လာပါမည်။

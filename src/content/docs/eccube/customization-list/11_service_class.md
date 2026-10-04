@@ -470,4 +470,4 @@ bin/console list my-plugin
 
 ---
 
-> ➡️ **နောက်တစ်ဆင့်**: [12 - Security & Access Control](./12_security_access_control.md)
+> ➡️ **နောက်တစ်ဆင့်**: [12 - Security & Access Control](/eccube/customization-list/12_security_access_control/)

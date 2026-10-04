@@ -356,4 +356,4 @@ Customer → Checkout → [MyPaymentMethod::apply()]
 
 ---
 
-> ➡️ **နောက်တစ်ဆင့်**: [07 - Shipping Customization](./07_shipping_customization.md)
+> ➡️ **နောက်တစ်ဆင့်**: [07 - Shipping Customization](/eccube/customization-list/07_shipping_customization/)

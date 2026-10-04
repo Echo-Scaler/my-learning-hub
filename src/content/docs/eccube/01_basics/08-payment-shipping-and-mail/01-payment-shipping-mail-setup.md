@@ -146,4 +146,4 @@ cp src/Eccube/Resource/template/default/Mail/order.twig app/template/default/Mai
 
 ---
 
-နောက်အခန်းတွင် **[Module 09: Debugging, Cache Management နှင့် Error ဖြေရှင်းနည်းများ](../09-debugging-and-troubleshooting/01-debug-cache-logs-common-errors.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 09: Debugging, Cache Management နှင့် Error ဖြေရှင်းနည်းများ](/eccube/01_basics/09-debugging-and-troubleshooting/01-debug-cache-logs-common-errors/)** ကို ဆက်လက်လေ့လာပါမည်။

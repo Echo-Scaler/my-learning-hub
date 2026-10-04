@@ -28,19 +28,19 @@ description: "ဤအပိုင်းသည် အမှန်တကယ် TOEI
 
 ### ၂။ မေးခွန်းလွှာ ဖွဲ့စည်းပုံနှင့် ဖိုင်များ (Simulation Files)
 
-1. **[01. Part 5: Incomplete Sentences (Q101 - Q130)](./01_part5_incomplete_sentences_simulation.md)**
+1. **[01. Part 5: Incomplete Sentences (Q101 - Q130)](/toeic/04_real_exam_reading_practice/01_part5_incomplete_sentences_simulation/)**
    - မေးခွန်းတို ၃၀ ပုဒ် (ဝါစင်္ဂ၊ ကြိယာကာလ၊ စကားစပ်၊ Collocation၊ Inversion နှင့် Subjunctive ထောင်ချောက်များ)
-2. **[02. Part 6: Text Completion (Q131 - Q146)](./02_part6_text_completion_simulation.md)**
+2. **[02. Part 6: Text Completion (Q131 - Q146)](/toeic/04_real_exam_reading_practice/02_part6_text_completion_simulation/)**
    - စီးပွားရေး စာရွက်စာတမ်း ၄ ခု (Email, Internal Memo, Store Notice, Business Article) နှင့် ဝါကျထည့်သွင်းမှု မေးခွန်းများ
-3. **[03. Part 7: Single Passages (Q147 - Q175)](./03_part7_single_passages_simulation.md)**
+3. **[03. Part 7: Single Passages (Q147 - Q175)](/toeic/04_real_exam_reading_practice/03_part7_single_passages_simulation/)**
    - စာရွက်စာတမ်းတစ်ခုတည်းပါသော မေးခွန်း ၂၉ ပုဒ် (အီးမေးလ်၊ ကြော်ငြာစာ၊ ငွေတောင်းခံလွှာ၊ သတင်းဆောင်းပါး)
-4. **[04. Part 7: Multiple Passages (Q176 - Q200)](./04_part7_multiple_passages_simulation.md)**
+4. **[04. Part 7: Multiple Passages (Q176 - Q200)](/toeic/04_real_exam_reading_practice/04_part7_multiple_passages_simulation/)**
    - Double Passages (စာရွက် ၂ ရွက်တွဲ မေးခွန်း ၁၀ ပုဒ်) နှင့် Triple Passages (စာရွက် ၃ ရွက်တွဲ မေးခွန်း ၁၅ ပုဒ်)
-5. **[05. Answer Key & Score Converter](./05_answer_key_and_score_converter.md)**
+5. **[05. Answer Key & Score Converter](/toeic/04_real_exam_reading_practice/05_answer_key_and_score_converter/)**
    - အဖြေမှန် အမြန်စစ်ဆေးရန် ဇယား၊ Raw Score မှ Scaled Score သို့ ပြောင်းလဲတွက်ချက်သည့် ဇယားနှင့် ၈၀၀+ ရမှတ် အကဲဖြတ်ချက်
-6. **[06. Grammar Mastery Real Exam Test 2 (40 Questions)](./06_grammar_mastery_real_exam_test2.md)**
+6. **[06. Grammar Mastery Real Exam Test 2 (40 Questions)](/toeic/05_grammar_real_exam/02_grammar_real_exam_test2/)**
    - သဒ္ဒါစစ်စစ် Real Exam Test 2 မေးခွန်း ၄၀ + Master Answer Key + မြန်မာလို အသေးစိတ် ရှင်းလင်းချက်
-7. **[07. Grammar Mastery Real Exam Test 3 (40 Questions)](./07_grammar_mastery_real_exam_test3.md)**
+7. **[07. Grammar Mastery Real Exam Test 3 (40 Questions)](/toeic/05_grammar_real_exam/03_grammar_real_exam_test3/)**
    - သဒ္ဒါစစ်စစ် Real Exam Test 3 မေးခွန်း ၄၀ + Master Answer Key + မြန်မာလို အသေးစိတ် ရှင်းလင်းချက်
 
 ---
@@ -51,4 +51,4 @@ description: "ဤအပိုင်းသည် အမှန်တကယ် TOEI
 > 1. ဖုန်း သို့မဟုတ် Timer တွင် **၇၅ မိနစ် တိတိ** သတ်မှတ်ပါ။
 > 2. စာရွက်တစ်ရွက်နှင့် ခဲတံတစ်ချောင်း ပြင်ဆင်ပြီး 101 မှ 200 အထိ ရေးမှတ်ပါ။
 > 3. အဖြေများကို စာမေးပွဲ မပြီးမချင်း ကြိုတင်မကြည့်ပါနှင့်။
-> 4. ၇၅ မိနစ် ပြည့်သည်နှင့် ချက်ချင်း လက်စသတ်ပြီး [05_answer_key_and_score_converter.md](./05_answer_key_and_score_converter.md) ဖြင့် အမှတ်စစ်ဆေးပါ။
+> 4. ၇၅ မိနစ် ပြည့်သည်နှင့် ချက်ချင်း လက်စသတ်ပြီး [05_answer_key_and_score_converter.md](/toeic/04_real_exam_reading_practice/05_answer_key_and_score_converter/) ဖြင့် အမှတ်စစ်ဆေးပါ။

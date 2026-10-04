@@ -39,11 +39,11 @@ EC-CUBE 4.x (Symfony Framework အခြေခံ) သည် ခေတ်မီ 
 
 | No. | ခေါင်းစဉ် | ဖိုင်လမ်းကြောင်း | အဓိက အကြောင်းအရာများ |
 |:---:|:---|:---|:---|
-| 01 | **CSRF & XSS Protection** | [01_csrf_and_xss_protection.md](./01_csrf_and_xss_protection.md) | CSRF တိုက်ခိုက်မှု၊ Form CSRF vs Ajax CSRF Token Manager၊ Twig Auto-escaping၊ `\|raw` အန္တရာယ်နှင့် HTMLPurifier |
-| 02 | **SQL Injection & Database Safety** | [02_sql_injection_and_database_safety.md](./02_sql_injection_and_database_safety.md) | SQL Injection ဖြစ်ပေါ်ပုံ၊ Prepared Statements၊ String Concatenation အမှားများ၊ Native SQL သုံးရာတွင် သတိပြုရန်များ |
-| 03 | **Authentication, Authorization & Access Control** | [03_authentication_authorization_and_access_control.md](./03_authentication_authorization_and_access_control.md) | Password Hashing (Argon2i)、`security.yaml` Access Control၊ Symfony Voters Pattern၊ IDOR (Insecure Direct Object Reference) ကာကွယ်ခြင်း |
-| 04 | **File Upload & Session Security** | [04_file_upload_validation_and_session_security.md](./04_file_upload_validation_and_session_security.md) | Web Shell (.php disguise) Upload ကာကွယ်ခြင်း၊ Mime Type & Magic Bytes စစ်ဆေးခြင်း၊ Session Fixation/Hijacking၊ Cookie Flags (`HttpOnly`, `Secure`, `SameSite`) |
-| 05 | **Top Client Tasks & Troubleshooting (Security Audits)** | [05_top_client_tasks_and_troubleshooting.md](./05_top_client_tasks_and_troubleshooting.md) | **IPA / ဂျပန် လုံခြုံရေး စစ်ဆေးမှုတွင် အများဆုံး တွေ့ရသော အားနည်းချက် ၅ ခုနှင့် လက်တွေ့ ကုဒ်ပြင်ဆင်နည်းများ** |
+| 01 | **CSRF & XSS Protection** | [01_csrf_and_xss_protection.md](/eccube/07_security/01_csrf_and_xss_protection/) | CSRF တိုက်ခိုက်မှု၊ Form CSRF vs Ajax CSRF Token Manager၊ Twig Auto-escaping၊ `\|raw` အန္တရာယ်နှင့် HTMLPurifier |
+| 02 | **SQL Injection & Database Safety** | [02_sql_injection_and_database_safety.md](/eccube/07_security/02_sql_injection_and_database_safety/) | SQL Injection ဖြစ်ပေါ်ပုံ၊ Prepared Statements၊ String Concatenation အမှားများ၊ Native SQL သုံးရာတွင် သတိပြုရန်များ |
+| 03 | **Authentication, Authorization & Access Control** | [03_authentication_authorization_and_access_control.md](/eccube/07_security/03_authentication_authorization_and_access_control/) | Password Hashing (Argon2i)、`security.yaml` Access Control၊ Symfony Voters Pattern၊ IDOR (Insecure Direct Object Reference) ကာကွယ်ခြင်း |
+| 04 | **File Upload & Session Security** | [04_file_upload_validation_and_session_security.md](/eccube/07_security/04_file_upload_validation_and_session_security/) | Web Shell (.php disguise) Upload ကာကွယ်ခြင်း၊ Mime Type & Magic Bytes စစ်ဆေးခြင်း၊ Session Fixation/Hijacking၊ Cookie Flags (`HttpOnly`, `Secure`, `SameSite`) |
+| 05 | **Top Client Tasks & Troubleshooting (Security Audits)** | [05_top_client_tasks_and_troubleshooting.md](/eccube/07_security/05_top_client_tasks_and_troubleshooting/) | **IPA / ဂျပန် လုံခြုံရေး စစ်ဆေးမှုတွင် အများဆုံး တွေ့ရသော အားနည်းချက် ၅ ခုနှင့် လက်တွေ့ ကုဒ်ပြင်ဆင်နည်းများ** |
 
 ---
 

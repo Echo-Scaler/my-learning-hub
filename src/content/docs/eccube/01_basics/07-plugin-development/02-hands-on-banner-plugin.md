@@ -379,4 +379,4 @@ bin/console cache:clear
 
 ---
 
-နောက်အခန်းတွင် **[Module 08: Payment, Shipping နှင့် Mail Notification စီမံခန့်ခွဲမှု](../08-payment-shipping-and-mail/01-payment-shipping-mail-setup.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 08: Payment, Shipping နှင့် Mail Notification စီမံခန့်ခွဲမှု](/eccube/01_basics/08-payment-shipping-and-mail/01-payment-shipping-mail-setup/)** ကို ဆက်လက်လေ့လာပါမည်။

@@ -1,5 +1,5 @@
 ---
-title: "00. Course Overview"
+title: "Course Overview"
 description: "1. [၁။ Laravel ဆိုတာဘာလဲနှင့် Request Lifecycle အလုပ်လုပ်ပုံ](#၁-laravel-ဆိုတာဘာလဲနှင့်-request-lifecycle-အလုပ်လုပ်ပုံ)"
 ---
 

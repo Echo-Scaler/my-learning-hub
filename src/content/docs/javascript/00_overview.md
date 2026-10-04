@@ -1,5 +1,5 @@
 ---
-title: "00. Course Overview"
+title: "Course Overview"
 description: "ဤလမ်းညွှန်သည် JavaScript ကို အခြေခံ (Beginner) မှစ၍ လုပ်ငန်းခွင်တွင် တကယ့် Software Engineer / Frontend / Fullstack Developer တစ်ဦးအဖြစ် ရပ်တည်နိုင်သည်အထိ (Mast"
 ---
 

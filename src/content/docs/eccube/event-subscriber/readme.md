@@ -51,11 +51,11 @@ sequenceDiagram
 
 | No. | ခေါင်းစဉ် | ဖိုင်လမ်းကြောင်း | အဓိက အကြောင်းအရာများ |
 |:---:|:---|:---|:---|
-| 01 | **Event Architecture & Basics** | [01_event_architecture_and_basics.md](./01_event_architecture_and_basics.md) | EventDispatcher သဘောတရား၊ အဓိက Event အမျိုးအစား ၄ မျိုး (Core, Template, Kernel, Form)၊ EventSubscriber ဖိုင်ဖွဲ့စည်းပုံ |
-| 02 | **When to Use & Required Features** | [02_when_to_use_and_required_tasks.md](./02_when_to_use_and_required_tasks.md) | မည်သည့် Task များတွင် မဖြစ်မနေ သုံးရသနည်း? ရေးသားရာတွင် လိုအပ်သော Interface, Method, Arguments နှင့် Priority စည်းမျဉ်းများ |
-| 03 | **Template Events & UI Hooking** | [03_template_events_and_ui_hooking.md](./03_template_events_and_ui_hooking.md) | Twig ဖိုင်များကို မထိခိုက်ဘဲ HTML အပိုင်းအစများ ကြားညှပ်ထည့်သွင်းခြင်း (`addSnippet`)၊ Parameter ပေးပို့ခြင်း |
-| 04 | **Form Events & Request Interception** | [04_form_events_and_request_interception.md](./04_form_events_and_request_interception.md) | Form များတွင် Field အသစ်များ အလိုအလျောက် ထည့်သွင်းခြင်း၊ Request များကို ကြားဖြတ်စစ်ဆေးခြင်း၊ ရပ်တန့်စေခြင်း (`stopPropagation`) |
-| 05 | **Top Client Tasks & Troubleshooting** | [05_top_client_tasks_and_troubleshooting.md](./05_top_client_tasks_and_troubleshooting.md) | **Client များ အများဆုံး တောင်းဆိုသော EventSubscriber လုပ်ငန်းတာဝန် ၅ ခုနှင့် လက်တွေ့ ကုဒ်ပြင်ဆင်နည်းများ** |
+| 01 | **Event Architecture & Basics** | [01_event_architecture_and_basics.md](/eccube/event-subscriber/01_event_architecture_and_basics/) | EventDispatcher သဘောတရား၊ အဓိက Event အမျိုးအစား ၄ မျိုး (Core, Template, Kernel, Form)၊ EventSubscriber ဖိုင်ဖွဲ့စည်းပုံ |
+| 02 | **When to Use & Required Features** | [02_when_to_use_and_required_tasks.md](/eccube/event-subscriber/02_when_to_use_and_required_tasks/) | မည်သည့် Task များတွင် မဖြစ်မနေ သုံးရသနည်း? ရေးသားရာတွင် လိုအပ်သော Interface, Method, Arguments နှင့် Priority စည်းမျဉ်းများ |
+| 03 | **Template Events & UI Hooking** | [03_template_events_and_ui_hooking.md](/eccube/event-subscriber/03_template_events_and_ui_hooking/) | Twig ဖိုင်များကို မထိခိုက်ဘဲ HTML အပိုင်းအစများ ကြားညှပ်ထည့်သွင်းခြင်း (`addSnippet`)၊ Parameter ပေးပို့ခြင်း |
+| 04 | **Form Events & Request Interception** | [04_form_events_and_request_interception.md](/eccube/event-subscriber/04_form_events_and_request_interception/) | Form များတွင် Field အသစ်များ အလိုအလျောက် ထည့်သွင်းခြင်း၊ Request များကို ကြားဖြတ်စစ်ဆေးခြင်း၊ ရပ်တန့်စေခြင်း (`stopPropagation`) |
+| 05 | **Top Client Tasks & Troubleshooting** | [05_top_client_tasks_and_troubleshooting.md](/eccube/event-subscriber/05_top_client_tasks_and_troubleshooting/) | **Client များ အများဆုံး တောင်းဆိုသော EventSubscriber လုပ်ငန်းတာဝန် ၅ ခုနှင့် လက်တွေ့ ကုဒ်ပြင်ဆင်နည်းများ** |
 
 ---
 

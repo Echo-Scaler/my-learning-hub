@@ -249,4 +249,4 @@ bin/console cache:clear --env=prod
 
 ---
 
-> ➡️ **နောက်တစ်ဆင့်**: [02 - Template Customization](./02_template_customization.md)
+> ➡️ **နောက်တစ်ဆင့်**: [02 - Template Customization](/eccube/customization-list/02_template_customization/)

@@ -134,4 +134,4 @@ Custom CSS / JS ဖိုင်များကို အောက်ပါနေ
 
 ---
 
-နောက်အခန်းတွင် **[Module 06: Backend Customization (Controller, Event, Entity Extension)](../06-backend-customization/01-custom-controllers-and-forms.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 06: Backend Customization (Controller, Event, Entity Extension)](/eccube/01_basics/06-backend-customization/01-custom-controllers-and-forms/)** ကို ဆက်လက်လေ့လာပါမည်။

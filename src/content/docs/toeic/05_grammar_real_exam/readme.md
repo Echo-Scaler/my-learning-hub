@@ -21,32 +21,32 @@ description: "ဤ Folder သည် TOEIC Reading Part 5 တွင် အမှ�
 
 | Test Set | Sector / Grammar Focus | Questions | Explanations | File Link |
 | :---: | :--- | :---: | :---: | :--- |
-| **Test 1** | Parts of Speech, Tenses, Conjunctions & Relative Pronouns | 40 Questions | မြန်မာလို အပြည့်အစုံ | [01_grammar_real_exam_test1.md](./01_grammar_real_exam_test1.md) |
-| **Test 2** | Subjunctive, Conditionals, Inversion & Participles | 40 Questions | မြန်မာလို အပြည့်အစုံ | [02_grammar_real_exam_test2.md](./02_grammar_real_exam_test2.md) |
-| **Test 3** | Gerunds, Collocations, Determiners & Negative Inversion | 40 Questions | မြန်မာလို အပြည့်အစုံ | [03_grammar_real_exam_test3.md](./03_grammar_real_exam_test3.md) |
-| **Test 4** | Advanced Modifiers, Parallelism, Polysemous & Ellipsis | 40 Questions | မြန်မာလို အပြည့်အစုံ | [04_grammar_real_exam_test4.md](./04_grammar_real_exam_test4.md) |
-| **Test 5** | 800-900 High-Trap Master Challenge Exam | 40 Questions | မြန်မာလို အပြည့်အစုံ | [05_grammar_real_exam_test5.md](./05_grammar_real_exam_test5.md) |
-| **Test 6** | Automotive Engineering & Electric Vehicles (မော်တော်ကား) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [06_grammar_real_exam_test6.md](./06_grammar_real_exam_test6.md) |
-| **Test 7** | Aerospace & Commercial Aviation (လေကြောင်းလိုင်း) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [07_grammar_real_exam_test7.md](./07_grammar_real_exam_test7.md) |
-| **Test 8** | Cloud Computing, Big Data & AI (ကလောက်နှင့် ဉာဏ်ရည်တု) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [08_grammar_real_exam_test8.md](./08_grammar_real_exam_test8.md) |
-| **Test 9** | Biopharmaceuticals & Clinical Research (ဇီဝဆေးဝါး) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [09_grammar_real_exam_test9.md](./09_grammar_real_exam_test9.md) |
-| **Test 10** | Renewable Clean Energy & Solar Grid (ဆိုလာစွမ်းအင်) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [10_grammar_real_exam_test10.md](./10_grammar_real_exam_test10.md) |
-| **Test 11** | Global Supply Chain & Freight Logistics (ကုန်စည်ပို့ဆောင်ရေး) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [11_grammar_real_exam_test11.md](./11_grammar_real_exam_test11.md) |
-| **Test 12** | Commercial Real Estate & Development (အိမ်ခြံမြေ) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [12_grammar_real_exam_test12.md](./12_grammar_real_exam_test12.md) |
-| **Test 13** | Investment Banking & Capital Markets (ဘဏ်နှင့် ရင်းနှီးမြှုပ်နှံမှု) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [13_grammar_real_exam_test13.md](./13_grammar_real_exam_test13.md) |
-| **Test 14** | Telecommunications & 5G Infrastructure (ဆက်သွယ်ရေး) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [14_grammar_real_exam_test14.md](./14_grammar_real_exam_test14.md) |
-| **Test 15** | Hospitality, Luxury Resorts & Tourism (ဟိုတယ်နှင့် ခရီးသွား) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [15_grammar_real_exam_test15.md](./15_grammar_real_exam_test15.md) |
-| **Test 16** | Semiconductor & Microchip Fabrication (ဆီမီးကွန်ဒတ်တာ) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [16_grammar_real_exam_test16.md](./16_grammar_real_exam_test16.md) |
-| **Test 17** | Maritime Transport & Ocean Freight Ports (ဆိပ်ကမ်းနှင့် သင်္ဘော) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [17_grammar_real_exam_test17.md](./17_grammar_real_exam_test17.md) |
-| **Test 18** | Consumer Electronics & Smart Hardware (အီလက်ထရွန်းနစ်) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [18_grammar_real_exam_test18.md](./18_grammar_real_exam_test18.md) |
-| **Test 19** | Civil Infrastructure & High-Speed Rail (အမြန်ရထားနှင့် မြို့ပြ) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [19_grammar_real_exam_test19.md](./19_grammar_real_exam_test19.md) |
-| **Test 20** | Food Processing & Agribusiness (စားသောက်ကုန်) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [20_grammar_real_exam_test20.md](./20_grammar_real_exam_test20.md) |
-| **Test 21** | Retail Chain & E-Commerce Operations (လက်လီနှင့် အီးကောမတ်စ်) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [21_grammar_real_exam_test21.md](./21_grammar_real_exam_test21.md) |
-| **Test 22** | Environmental Engineering & ESG (သဘာဝပတ်ဝန်းကျင်) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [22_grammar_real_exam_test22.md](./22_grammar_real_exam_test22.md) |
-| **Test 23** | Medical Equipment & Hospital Healthcare (ဆေးရုံစီမံခန့်ခွဲမှု) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [23_grammar_real_exam_test23.md](./23_grammar_real_exam_test23.md) |
-| **Test 24** | Cybersecurity & Data Defense Systems (ဆိုက်ဘာလုံခြုံရေး) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [24_grammar_real_exam_test24.md](./24_grammar_real_exam_test24.md) |
-| **Test 25** | Chemical Manufacturing & Materials (ဓာတုဗေဒ ကုန်ကြမ်း) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [25_grammar_real_exam_test25.md](./25_grammar_real_exam_test25.md) |
-| **Test 26** | Global Trade Governance, Tariffs & Customs (အကောက်ခွန်) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [26_grammar_real_exam_test26.md](./26_grammar_real_exam_test26.md) |
+| **Test 1** | Parts of Speech, Tenses, Conjunctions & Relative Pronouns | 40 Questions | မြန်မာလို အပြည့်အစုံ | [01_grammar_real_exam_test1.md](/toeic/05_grammar_real_exam/01_grammar_real_exam_test1/) |
+| **Test 2** | Subjunctive, Conditionals, Inversion & Participles | 40 Questions | မြန်မာလို အပြည့်အစုံ | [02_grammar_real_exam_test2.md](/toeic/05_grammar_real_exam/02_grammar_real_exam_test2/) |
+| **Test 3** | Gerunds, Collocations, Determiners & Negative Inversion | 40 Questions | မြန်မာလို အပြည့်အစုံ | [03_grammar_real_exam_test3.md](/toeic/05_grammar_real_exam/03_grammar_real_exam_test3/) |
+| **Test 4** | Advanced Modifiers, Parallelism, Polysemous & Ellipsis | 40 Questions | မြန်မာလို အပြည့်အစုံ | [04_grammar_real_exam_test4.md](/toeic/05_grammar_real_exam/04_grammar_real_exam_test4/) |
+| **Test 5** | 800-900 High-Trap Master Challenge Exam | 40 Questions | မြန်မာလို အပြည့်အစုံ | [05_grammar_real_exam_test5.md](/toeic/05_grammar_real_exam/05_grammar_real_exam_test5/) |
+| **Test 6** | Automotive Engineering & Electric Vehicles (မော်တော်ကား) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [06_grammar_real_exam_test6.md](/toeic/05_grammar_real_exam/06_grammar_real_exam_test6/) |
+| **Test 7** | Aerospace & Commercial Aviation (လေကြောင်းလိုင်း) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [07_grammar_real_exam_test7.md](/toeic/05_grammar_real_exam/07_grammar_real_exam_test7/) |
+| **Test 8** | Cloud Computing, Big Data & AI (ကလောက်နှင့် ဉာဏ်ရည်တု) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [08_grammar_real_exam_test8.md](/toeic/05_grammar_real_exam/08_grammar_real_exam_test8/) |
+| **Test 9** | Biopharmaceuticals & Clinical Research (ဇီဝဆေးဝါး) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [09_grammar_real_exam_test9.md](/toeic/05_grammar_real_exam/09_grammar_real_exam_test9/) |
+| **Test 10** | Renewable Clean Energy & Solar Grid (ဆိုလာစွမ်းအင်) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [10_grammar_real_exam_test10.md](/toeic/05_grammar_real_exam/10_grammar_real_exam_test10/) |
+| **Test 11** | Global Supply Chain & Freight Logistics (ကုန်စည်ပို့ဆောင်ရေး) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [11_grammar_real_exam_test11.md](/toeic/05_grammar_real_exam/11_grammar_real_exam_test11/) |
+| **Test 12** | Commercial Real Estate & Development (အိမ်ခြံမြေ) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [12_grammar_real_exam_test12.md](/toeic/05_grammar_real_exam/12_grammar_real_exam_test12/) |
+| **Test 13** | Investment Banking & Capital Markets (ဘဏ်နှင့် ရင်းနှီးမြှုပ်နှံမှု) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [13_grammar_real_exam_test13.md](/toeic/05_grammar_real_exam/13_grammar_real_exam_test13/) |
+| **Test 14** | Telecommunications & 5G Infrastructure (ဆက်သွယ်ရေး) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [14_grammar_real_exam_test14.md](/toeic/05_grammar_real_exam/14_grammar_real_exam_test14/) |
+| **Test 15** | Hospitality, Luxury Resorts & Tourism (ဟိုတယ်နှင့် ခရီးသွား) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [15_grammar_real_exam_test15.md](/toeic/05_grammar_real_exam/15_grammar_real_exam_test15/) |
+| **Test 16** | Semiconductor & Microchip Fabrication (ဆီမီးကွန်ဒတ်တာ) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [16_grammar_real_exam_test16.md](/toeic/05_grammar_real_exam/16_grammar_real_exam_test16/) |
+| **Test 17** | Maritime Transport & Ocean Freight Ports (ဆိပ်ကမ်းနှင့် သင်္ဘော) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [17_grammar_real_exam_test17.md](/toeic/05_grammar_real_exam/17_grammar_real_exam_test17/) |
+| **Test 18** | Consumer Electronics & Smart Hardware (အီလက်ထရွန်းနစ်) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [18_grammar_real_exam_test18.md](/toeic/05_grammar_real_exam/18_grammar_real_exam_test18/) |
+| **Test 19** | Civil Infrastructure & High-Speed Rail (အမြန်ရထားနှင့် မြို့ပြ) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [19_grammar_real_exam_test19.md](/toeic/05_grammar_real_exam/19_grammar_real_exam_test19/) |
+| **Test 20** | Food Processing & Agribusiness (စားသောက်ကုန်) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [20_grammar_real_exam_test20.md](/toeic/05_grammar_real_exam/20_grammar_real_exam_test20/) |
+| **Test 21** | Retail Chain & E-Commerce Operations (လက်လီနှင့် အီးကောမတ်စ်) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [21_grammar_real_exam_test21.md](/toeic/05_grammar_real_exam/21_grammar_real_exam_test21/) |
+| **Test 22** | Environmental Engineering & ESG (သဘာဝပတ်ဝန်းကျင်) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [22_grammar_real_exam_test22.md](/toeic/05_grammar_real_exam/22_grammar_real_exam_test22/) |
+| **Test 23** | Medical Equipment & Hospital Healthcare (ဆေးရုံစီမံခန့်ခွဲမှု) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [23_grammar_real_exam_test23.md](/toeic/05_grammar_real_exam/23_grammar_real_exam_test23/) |
+| **Test 24** | Cybersecurity & Data Defense Systems (ဆိုက်ဘာလုံခြုံရေး) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [24_grammar_real_exam_test24.md](/toeic/05_grammar_real_exam/24_grammar_real_exam_test24/) |
+| **Test 25** | Chemical Manufacturing & Materials (ဓာတုဗေဒ ကုန်ကြမ်း) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [25_grammar_real_exam_test25.md](/toeic/05_grammar_real_exam/25_grammar_real_exam_test25/) |
+| **Test 26** | Global Trade Governance, Tariffs & Customs (အကောက်ခွန်) | 40 Questions | မြန်မာလို အပြည့်အစုံ | [26_grammar_real_exam_test26.md](/toeic/05_grammar_real_exam/26_grammar_real_exam_test26/) |
 
 ---
 

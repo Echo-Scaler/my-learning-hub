@@ -142,4 +142,4 @@ bin/console eccube:plugin:disable --code=TopNoticeBanner
 
 ---
 
-နောက်အခန်းတွင် **[Module 07 - အခန်း ၂: လက်တွေ့ Announcement Banner Plugin တစ်ခု အစအဆုံး တည်ဆောက်ခြင်း](./02-hands-on-banner-plugin.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 07 - အခန်း ၂: လက်တွေ့ Announcement Banner Plugin တစ်ခု အစအဆုံး တည်ဆောက်ခြင်း](/eccube/01_basics/07-plugin-development/02-hands-on-banner-plugin/)** ကို ဆက်လက်လေ့လာပါမည်။

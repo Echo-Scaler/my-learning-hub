@@ -124,4 +124,4 @@ EC-CUBE 4.x ကို Run ရန် အောက်ပါ အခြေခံအ�
 
 - EC-CUBE သည် ဂျပန်ဈေးကွက်အတွက် အထူးသင့်လျော်သော စံချိန်မီ Open Source E-Commerce Platform ဖြစ်သည်။
 - ဗားရှင်း 4.x သည် **Symfony Framework + Doctrine ORM + Twig** ကို အသုံးပြုထားသဖြင့် Standard PHP Design Patterns (OOP, MVC, DI, Events) များကို သေသေချာချာ နားလည်ထားရန် လိုအပ်သည်။
-- နောက်အခန်း ([Module 02: Environment Setup](../02-environment-setup/01-docker-setup.md)) တွင် Docker အသုံးပြု၍ မိမိစက်တွင် EC-CUBE ကို အလွယ်ကူဆုံး စတင် Setup ပြုလုပ်ပုံကို လေ့လာသွားပါမည်။
+- နောက်အခန်း ([Module 02: Environment Setup](/eccube/01_basics/02-environment-setup/01-docker-setup/)) တွင် Docker အသုံးပြု၍ မိမိစက်တွင် EC-CUBE ကို အလွယ်ကူဆုံး စတင် Setup ပြုလုပ်ပုံကို လေ့လာသွားပါမည်။

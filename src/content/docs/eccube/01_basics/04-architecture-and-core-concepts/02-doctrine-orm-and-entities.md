@@ -259,4 +259,4 @@ bin/console doctrine:migrations:migrate
 
 ---
 
-နောက်အခန်းတွင် **[Module 04 - အခန်း ၃: Twig Template Engine](./03-twig-template-engine.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 04 - အခန်း ၃: Twig Template Engine](/eccube/01_basics/04-architecture-and-core-concepts/03-twig-template-engine/)** ကို ဆက်လက်လေ့လာပါမည်။

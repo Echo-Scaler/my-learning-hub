@@ -183,4 +183,4 @@ public function __construct(
 
 ---
 
-နောက်အခန်းတွင် **[Module 04 - အခန်း ၂: Doctrine ORM, Entities နှင့် Repositories](./02-doctrine-orm-and-entities.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 04 - အခန်း ၂: Doctrine ORM, Entities နှင့် Repositories](/eccube/01_basics/04-architecture-and-core-concepts/02-doctrine-orm-and-entities/)** ကို ဆက်လက်လေ့လာပါမည်။

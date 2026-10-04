@@ -31,10 +31,10 @@ WHERE o.order_status_id IN (1, 5, 6, 7)
 
 | No. | ခေါင်းစဉ် | ဖိုင်လမ်းကြောင်း | အဓိက အကြောင်းအရာများ |
 |:---:|:---|:---|:---|
-| 01 | **QueryBuilder Aggregation Fundamentals** | [01_querybuilder_aggregations.md](./01_querybuilder_aggregations.md) | `COUNT`, `SUM`, `AVG`, `GROUP BY`, `ORDER BY` ၅ မျိုး၏ သဘောတရားနှင့် QueryBuilder ရေးသားနည်းများ |
-| 02 | **Daily, Monthly Sales & Order Statistics** | [02_daily_and_monthly_sales.md](./02_daily_and_monthly_sales.md) | နေ့စဉ်ရောင်းအား (日別)၊ လစဉ်ရောင်းအား (月別)၊ အော်ဒါ စာရင်းအင်းများ၊ ပျမ်းမျှတစ်ကြိမ်ဝယ်ယူငွေ (客単価)၊ Sales CSV ထုတ်ယူနည်း |
-| 03 | **Product & Customer Rankings / Demographics** | [03_product_and_customer_rankings.md](./03_product_and_customer_rankings.md) | အရောင်းရဆုံး ပစ္စည်း Ranking၊ အဝယ်အများဆုံး VIP ဖောက်သည် Ranking၊ အသစ် vs အဟောင်းဝယ်ယူသူ အချိုး (新規/リピーター比率) |
-| 04 | **Top Client Sales Tasks & Fixes (လက်တွေ့ ပြင်ဆင်နည်းများ)** | [04_top_client_tasks_and_troubleshooting.md](./04_top_client_tasks_and_troubleshooting.md) | **Client များ အများဆုံး တောင်းဆိုသော ပြင်ဆင်မှု ၅ ခုနှင့် Fix လုပ်နည်းများ** (Cancel ဖယ်ထုတ်နည်း၊ အခွန် ၈% vs ၁၀% ခွဲထုတ် CSV၊ အော်ဒါသိန်းချီအတွက် Nightly Cron Batch စနစ်) |
+| 01 | **QueryBuilder Aggregation Fundamentals** | [01_querybuilder_aggregations.md](/eccube/sales-reports/01_querybuilder_aggregations/) | `COUNT`, `SUM`, `AVG`, `GROUP BY`, `ORDER BY` ၅ မျိုး၏ သဘောတရားနှင့် QueryBuilder ရေးသားနည်းများ |
+| 02 | **Daily, Monthly Sales & Order Statistics** | [02_daily_and_monthly_sales.md](/eccube/sales-reports/02_daily_and_monthly_sales/) | နေ့စဉ်ရောင်းအား (日別)၊ လစဉ်ရောင်းအား (月別)၊ အော်ဒါ စာရင်းအင်းများ၊ ပျမ်းမျှတစ်ကြိမ်ဝယ်ယူငွေ (客単価)၊ Sales CSV ထုတ်ယူနည်း |
+| 03 | **Product & Customer Rankings / Demographics** | [03_product_and_customer_rankings.md](/eccube/sales-reports/03_product_and_customer_rankings/) | အရောင်းရဆုံး ပစ္စည်း Ranking၊ အဝယ်အများဆုံး VIP ဖောက်သည် Ranking၊ အသစ် vs အဟောင်းဝယ်ယူသူ အချိုး (新規/リピーター比率) |
+| 04 | **Top Client Sales Tasks & Fixes (လက်တွေ့ ပြင်ဆင်နည်းများ)** | [04_top_client_tasks_and_troubleshooting.md](/eccube/sales-reports/04_top_client_tasks_and_troubleshooting/) | **Client များ အများဆုံး တောင်းဆိုသော ပြင်ဆင်မှု ၅ ခုနှင့် Fix လုပ်နည်းများ** (Cancel ဖယ်ထုတ်နည်း၊ အခွန် ၈% vs ၁၀% ခွဲထုတ် CSV၊ အော်ဒါသိန်းချီအတွက် Nightly Cron Batch စနစ်) |
 
 ---
 

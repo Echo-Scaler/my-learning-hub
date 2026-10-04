@@ -109,4 +109,4 @@ Admin Sidebar မှ **デザイン管理 -> レイアウト設定** သို�
 
 ---
 
-နောက်အခန်းတွင် **[Module 04: Architecture နှင့် Core Concepts များ](../04-architecture-and-core-concepts/01-symfony-and-routing.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 04: Architecture နှင့် Core Concepts များ](/eccube/01_basics/04-architecture-and-core-concepts/01-symfony-and-routing/)** ကို ဆက်လက်လေ့လာပါမည်။

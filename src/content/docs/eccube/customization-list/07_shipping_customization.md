@@ -342,4 +342,4 @@ WHERE df.delivery_id = 1;  -- Delivery ID を変えてください
 
 ---
 
-> ➡️ **နောက်တစ်ဆင့်**: [08 - Mail Template](./08_mail_template.md)
+> ➡️ **နောက်တစ်ဆင့်**: [08 - Mail Template](/eccube/customization-list/08_mail_template/)

@@ -65,11 +65,11 @@ graph TD
 
 | No. | ခေါင်းစဉ် | ဖိုင်လမ်းကြောင်း | အဓိက အကြောင်းအရာများ |
 |:---:|:---|:---|:---|
-| 01 | **LINE Login & Account Linking** | [01_line_login_and_account_linking.md](./01_line_login_and_account_linking.md) | LINE Login v2.1 OAuth 2.0 Flow, `dtb_customer` တွင် `line_user_id` ချိတ်ဆက်ခြင်း, ID連携 UI ခလုတ်များ |
-| 02 | **LINE Messaging & Transactional Notifications** | [02_line_messaging_and_notifications.md](./02_line_messaging_and_notifications.md) | LINE Messaging API, Push Message vs Multicast vs Broadcast, အော်ဒါအတည်ပြု通知, ပို့ဆောင်ရေး Tracking Flex Message ပုံစံ |
-| 03 | **Coupons, Newsletters & Campaign Tracking** | [03_coupons_newsletters_and_tracking.md](./03_coupons_newsletters_and_tracking.md) | LINE Coupon အလိုအလျောက် ပေးပို့ခြင်း, Segment Newsletter 配信, UTM Parameters, LINE Tag ဖြင့် Conversion တိုင်းတာခြင်း |
-| 04 | **Customer Segmentation & Marketing Automation (MA)** | [04_customer_segmentation_and_marketing_automation.md](./04_customer_segmentation_and_marketing_automation.md) | RFM ခွဲခြမ်းစိတ်ဖြာမှု, ကုန်ပစ္စည်းအုပ်စုအလိုက် Target ပို့ခြင်း, カゴ落ち (Cart Abandonment) သတိပေးချက်, မွေးနေ့ကူပွန် အလိုအလျောက် ပေးပို့ခြင်း |
-| 05 | **Top Client Tasks & Troubleshooting** | [05_top_client_tasks_and_troubleshooting.md](./05_top_client_tasks_and_troubleshooting.md) | **Client များ အများဆုံး တောင်းဆိုသော လုပ်ငန်းတာဝန် ၅ ခုနှင့် Fix များ** (Cart Abandonment Auto-Push, Add Friend Welcome Coupon, Post-purchase Step Message, Email Auto-merge) |
+| 01 | **LINE Login & Account Linking** | [01_line_login_and_account_linking.md](/eccube/line-marketing/01_line_login_and_account_linking/) | LINE Login v2.1 OAuth 2.0 Flow, `dtb_customer` တွင် `line_user_id` ချိတ်ဆက်ခြင်း, ID連携 UI ခလုတ်များ |
+| 02 | **LINE Messaging & Transactional Notifications** | [02_line_messaging_and_notifications.md](/eccube/line-marketing/02_line_messaging_and_notifications/) | LINE Messaging API, Push Message vs Multicast vs Broadcast, အော်ဒါအတည်ပြု通知, ပို့ဆောင်ရေး Tracking Flex Message ပုံစံ |
+| 03 | **Coupons, Newsletters & Campaign Tracking** | [03_coupons_newsletters_and_tracking.md](/eccube/line-marketing/03_coupons_newsletters_and_tracking/) | LINE Coupon အလိုအလျောက် ပေးပို့ခြင်း, Segment Newsletter 配信, UTM Parameters, LINE Tag ဖြင့် Conversion တိုင်းတာခြင်း |
+| 04 | **Customer Segmentation & Marketing Automation (MA)** | [04_customer_segmentation_and_marketing_automation.md](/eccube/line-marketing/04_customer_segmentation_and_marketing_automation/) | RFM ခွဲခြမ်းစိတ်ဖြာမှု, ကုန်ပစ္စည်းအုပ်စုအလိုက် Target ပို့ခြင်း, カゴ落ち (Cart Abandonment) သတိပေးချက်, မွေးနေ့ကူပွန် အလိုအလျောက် ပေးပို့ခြင်း |
+| 05 | **Top Client Tasks & Troubleshooting** | [05_top_client_tasks_and_troubleshooting.md](/eccube/line-marketing/05_top_client_tasks_and_troubleshooting/) | **Client များ အများဆုံး တောင်းဆိုသော လုပ်ငန်းတာဝန် ၅ ခုနှင့် Fix များ** (Cart Abandonment Auto-Push, Add Friend Welcome Coupon, Post-purchase Step Message, Email Auto-merge) |
 
 ---
 

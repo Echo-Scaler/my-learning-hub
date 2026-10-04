@@ -372,4 +372,4 @@ class ReportController extends AbstractController
 
 ---
 
-> ➡️ **နောက်တစ်ဆင့်**: [05 - Event & Hook System](./05_event_hook_system.md)
+> ➡️ **နောက်တစ်ဆင့်**: [05 - Event & Hook System](/eccube/customization-list/05_event_hook_system/)

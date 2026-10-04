@@ -1,5 +1,5 @@
 ---
-title: "00. Beginner Core Concepts And Real Work Guide"
+title: "Beginner Core Concepts And Real Work Guide"
 description: "1. [မိတ်ဆက် - အဘယ်ကြောင့် ဤလမ်းညွှန်ကို ဖတ်သင့်သနည်း?](#၁-မိတ်ဆက်)"
 ---
 

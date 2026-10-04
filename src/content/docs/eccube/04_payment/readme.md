@@ -52,11 +52,11 @@ graph TD
 
 | No. | ခေါင်းစဉ် | ဖိုင်လမ်းကြောင်း | အဓိက အကြောင်းအရာများ |
 |:---:|:---|:---|:---|
-| 01 | **Payment vs Order vs Shipping Status** | [01_payment_status_vs_order_vs_shipping.md](./01_payment_status_vs_order_vs_shipping.md) | Status ၃ မျိုး၏ အသေးစိတ် ကွာခြားချက်၊ သံသရာ လည်ပတ်ပုံ (Lifecycle Transition Matrix) |
-| 02 | **Payment Methods Integration** | [02_payment_methods_integration.md](./02_payment_methods_integration.md) | `PaymentMethodInterface`, Credit Card (Tokenization & 3D Secure 2.0), CVS Payment, Bank Transfer |
-| 03 | **External Payment Services & APIs** | [03_external_services_and_apis.md](./03_external_services_and_apis.md) | GMO-PG, SBPS, Stripe, Amazon Pay, PayPay, Token-based API vs Hosted Redirect Flow |
-| 04 | **Webhook & Asynchronous Processing** | [04_webhook_and_asynchronous_processing.md](./04_webhook_and_asynchronous_processing.md) | Payment Gateway မှ ခေါ်ယူသော Webhook Callback, Signature Verification, Idempotency |
-| 05 | **Payment Errors, Cancellation & Refund** | [05_errors_cancel_and_refund.md](./05_errors_cancel_and_refund.md) | 3D Secure ပျက်ပြယ်ခြင်းနှင့် ကတ်ငွေမလောက်ခြင်း Error ကိုင်တွယ်ပုံ၊ Auth Cancel (与信取消) နှင့် Capture Refund (売上取消) |
+| 01 | **Payment vs Order vs Shipping Status** | [01_payment_status_vs_order_vs_shipping.md](/eccube/04_payment/01_payment_status_vs_order_vs_shipping/) | Status ၃ မျိုး၏ အသေးစိတ် ကွာခြားချက်၊ သံသရာ လည်ပတ်ပုံ (Lifecycle Transition Matrix) |
+| 02 | **Payment Methods Integration** | [02_payment_methods_integration.md](/eccube/04_payment/02_payment_methods_integration/) | `PaymentMethodInterface`, Credit Card (Tokenization & 3D Secure 2.0), CVS Payment, Bank Transfer |
+| 03 | **External Payment Services & APIs** | [03_external_services_and_apis.md](/eccube/04_payment/03_external_services_and_apis/) | GMO-PG, SBPS, Stripe, Amazon Pay, PayPay, Token-based API vs Hosted Redirect Flow |
+| 04 | **Webhook & Asynchronous Processing** | [04_webhook_and_asynchronous_processing.md](/eccube/04_payment/04_webhook_and_asynchronous_processing/) | Payment Gateway မှ ခေါ်ယူသော Webhook Callback, Signature Verification, Idempotency |
+| 05 | **Payment Errors, Cancellation & Refund** | [05_errors_cancel_and_refund.md](/eccube/04_payment/05_errors_cancel_and_refund/) | 3D Secure ပျက်ပြယ်ခြင်းနှင့် ကတ်ငွေမလောက်ခြင်း Error ကိုင်တွယ်ပုံ၊ Auth Cancel (与信取消) နှင့် Capture Refund (売上取消) |
 
 ---
 

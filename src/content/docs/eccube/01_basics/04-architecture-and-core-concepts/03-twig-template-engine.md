@@ -152,4 +152,4 @@ Controller မှ ပို့လိုက်သော Symfony Form Object က�
 
 ---
 
-နောက်အခန်းတွင် **[Module 05: Frontend Customization](../05-frontend-customization/01-theme-and-template-override.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 05: Frontend Customization](/eccube/01_basics/05-frontend-customization/01-theme-and-template-override/)** ကို ဆက်လက်လေ့လာပါမည်။

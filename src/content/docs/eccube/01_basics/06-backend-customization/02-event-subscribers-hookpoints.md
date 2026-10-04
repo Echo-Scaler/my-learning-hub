@@ -165,4 +165,4 @@ bin/console debug:event-dispatcher eccube.event.render.product_detail.before
 
 ---
 
-နောက်အခန်းတွင် **[Module 06 - အခန်း ၃: Entity Extension (Trait ဖြင့် Column အသစ်ထည့်ခြင်း)](./03-entity-extension-customize.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 06 - အခန်း ၃: Entity Extension (Trait ဖြင့် Column အသစ်ထည့်ခြင်း)](/eccube/01_basics/06-backend-customization/03-entity-extension-customize/)** ကို ဆက်လက်လေ့လာပါမည်။

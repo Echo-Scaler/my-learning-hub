@@ -43,10 +43,10 @@ graph TD
 
 | No. | ခေါင်းစဉ် | ဖိုင်လမ်းကြောင်း | အဓိက အကြောင်းအရာများ |
 |:---:|:---|:---|:---|
-| 01 | **Coupon Architecture & Where Logic Lives** | [01_coupon_architecture_and_business_logic.md](./01_coupon_architecture_and_business_logic.md) | Controller vs PurchaseFlow, `CouponValidator`, `DiscountProcessor`, Database Schema |
-| 02 | **Coupon Rules & Types** | [02_coupon_rules_and_types.md](./02_coupon_rules_and_types.md) | ရာခိုင်နှုန်း (定率 10% OFF) vs ငွေပမာဏ (定額 ¥500 OFF)၊ သက်တမ်း (有効期限)၊ အနည်းဆုံးဝယ်ယူငွေ၊ အသင်းဝင်သီးသန့်၊ သီးသန့်ပစ္စည်း/Category ကူပွန် |
-| 03 | **Campaign Banners & Marketing** | [03_campaign_banners_and_marketing.md](./03_campaign_banners_and_marketing.md) | Top Page Campaign Banner၊ သက်တမ်းအလိုက် အလိုအလျောက် ပေါ်/ဖျောက် ပြုလုပ်ပုံ (Auto-expiry Banner)၊ ကလစ်နှိပ်ရုံဖြင့် ကူပွန်ကူးယူခြင်း |
-| 04 | **Top Client Tasks & Troubleshooting (လက်တွေ့ ပြင်ဆင်နည်းများ)** | [04_top_client_tasks_and_troubleshooting.md](./04_top_client_tasks_and_troubleshooting.md) | **Client များ အများဆုံး တောင်းဆိုသော ပြင်ဆင်မှု ၅ ခုနှင့် Fix လုပ်နည်းများ** (၁ ဦး ၁ ကြိမ်သာ သုံးခွင့်၊ ကူပွန်ငွေက ပစ္စည်းတန်ဖိုးထက် ကြီး၍ အနုတ်မဖြစ်စေရန် ကာကွယ်နည်း၊ ၈% နှင့် ၁၀% အခွန်ခွဲခြမ်းမှု) |
+| 01 | **Coupon Architecture & Where Logic Lives** | [01_coupon_architecture_and_business_logic.md](/eccube/08_campaign_coupon/01_coupon_architecture_and_business_logic/) | Controller vs PurchaseFlow, `CouponValidator`, `DiscountProcessor`, Database Schema |
+| 02 | **Coupon Rules & Types** | [02_coupon_rules_and_types.md](/eccube/08_campaign_coupon/02_coupon_rules_and_types/) | ရာခိုင်နှုန်း (定率 10% OFF) vs ငွေပမာဏ (定額 ¥500 OFF)၊ သက်တမ်း (有効期限)၊ အနည်းဆုံးဝယ်ယူငွေ၊ အသင်းဝင်သီးသန့်၊ သီးသန့်ပစ္စည်း/Category ကူပွန် |
+| 03 | **Campaign Banners & Marketing** | [03_campaign_banners_and_marketing.md](/eccube/08_campaign_coupon/03_campaign_banners_and_marketing/) | Top Page Campaign Banner၊ သက်တမ်းအလိုက် အလိုအလျောက် ပေါ်/ဖျောက် ပြုလုပ်ပုံ (Auto-expiry Banner)၊ ကလစ်နှိပ်ရုံဖြင့် ကူပွန်ကူးယူခြင်း |
+| 04 | **Top Client Tasks & Troubleshooting (လက်တွေ့ ပြင်ဆင်နည်းများ)** | [04_top_client_tasks_and_troubleshooting.md](/eccube/08_campaign_coupon/04_top_client_tasks_and_troubleshooting/) | **Client များ အများဆုံး တောင်းဆိုသော ပြင်ဆင်မှု ၅ ခုနှင့် Fix လုပ်နည်းများ** (၁ ဦး ၁ ကြိမ်သာ သုံးခွင့်၊ ကူပွန်ငွေက ပစ္စည်းတန်ဖိုးထက် ကြီး၍ အနုတ်မဖြစ်စေရန် ကာကွယ်နည်း၊ ၈% နှင့် ၁၀% အခွန်ခွဲခြမ်းမှု) |
 
 ---
 

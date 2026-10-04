@@ -338,4 +338,4 @@ bin/console debug:container MyPlugin
 
 ---
 
-> ➡️ **နောက်တစ်ဆင့်**: [06 - Payment Method](./06_payment_method.md)
+> ➡️ **နောက်တစ်ဆင့်**: [06 - Payment Method](/eccube/customization-list/06_payment_method/)

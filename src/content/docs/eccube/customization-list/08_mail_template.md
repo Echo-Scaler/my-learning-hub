@@ -389,4 +389,4 @@ MAILER_URL=smtp://username:password@smtp.mailtrap.io:2525
 
 ---
 
-> ➡️ **နောက်တစ်ဆင့်**: [09 - Form Extension](./09_form_extension.md)
+> ➡️ **နောက်တစ်ဆင့်**: [09 - Form Extension](/eccube/customization-list/09_form_extension/)

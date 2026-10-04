@@ -233,4 +233,4 @@ bin/console cache:clear
 
 ---
 
-> ➡️ **နောက်တစ်ဆင့်**: [03 - Entity & Repository](./03_entity_repository.md)
+> ➡️ **နောက်တစ်ဆင့်**: [03 - Entity & Repository](/eccube/customization-list/03_entity_repository/)

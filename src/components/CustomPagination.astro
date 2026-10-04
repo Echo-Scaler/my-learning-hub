@@ -135,11 +135,14 @@ const paginationItems = totalLessons > 0 ? getPaginationItems(currentIndex >= 0 
           onchange="if (this.value) window.location.href = this.value;"
         >
           <option value="" disabled>Jump to chapter ({totalLessons} lessons)...</option>
-          {sectorLessons.map((lesson, idx) => (
-            <option value={lesson.href} selected={idx === currentIndex}>
-              {idx + 1}. {lesson.label}
-            </option>
-          ))}
+          {sectorLessons.map((lesson, idx) => {
+            const clean = (lesson.label || '').replace(/^00\.\s*|^\d+[\.\-_]\s*/, '');
+            return (
+              <option value={lesson.href} selected={idx === currentIndex}>
+                {idx + 1}. {clean}
+              </option>
+            );
+          })}
         </select>
       </div>
     </div>
@@ -207,7 +210,7 @@ const paginationItems = totalLessons > 0 ? getPaginationItems(currentIndex >= 0 
           </div>
           <div class="card-content">
             <span class="card-label">PREVIOUS LESSON</span>
-            <span class="card-title">{prevLesson.label}</span>
+            <span class="card-title">{(prevLesson.label || '').replace(/^00\.\s*|^\d+[\.\-_]\s*/, '')}</span>
           </div>
         </a>
       ) : (
@@ -225,7 +228,7 @@ const paginationItems = totalLessons > 0 ? getPaginationItems(currentIndex >= 0 
         <a href={nextLesson.href} class="lesson-card next-card" rel="next">
           <div class="card-content text-right">
             <span class="card-label">NEXT LESSON</span>
-            <span class="card-title">{nextLesson.label}</span>
+            <span class="card-title">{(nextLesson.label || '').replace(/^00\.\s*|^\d+[\.\-_]\s*/, '')}</span>
           </div>
           <div class="card-arrow">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">

@@ -480,4 +480,4 @@ class TwoFactorService
 
 ---
 
-> 🎉 **သင်ခန်းစာ ၁၂ ခု ပြီးဆုံးပါပြီ!** [README.md](./README.md) ကို ပြန်ကြည့်ပါ။
+> 🎉 **သင်ခန်းစာ ၁၂ ခု ပြီးဆုံးပါပြီ!** [README.md](/eccube/customization-list/README/) ကို ပြန်ကြည့်ပါ။

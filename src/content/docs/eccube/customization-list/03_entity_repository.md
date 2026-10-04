@@ -364,4 +364,4 @@ $scalar = $qb->getQuery()->getSingleScalarResult(); // Single value (COUNT etc)
 
 ---
 
-> ➡️ **နောက်တစ်ဆင့်**: [04 - Admin Page Extension](./04_admin_page_extension.md)
+> ➡️ **နောက်တစ်ဆင့်**: [04 - Admin Page Extension](/eccube/customization-list/04_admin_page_extension/)

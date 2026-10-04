@@ -202,4 +202,4 @@ class ContactCustomController extends AbstractController
 
 ---
 
-နောက်အခန်းတွင် **[Module 06 - အခန်း ၂: Event Subscribers နှင့် Hook Points အသုံးပြုခြင်း](./02-event-subscribers-hookpoints.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 06 - အခန်း ၂: Event Subscribers နှင့် Hook Points အသုံးပြုခြင်း](/eccube/01_basics/06-backend-customization/02-event-subscribers-hookpoints/)** ကို ဆက်လက်လေ့လာပါမည်။

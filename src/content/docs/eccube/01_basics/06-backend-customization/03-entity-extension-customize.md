@@ -160,4 +160,4 @@ Admin Panel ရှိ Product Edit စာမျက်နှာတွင် Manuf
 
 ---
 
-နောက်အခန်းတွင် **[Module 07: Plugin Development အစအဆုံး တည်ဆောက်ခြင်း](../07-plugin-development/01-plugin-basics-and-structure.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 07: Plugin Development အစအဆုံး တည်ဆောက်ခြင်း](/eccube/01_basics/07-plugin-development/01-plugin-basics-and-structure/)** ကို ဆက်လက်လေ့လာပါမည်။

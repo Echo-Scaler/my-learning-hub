@@ -41,12 +41,12 @@ Amazon ၏ သုတေသန စစ်တမ်းအရ စာမျက်န�
 
 | No. | ခေါင်းစဉ် | ဖိုင်လမ်းကြောင်း | အဓိက အကြောင်းအရာများ |
 |:---:|:---|:---|:---|
-| 01 | **N+1 Problem & Query Optimization** | [01_n_plus_1_and_query_optimization.md](./01_n_plus_1_and_query_optimization.md) | N+1 ပြဿနာ၏ အကြောင်းအရင်း၊ Before/After ကုဒ်များ၊ `addSelect` & `leftJoin` Eager Loading ဖြင့် Query အကြိမ်ရေ ရာချီ လျှော့ချနည်း |
-| 02 | **Database Indexing & Pagination** | [02_database_indexing_and_pagination.md](./02_database_indexing_and_pagination.md) | Database Index တည်ဆောက်ခြင်း၊ Composite Index၊ MySQL `EXPLAIN` သုံးသပ်နည်း၊ Deep Pagination (`OFFSET` များလာချိန်) အမြန်နှုန်း မြှင့်တင်ခြင်း |
-| 03 | **Caching & Redis Integration** | [03_caching_and_redis_integration.md](./03_caching_and_redis_integration.md) | Redis ဖြင့် Session နှင့် Query Result Cache ပြုလုပ်ခြင်း၊ Doctrine Metadata Cache၊ Cache Invalidation (ပစ္စည်းပြင်ဆင်ချိန် Cache ရှင်းခြင်း) |
-| 04 | **Image & Frontend Asset Optimization** | [04_image_and_frontend_asset_optimization.md](./04_image_and_frontend_asset_optimization.md) | WebP ပုံရိပ်ပြောင်းလဲခြင်း၊ Image Thumbnail အလိုအလျောက် ထုတ်လုပ်ခြင်း၊ `loading="lazy"` နှင့် CSS/JS Minification |
-| 05 | **Large CSV & Admin Performance** | [05_large_csv_and_admin_performance.md](./05_large_csv_and_admin_performance.md) | အော်ဒါ သိန်းချီ CSV ထုတ်ရာတွင် Memory Limit မပြည့်စေရန် `toIterable()` & `detach()` စနစ်သုံးခြင်း၊ Admin မျက်နှာပြင် လေးလံမှု ဖြေရှင်းခြင်း |
-| 06 | **Top Client Tasks & Troubleshooting** | [06_top_client_tasks_and_troubleshooting.md](./06_top_client_tasks_and_troubleshooting.md) | **Client များ အများဆုံး တောင်းဆိုသော Performance Fix ၅ ခု (Before/After နှိုင်းယှဉ်ချက်များနှင့် လက်တွေ့ ကုဒ်များ)** |
+| 01 | **N+1 Problem & Query Optimization** | [01_n_plus_1_and_query_optimization.md](/eccube/performance/01_n_plus_1_and_query_optimization/) | N+1 ပြဿနာ၏ အကြောင်းအရင်း၊ Before/After ကုဒ်များ၊ `addSelect` & `leftJoin` Eager Loading ဖြင့် Query အကြိမ်ရေ ရာချီ လျှော့ချနည်း |
+| 02 | **Database Indexing & Pagination** | [02_database_indexing_and_pagination.md](/eccube/performance/02_database_indexing_and_pagination/) | Database Index တည်ဆောက်ခြင်း၊ Composite Index၊ MySQL `EXPLAIN` သုံးသပ်နည်း၊ Deep Pagination (`OFFSET` များလာချိန်) အမြန်နှုန်း မြှင့်တင်ခြင်း |
+| 03 | **Caching & Redis Integration** | [03_caching_and_redis_integration.md](/eccube/performance/03_caching_and_redis_integration/) | Redis ဖြင့် Session နှင့် Query Result Cache ပြုလုပ်ခြင်း၊ Doctrine Metadata Cache၊ Cache Invalidation (ပစ္စည်းပြင်ဆင်ချိန် Cache ရှင်းခြင်း) |
+| 04 | **Image & Frontend Asset Optimization** | [04_image_and_frontend_asset_optimization.md](/eccube/performance/04_image_and_frontend_asset_optimization/) | WebP ပုံရိပ်ပြောင်းလဲခြင်း၊ Image Thumbnail အလိုအလျောက် ထုတ်လုပ်ခြင်း၊ `loading="lazy"` နှင့် CSS/JS Minification |
+| 05 | **Large CSV & Admin Performance** | [05_large_csv_and_admin_performance.md](/eccube/performance/05_large_csv_and_admin_performance/) | အော်ဒါ သိန်းချီ CSV ထုတ်ရာတွင် Memory Limit မပြည့်စေရန် `toIterable()` & `detach()` စနစ်သုံးခြင်း၊ Admin မျက်နှာပြင် လေးလံမှု ဖြေရှင်းခြင်း |
+| 06 | **Top Client Tasks & Troubleshooting** | [06_top_client_tasks_and_troubleshooting.md](/eccube/performance/06_top_client_tasks_and_troubleshooting/) | **Client များ အများဆုံး တောင်းဆိုသော Performance Fix ၅ ခု (Before/After နှိုင်းယှဉ်ချက်များနှင့် လက်တွေ့ ကုဒ်များ)** |
 
 ---
 

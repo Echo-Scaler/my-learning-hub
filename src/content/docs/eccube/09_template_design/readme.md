@@ -25,18 +25,18 @@ EC-CUBE 4.x (4.2 / 4.3) ၏ **Template Architecture, Twig Engine, Layout & Block
 
 | အခန်း | သင်ခန်းစာခေါင်းစဉ် | ဖိုင်လင့်ခ် (File Link) | ဖော်ပြချက် |
 | :--- | :--- | :--- | :--- |
-| **Module 00** | Course Overview & Prerequisites | [01-course-introduction.md](./00-course-overview-and-roadmap/01-course-introduction.md) | Template System မိတ်ဆက်၊ လိုအပ်သော အခြေခံဗဟုသုတများ |
-| **Module 01** | Template Architecture & Directory Hierarchy | [01-template-directory-hierarchy.md](./01-template-architecture-and-structure/01-template-directory-hierarchy.md) | Core vs App Template ဖိုင်တွဲများ၊ Asset Structure၊ Fallback Rule |
-| **Module 02** | Twig Template Engine Essentials | [01-twig-basics-for-eccube.md](./02-twig-template-engine-essentials/01-twig-basics-for-eccube.md) | Twig Syntax, Loops, Conditions, Filters, EC-CUBE Global Variables |
-| **Module 03** | Layout & Frame System Deep-Dive | [01-layout-and-frame-architecture.md](./03-eccube-layout-and-frame-system/01-layout-and-frame-architecture.md) | `default_frame.twig`, Layout Slots (#header, #main, #footer), PC/SP Layouts |
-| **Module 04** | Page & Block Management | [01-page-management-and-routing.md](./04-page-and-block-management/01-page-management-and-routing.md) | ページ管理, ブロック管理, Custom Block တည်ဆောက်နည်း |
-| **Module 05** | Core Pages Deep-Dive: Part 1 | [01-top-and-product-pages.md](./05-core-pages-deep-dive/01-top-and-product-pages.md) | Top Page (Hero Slider, New Arrivals), Product List & Product Detail (規格, Price) |
-| **Module 05** | Core Pages Deep-Dive: Part 2 | [02-cart-checkout-mypage.md](./05-core-pages-deep-dive/02-cart-checkout-mypage.md) | Shopping Cart, 4-Step Checkout Flow, Mypage, Member Login/Registration |
-| **Module 06** | Styling & Assets Customization | [01-css-js-asset-customization.md](./06-customizing-styling-and-assets/01-css-js-asset-customization.md) | CSS/SCSS Customization, Responsive Design, Swiper Slider, Icons & Fonts |
-| **Module 07** | Safe Customization & Override Techniques | [01-template-overrides-and-hooks.md](./07-safe-customization-and-override-techniques/01-template-overrides-and-hooks.md) | `app/template/` Overrides, Twig Event Hooks, Cache Management |
-| **Module 08** | Hands-On: Building a Custom Template | [01-hands-on-custom-theme.md](./08-building-custom-template-from-scratch/01-hands-on-custom-theme.md) | Complete Custom Theme Project, `template.yaml`, Packaging & Distribution |
-| **Module 09** | Japanese EC UI/UX Standards & CRO | [01-japanese-ec-standards-and-tips.md](./09-japanese-ec-ui-ux-and-conversion-optimization/01-japanese-ec-standards-and-tips.md) | ဂျပန် EC Design စံချိန်စံညွှန်းများ၊ 特商法表記၊ Conversion Rate Optimization |
-| **Module 10** | Troubleshooting & Best Practices | [01-debug-and-checklist.md](./10-troubleshooting-and-best-practices/01-debug-and-checklist.md) | Twig Debugging (`dump`), Symfony Profiler, Common Errors, Launch Checklist |
+| **Module 00** | Course Overview & Prerequisites | [01-course-introduction.md](/eccube/09_template_design/00-course-overview-and-roadmap/01-course-introduction/) | Template System မိတ်ဆက်၊ လိုအပ်သော အခြေခံဗဟုသုတများ |
+| **Module 01** | Template Architecture & Directory Hierarchy | [01-template-directory-hierarchy.md](/eccube/09_template_design/01-template-architecture-and-structure/01-template-directory-hierarchy/) | Core vs App Template ဖိုင်တွဲများ၊ Asset Structure၊ Fallback Rule |
+| **Module 02** | Twig Template Engine Essentials | [01-twig-basics-for-eccube.md](/eccube/09_template_design/02-twig-template-engine-essentials/01-twig-basics-for-eccube/) | Twig Syntax, Loops, Conditions, Filters, EC-CUBE Global Variables |
+| **Module 03** | Layout & Frame System Deep-Dive | [01-layout-and-frame-architecture.md](/eccube/09_template_design/03-eccube-layout-and-frame-system/01-layout-and-frame-architecture/) | `default_frame.twig`, Layout Slots (#header, #main, #footer), PC/SP Layouts |
+| **Module 04** | Page & Block Management | [01-page-management-and-routing.md](/eccube/09_template_design/04-page-and-block-management/01-page-management-and-routing/) | ページ管理, ブロック管理, Custom Block တည်ဆောက်နည်း |
+| **Module 05** | Core Pages Deep-Dive: Part 1 | [01-top-and-product-pages.md](/eccube/09_template_design/05-core-pages-deep-dive/01-top-and-product-pages/) | Top Page (Hero Slider, New Arrivals), Product List & Product Detail (規格, Price) |
+| **Module 05** | Core Pages Deep-Dive: Part 2 | [02-cart-checkout-mypage.md](/eccube/09_template_design/05-core-pages-deep-dive/02-cart-checkout-mypage/) | Shopping Cart, 4-Step Checkout Flow, Mypage, Member Login/Registration |
+| **Module 06** | Styling & Assets Customization | [01-css-js-asset-customization.md](/eccube/09_template_design/06-customizing-styling-and-assets/01-css-js-asset-customization/) | CSS/SCSS Customization, Responsive Design, Swiper Slider, Icons & Fonts |
+| **Module 07** | Safe Customization & Override Techniques | [01-template-overrides-and-hooks.md](/eccube/09_template_design/07-safe-customization-and-override-techniques/01-template-overrides-and-hooks/) | `app/template/` Overrides, Twig Event Hooks, Cache Management |
+| **Module 08** | Hands-On: Building a Custom Template | [01-hands-on-custom-theme.md](/eccube/09_template_design/08-building-custom-template-from-scratch/01-hands-on-custom-theme/) | Complete Custom Theme Project, `template.yaml`, Packaging & Distribution |
+| **Module 09** | Japanese EC UI/UX Standards & CRO | [01-japanese-ec-standards-and-tips.md](/eccube/09_template_design/09-japanese-ec-ui-ux-and-conversion-optimization/01-japanese-ec-standards-and-tips/) | ဂျပန် EC Design စံချိန်စံညွှန်းများ၊ 特商法表記၊ Conversion Rate Optimization |
+| **Module 10** | Troubleshooting & Best Practices | [01-debug-and-checklist.md](/eccube/09_template_design/10-troubleshooting-and-best-practices/01-debug-and-checklist/) | Twig Debugging (`dump`), Symfony Profiler, Common Errors, Launch Checklist |
 
 ---
 

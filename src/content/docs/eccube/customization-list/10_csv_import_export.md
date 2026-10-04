@@ -445,4 +445,4 @@ public function exportOrderCsv(): StreamedResponse
 
 ---
 
-> ➡️ **နောက်တစ်ဆင့်**: [11 - Service Class](./11_service_class.md)
+> ➡️ **နောက်တစ်ဆင့်**: [11 - Service Class](/eccube/customization-list/11_service_class/)

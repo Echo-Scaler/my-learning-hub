@@ -63,10 +63,10 @@ EC-CUBE သည် `config/packages/security.yaml` တွင် လုံခြ�
 
 | No. | ခေါင်းစဉ် | ဖိုင်လမ်းကြောင်း | အဓိက အကြောင်းအရာများ |
 |:---:|:---|:---|:---|
-| 01 | **Auth vs Authz & Firewall Architecture** | [01_auth_vs_authz_and_firewalls.md](./01_auth_vs_authz_and_firewalls.md) | `security.yaml`, Login, Logout, Session Invalidation, Remember-Me စနစ် |
-| 02 | **Customer Auth & Member-Only Pages** | [02_customer_auth_and_member_pages.md](./02_customer_auth_and_member_pages.md) | Customer Registration, Password Reset (Secret Token), အသင်းဝင်သီးသန့် စာမျက်နှာများ ကာကွယ်နည်း (`ROLE_USER`) |
-| 03 | **Admin Auth, Roles & Permissions** | [03_admin_auth_roles_and_permissions.md](./03_admin_auth_roles_and_permissions.md) | `dtb_member`, Admin Roles (`mtb_authority`), စနစ်မန်နေဂျာ vs ဂိုဒေါင်ဝန်ထမ်း လုပ်ပိုင်ခွင့် ကန့်သတ်ခြင်း |
-| 04 | **Top Client Tasks & Troubleshooting (လက်တွေ့ ပြင်ဆင်နည်းများ)** | [04_top_client_tasks_and_troubleshooting.md](./04_top_client_tasks_and_troubleshooting.md) | **Client များ အများဆုံး တောင်းဆိုသော ပြင်ဆင်မှု ၅ ခုနှင့် Fix လုပ်နည်းများ** (ဂိုဒေါင်ဝန်ထမ်းအား ရောင်းအားမပြရန် ပိတ်နည်း၊ Admin IP ကန့်သတ်နည်း၊ ၅ ကြိမ်မှားပါက Lock ချနည်း၊ Login ပြီး မူလစာမျက်နှာသို့ ပြန်ပို့နည်း) |
+| 01 | **Auth vs Authz & Firewall Architecture** | [01_auth_vs_authz_and_firewalls.md](/eccube/auth-permission/01_auth_vs_authz_and_firewalls/) | `security.yaml`, Login, Logout, Session Invalidation, Remember-Me စနစ် |
+| 02 | **Customer Auth & Member-Only Pages** | [02_customer_auth_and_member_pages.md](/eccube/auth-permission/02_customer_auth_and_member_pages/) | Customer Registration, Password Reset (Secret Token), အသင်းဝင်သီးသန့် စာမျက်နှာများ ကာကွယ်နည်း (`ROLE_USER`) |
+| 03 | **Admin Auth, Roles & Permissions** | [03_admin_auth_roles_and_permissions.md](/eccube/auth-permission/03_admin_auth_roles_and_permissions/) | `dtb_member`, Admin Roles (`mtb_authority`), စနစ်မန်နေဂျာ vs ဂိုဒေါင်ဝန်ထမ်း လုပ်ပိုင်ခွင့် ကန့်သတ်ခြင်း |
+| 04 | **Top Client Tasks & Troubleshooting (လက်တွေ့ ပြင်ဆင်နည်းများ)** | [04_top_client_tasks_and_troubleshooting.md](/eccube/auth-permission/04_top_client_tasks_and_troubleshooting/) | **Client များ အများဆုံး တောင်းဆိုသော ပြင်ဆင်မှု ၅ ခုနှင့် Fix လုပ်နည်းများ** (ဂိုဒေါင်ဝန်ထမ်းအား ရောင်းအားမပြရန် ပိတ်နည်း၊ Admin IP ကန့်သတ်နည်း၊ ၅ ကြိမ်မှားပါက Lock ချနည်း၊ Login ပြီး မူလစာမျက်နှာသို့ ပြန်ပို့နည်း) |
 
 ---
 

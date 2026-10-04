@@ -130,4 +130,4 @@ EC-CUBE တွင် အများဆုံး **規格1 (Class 1)** နှင
 
 ---
 
-နောက်အခန်းတွင် **[Module 03 - အခန်း ၂: အော်ဒါနှင့် ကာစတန်မာ စီမံခန့်ခွဲမှု](./02-order-and-customer-management.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 03 - အခန်း ၂: အော်ဒါနှင့် ကာစတန်မာ စီမံခန့်ခွဲမှု](/eccube/01_basics/03-admin-and-store-management/02-order-and-customer-management/)** ကို ဆက်လက်လေ့လာပါမည်။

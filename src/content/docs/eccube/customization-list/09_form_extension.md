@@ -399,4 +399,4 @@ document.querySelectorAll('input[name*="plg_customer_type"]').forEach(radio => {
 
 ---
 
-> ➡️ **နောက်တစ်ဆင့်**: [10 - CSV Import/Export](./10_csv_import_export.md)
+> ➡️ **နောက်တစ်ဆင့်**: [10 - CSV Import/Export](/eccube/customization-list/10_csv_import_export/)

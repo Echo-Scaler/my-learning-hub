@@ -18,7 +18,7 @@ description: Overview of all 7 tracks, 398 lessons, chapter breakdown, and compe
 - **အဆင့်**: Beginner မှ Senior Architecture အထိ
 - **လေ့လာရန်ကြာချိန်**: ၂ ပတ် မှ ၃ ပတ်
 - **အဓိက ခေါင်းစဉ်များ**:
-  1. [00. Course Overview & Mindset](/php/00_overview/)
+  1. [Course Overview & Mindset](/php/00_overview/)
   2. [01. Variables & Data Types](/php/01_variables/)
   3. [02. Arrays (Indexed, Associative, Multidimensional)](/php/02_arrays/)
   4. [03. Sessions, Cookies & Auth Security](/php/03_sessions_and_cookies/)
@@ -40,7 +40,7 @@ description: Overview of all 7 tracks, 398 lessons, chapter breakdown, and compe
 - **အဆင့်**: Beginner မှ V8 Engine Internals အထိ
 - **လေ့လာရန်ကြာချိန်**: ၂ ပတ် မှ ၃ ပတ်
 - **အဓိက ခေါင်းစဉ်များ**:
-  1. [00. Course Overview](/javascript/00_overview/)
+  1. [Course Overview](/javascript/00_overview/)
   2. [01. Introduction & V8 Runtime Engine](/javascript/01_introduction_and_runtime/)
   3. [02. Operators, Conditions & Functions](/javascript/02_operators_conditions_and_functions/)
   4. [03. Arrays & Objects Mastery](/javascript/03_arrays_and_objects_mastery/)
@@ -58,10 +58,10 @@ description: Overview of all 7 tracks, 398 lessons, chapter breakdown, and compe
 
 ## 🔺 3. Laravel Enterprise Framework Track
 - **စုစုပေါင်း အခန်းရေ**: ၂၀ ခန်း
-- **အဆင့်**: Intermediate မှ 4+ Years Senior Production အထိ
+- **အဆင့်**: Intermediate မှ Senior Production အထိ
 - **လေ့လာရန်ကြာချိန်**: ၃ ပတ် မှ ၄ ပတ်
 - **အဓိက ခေါင်းစဉ်များ**:
-  1. [00. Course Overview](/laravel/00_overview/)
+  1. [Course Overview](/laravel/00_overview/)
   2. [01. Request Lifecycle & IoC Service Container](/laravel/01_intro_and_request_lifecycle/)
   3. [02. Installation & Directory Architecture](/laravel/02_installation_and_directory_structure/)
   4. [03. Routing, Resource Controllers & Model Binding](/laravel/03_routing_and_controllers/)
@@ -89,7 +89,7 @@ description: Overview of all 7 tracks, 398 lessons, chapter breakdown, and compe
 - **အဆင့်**: Beginner မှ DBA Performance Optimization အထိ
 - **လေ့လာရန်ကြာချိန်**: ၂ ပတ် မှ ၃ ပတ်
 - **အဓိက ခေါင်းစဉ်များ**:
-  1. [00. Beginner MySQL Core Concepts & Real Work Guide](/mysql/00_beginner_mysql_core_concepts_and_real_work_guide/)
+  1. [Beginner MySQL Core Concepts & Real Work Guide](/mysql/00_beginner_mysql_core_concepts_and_real_work_guide/)
   2. [01. Architecture, InnoDB vs MyISAM Engine](/mysql/01_intro_and_dbms_architecture/)
   3. [02. Data Types & Normalized Table Design](/mysql/02_datatypes_and_table_schema_design/)
   4. [03. CRUD & SQL Essentials](/mysql/03_crud_and_sql_essentials/)
@@ -119,7 +119,7 @@ description: Overview of all 7 tracks, 398 lessons, chapter breakdown, and compe
 - **အဓိက ခေါင်းစဉ်များ**:
   - [01. What is EC-CUBE & Architecture Overview](/eccube/01_basics/01-introduction/01-what-is-ec-cube/)
   - [02. Event Subscribers & Hook Points](/eccube/01_basics/06-backend-customization/02-event-subscribers-hookpoints/)
-  - [03. 40 Real-World Japanese Client Production Tasks](/eccube/02_client_tasks/01_custom_product_specifications/)
+  - [03. 40 Real-World Japanese Client Production Tasks](/eccube/02_client_tasks/01_display_product_code/)
   - [04. Payment Gateway Integration & Webhooks](/eccube/04_payment/02_payment_methods_integration/)
   - [05. Template & Twig Theme Design System](/eccube/09_template_design/readme/)
   - [06. High Performance & 100k Order CSV Tuning](/eccube/performance/05_large_csv_and_admin_performance/)

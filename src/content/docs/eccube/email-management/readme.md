@@ -46,11 +46,11 @@ EC-CUBE တွင် အီးမေးလ်တစ်ခု ထွက်ရှ�
 
 | No. | ခေါင်းစဉ် | ဖိုင်လမ်းကြောင်း | အဓိက အကြောင်းအရာများ |
 |:---:|:---|:---|:---|
-| 01 | **Email Architecture & Template Management** | [01_email_architecture_and_templates.md](./01_email_architecture_and_templates.md) | `MailService`, Symfony Mailer, `dtb_mail_template`, `dtb_mail_history`, Plain Text vs HTML Emails |
-| 02 | **Transactional Emails (အဓိက အီးမေးလ် ၆ မျိုး)** | [02_transactional_emails.md](./02_transactional_emails.md) | 1. 注文完了 (Order), 2. 入金確認 (Payment), 3. 出荷完了 (Shipping), 4. 会員登録 (Registration), 5. パスワード再設定 (Reset), 6. 注文取消 (Cancel) |
-| 03 | **Automatic Emails & Admin Notifications** | [03_automatic_emails_and_admin_notifications.md](./03_automatic_emails_and_admin_notifications.md) | Status ပြောင်းပါက Auto Mail ပို့ပုံ (Event Subscriber), Admin BCC စီမံခန့်ခွဲမှု၊ ဂိုဒေါင်နှင့် စာရင်းကိုင်ဌာနများသို့ ခွဲပို့နည်း |
-| 04 | **Top Client Email Tasks & Fixes (လက်တွေ့ ပြင်ဆင်နည်းများ)** | [04_top_client_tasks_and_troubleshooting.md](./04_top_client_tasks_and_troubleshooting.md) | **Client များ အများဆုံး တောင်းဆိုသော ပြင်ဆင်မှု ၅ ခုနှင့် Fix လုပ်နည်းများ** (Invoice နံပါတ် ထည့်ခြင်း၊ Spam မရောက်အောင် SMTP/SPF ပြင်ဆင်ခြင်း၊ စတော့နည်းပါက Admin သို့ Auto သတိပေးခြင်း) |
-| 05 | **Email Event Pipeline (Event ➔ Customer)** | [05_email_event_lifecycle.md](./05_email_event_lifecycle.md) | Event ➔ Email logic ➔ Template ➔ Mailer ➔ Customer အဆင့် ၅ ဆင့် စီးဆင်းမှု အသေးစိတ် ရှင်းလင်းချက် |
+| 01 | **Email Architecture & Template Management** | [01_email_architecture_and_templates.md](/eccube/email-management/01_email_architecture_and_templates/) | `MailService`, Symfony Mailer, `dtb_mail_template`, `dtb_mail_history`, Plain Text vs HTML Emails |
+| 02 | **Transactional Emails (အဓိက အီးမေးလ် ၆ မျိုး)** | [02_transactional_emails.md](/eccube/email-management/02_transactional_emails/) | 1. 注文完了 (Order), 2. 入金確認 (Payment), 3. 出荷完了 (Shipping), 4. 会員登録 (Registration), 5. パスワード再設定 (Reset), 6. 注文取消 (Cancel) |
+| 03 | **Automatic Emails & Admin Notifications** | [03_automatic_emails_and_admin_notifications.md](/eccube/email-management/03_automatic_emails_and_admin_notifications/) | Status ပြောင်းပါက Auto Mail ပို့ပုံ (Event Subscriber), Admin BCC စီမံခန့်ခွဲမှု၊ ဂိုဒေါင်နှင့် စာရင်းကိုင်ဌာနများသို့ ခွဲပို့နည်း |
+| 04 | **Top Client Email Tasks & Fixes (လက်တွေ့ ပြင်ဆင်နည်းများ)** | [04_top_client_tasks_and_troubleshooting.md](/eccube/email-management/04_top_client_tasks_and_troubleshooting/) | **Client များ အများဆုံး တောင်းဆိုသော ပြင်ဆင်မှု ၅ ခုနှင့် Fix လုပ်နည်းများ** (Invoice နံပါတ် ထည့်ခြင်း၊ Spam မရောက်အောင် SMTP/SPF ပြင်ဆင်ခြင်း၊ စတော့နည်းပါက Admin သို့ Auto သတိပေးခြင်း) |
+| 05 | **Email Event Pipeline (Event ➔ Customer)** | [05_email_event_lifecycle.md](/eccube/email-management/05_email_event_lifecycle/) | Event ➔ Email logic ➔ Template ➔ Mailer ➔ Customer အဆင့် ၅ ဆင့် စီးဆင်းမှု အသေးစိတ် ရှင်းလင်းချက် |
 
 ---
 

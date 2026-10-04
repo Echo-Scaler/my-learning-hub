@@ -46,12 +46,12 @@ graph TD
 
 | No. | Requirement ခေါင်းစဉ် | ဖိုင်လမ်းကြောင်း | လေ့လာရမည့် အဓိက အကြောင်းအရာများ |
 |:---:|:---|:---|:---|
-| 01 | **Customer Authentication & Authorization** | [01_authentication_and_authorization.md](./01_authentication_and_authorization.md) | Symfony Security Architecture, `security.yaml`, Password Hashing (bcrypt/sodium), Remember-me, Brute-force protection |
-| 02 | **Customer Registration (会員登録)** | [02_customer_registration.md](./02_customer_registration.md) | Double Opt-in စနစ် (仮会員 ➔ Activation Mail ➔ 本会員), Single Opt-in setting, Admin manual customer creation |
-| 03 | **Customer Info Editing & Customer Search** | [03_customer_info_and_search.md](./03_customer_info_and_search.md) | MyPage အချက်အလက် ပြင်ဆင်ခြင်း၊ လိပ်စာခွဲများ (`dtb_customer_address`)၊ Admin Customer Search Query & Filters |
-| 04 | **Purchase History & Customer Groups (Ranks)** | [04_customer_purchase_history_and_groups.md](./04_customer_purchase_history_and_groups.md) | MyPage နှင့် Admin မှ ဝယ်ယူမှု ရာဇဝင် စစ်ဆေးခြင်း၊ အသင်းဝင် အဆင့်အတန်း (VIP/Gold/Silver 会員ランク) သတ်မှတ်ခြင်း |
-| 05 | **CSV Import/Export & Account Deletion (退会)** | [05_csv_import_export_and_deletion.md](./05_csv_import_export_and_deletion.md) | Customer CSV Import/Export, အသင်းဝင်မှ နုတ်ထွက်ခြင်း (退会 - Soft Delete & Anonymization), Order Data မပျက်စီးစေရန် ကာကွယ်မှု |
-| 06 | **Member-Only Products & Member Prices** | [06_member_only_products_and_prices.md](./06_member_only_products_and_prices.md) | အသင်းဝင် သီးသန့် ဝယ်ယူနိုင်သော ပစ္စည်းများ (会員限定商品)၊ အသင်းဝင် အထူးသက်သာစျေး (会員限定価格 / 卸価格 B2B) |
+| 01 | **Customer Authentication & Authorization** | [01_authentication_and_authorization.md](/eccube/06_customer_management/01_authentication_and_authorization/) | Symfony Security Architecture, `security.yaml`, Password Hashing (bcrypt/sodium), Remember-me, Brute-force protection |
+| 02 | **Customer Registration (会員登録)** | [02_customer_registration.md](/eccube/06_customer_management/02_customer_registration/) | Double Opt-in စနစ် (仮会員 ➔ Activation Mail ➔ 本会員), Single Opt-in setting, Admin manual customer creation |
+| 03 | **Customer Info Editing & Customer Search** | [03_customer_info_and_search.md](/eccube/06_customer_management/03_customer_info_and_search/) | MyPage အချက်အလက် ပြင်ဆင်ခြင်း၊ လိပ်စာခွဲများ (`dtb_customer_address`)၊ Admin Customer Search Query & Filters |
+| 04 | **Purchase History & Customer Groups (Ranks)** | [04_customer_purchase_history_and_groups.md](/eccube/06_customer_management/04_customer_purchase_history_and_groups/) | MyPage နှင့် Admin မှ ဝယ်ယူမှု ရာဇဝင် စစ်ဆေးခြင်း၊ အသင်းဝင် အဆင့်အတန်း (VIP/Gold/Silver 会員ランク) သတ်မှတ်ခြင်း |
+| 05 | **CSV Import/Export & Account Deletion (退会)** | [05_csv_import_export_and_deletion.md](/eccube/06_customer_management/05_csv_import_export_and_deletion/) | Customer CSV Import/Export, အသင်းဝင်မှ နုတ်ထွက်ခြင်း (退会 - Soft Delete & Anonymization), Order Data မပျက်စီးစေရန် ကာကွယ်မှု |
+| 06 | **Member-Only Products & Member Prices** | [06_member_only_products_and_prices.md](/eccube/06_customer_management/06_member_only_products_and_prices/) | အသင်းဝင် သီးသန့် ဝယ်ယူနိုင်သော ပစ္စည်းများ (会員限定商品)၊ အသင်းဝင် အထူးသက်သာစျေး (会員限定価格 / 卸価格 B2B) |
 
 ---
 

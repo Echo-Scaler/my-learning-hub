@@ -62,11 +62,11 @@ erDiagram
 
 | No. | ခေါင်းစဉ် | ဖိုင်လမ်းကြောင်း | အဓိက အကြောင်းအရာများ |
 |:---:|:---|:---|:---|
-| 01 | **Shipping Methods & Regional Zones** | [01_shipping_methods_and_regions.md](./01_shipping_methods_and_regions.md) | ချောပို့နည်းလမ်းများ (`dtb_delivery`), ၄၇ စီရင်စု ဒေသအလိုက် ခွဲခြားမှု၊ ကျွန်းဝေးဒေသများ (離島)၊ ပုံမှန်ပို့ vs အအေးခန်းပို့ (クール便) |
-| 02 | **Shipping Fee Calculation & Free Shipping** | [02_shipping_fee_calculation_and_free_shipping.md](./02_shipping_fee_calculation_and_free_shipping.md) | တစ်နိုင်ငံလုံး တပြေးညီပို့ခ၊ စီရင်စုအလိုက် ပို့ခ၊ ပစ္စည်းအလိုက် ပို့ခ၊ "〇〇円以上で送料無料" စနစ်နှင့် အဝေးဒေသ ခြွင်းချက်များ |
-| 03 | **Delivery Date & Time Slot Management** | [03_delivery_date_and_time.md](./03_delivery_date_and_time.md) | အရောက်ပို့ရက် သတ်မှတ်ခြင်း (リードタイム Lead Time တွက်ချက်ပုံ)၊ အလုပ်ပိတ်ရက်များ ဖယ်ထုတ်ခြင်း၊ အချိန်အပိုင်းအခြား ရွေးချယ်ခြင်း |
-| 04 | **Multiple Shipping Destinations (複数配送)** | [04_multiple_shipping_destinations.md](./04_multiple_shipping_destinations.md) | အော်ဒါတစ်ခုတည်းဖြင့် လိပ်စာများစွာ ခွဲပို့ခြင်း (お歳暮/お中元 Gift Season)၊ Destination အလိုက် ပို့ခ သီးခြားစီ တွက်ချက်ပုံ |
-| 05 | **Carrier Integration & Shipping CSV** | [05_carrier_integration_and_shipping_csv.md](./05_carrier_integration_and_shipping_csv.md) | Yamato B2 Cloud, Sagawa e-Hiden, Japan Post Yu-Pack သို့ CSV ထုတ်ယူနည်းနှင့် Tracking No. ပြန်လည် Import သွင်းနည်း |
+| 01 | **Shipping Methods & Regional Zones** | [01_shipping_methods_and_regions.md](/eccube/05_shipping/01_shipping_methods_and_regions/) | ချောပို့နည်းလမ်းများ (`dtb_delivery`), ၄၇ စီရင်စု ဒေသအလိုက် ခွဲခြားမှု၊ ကျွန်းဝေးဒေသများ (離島)၊ ပုံမှန်ပို့ vs အအေးခန်းပို့ (クール便) |
+| 02 | **Shipping Fee Calculation & Free Shipping** | [02_shipping_fee_calculation_and_free_shipping.md](/eccube/05_shipping/02_shipping_fee_calculation_and_free_shipping/) | တစ်နိုင်ငံလုံး တပြေးညီပို့ခ၊ စီရင်စုအလိုက် ပို့ခ၊ ပစ္စည်းအလိုက် ပို့ခ၊ "〇〇円以上で送料無料" စနစ်နှင့် အဝေးဒေသ ခြွင်းချက်များ |
+| 03 | **Delivery Date & Time Slot Management** | [03_delivery_date_and_time.md](/eccube/05_shipping/03_delivery_date_and_time/) | အရောက်ပို့ရက် သတ်မှတ်ခြင်း (リードタイム Lead Time တွက်ချက်ပုံ)၊ အလုပ်ပိတ်ရက်များ ဖယ်ထုတ်ခြင်း၊ အချိန်အပိုင်းအခြား ရွေးချယ်ခြင်း |
+| 04 | **Multiple Shipping Destinations (複数配送)** | [04_multiple_shipping_destinations.md](/eccube/05_shipping/04_multiple_shipping_destinations/) | အော်ဒါတစ်ခုတည်းဖြင့် လိပ်စာများစွာ ခွဲပို့ခြင်း (お歳暮/お中元 Gift Season)၊ Destination အလိုက် ပို့ခ သီးခြားစီ တွက်ချက်ပုံ |
+| 05 | **Carrier Integration & Shipping CSV** | [05_carrier_integration_and_shipping_csv.md](/eccube/05_shipping/05_carrier_integration_and_shipping_csv/) | Yamato B2 Cloud, Sagawa e-Hiden, Japan Post Yu-Pack သို့ CSV ထုတ်ယူနည်းနှင့် Tracking No. ပြန်လည် Import သွင်းနည်း |
 
 ---
 

@@ -142,4 +142,4 @@ bin/console debug:autowiring
 
 ---
 
-နောက်အခန်းတွင် **[Module 03: Admin Panel နှင့် Store Management စီမံခန့်ခွဲမှု](../03-admin-and-store-management/01-admin-overview-and-products.md)** ကို စတင်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 03: Admin Panel နှင့် Store Management စီမံခန့်ခွဲမှု](/eccube/01_basics/03-admin-and-store-management/01-admin-overview-and-products/)** ကို စတင်လေ့လာပါမည်။

@@ -1,5 +1,5 @@
 ---
-title: "00. Beginner Core Concepts"
+title: "Beginner Core Concepts"
 description: "1. [မိတ်ဆက် - Database နှင့် DBMS အခြေခံ](#၁-မိတ်ဆက်)"
 ---
 

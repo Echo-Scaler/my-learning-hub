@@ -15,7 +15,7 @@ engineering<br/>
 for developers
 </h1>
 <p class="hero-desc">
-Explore the world of modern software engineering with comprehensive learning resources. Master everything from beginner fundamentals to 4+ years senior production architecture.
+Explore the world of modern software engineering with comprehensive learning resources. Master everything from beginner fundamentals to senior production architecture.
 </p>
 <div class="hero-actions">
 <a href="/php/01_variables/" class="btn-black">LEARN NOW</a>

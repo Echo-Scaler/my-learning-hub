@@ -7,7 +7,7 @@ description: Step-by-step career roadmaps for Full-Stack, E-Commerce, DevOps, an
 
 <div class="roadmap-intro">
   <p class="lead-text">
-    LearnStack ၏ သင်ရိုးညွှန်းတမ်းများကို အခြေခံမှ စတင်၍ ၄ နှစ်ကျော် လုပ်ငန်းခွင် အတွေ့အကြုံရှိ Senior Engineer အဆင့်ထိ စနစ်တကျ လေ့လာနိုင်မည့် အထူးပြု Career Roadmaps များ ဖြစ်ပါသည်။
+    LearnStack ၏ သင်ရိုးညွှန်းတမ်းများကို အခြေခံမှ စတင်၍ Senior Engineer အဆင့်ထိ စနစ်တကျ လေ့လာနိုင်မည့် အထူးပြု Career Roadmaps များ ဖြစ်ပါသည်။
   </p>
 </div>
 

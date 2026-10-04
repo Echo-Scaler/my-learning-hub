@@ -179,4 +179,4 @@ MySQL container သည် အပြည့်အဝ boot မဖြစ်သေး
 
 ---
 
-နောက်အခန်းတွင် **[Module 02 - အခန်း ၂: Manual Installation ဖြင့် တပ်ဆင်နည်း](./02-manual-installation.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 02 - အခန်း ၂: Manual Installation ဖြင့် တပ်ဆင်နည်း](/eccube/01_basics/02-environment-setup/02-manual-installation/)** ကို ဆက်လက်လေ့လာပါမည်။

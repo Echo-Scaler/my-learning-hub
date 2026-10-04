@@ -113,4 +113,4 @@ Storefront ကဲ့သို့ပင် Admin Panel UI ကို ပြင်�
 
 ---
 
-နောက်အခန်းတွင် **[Module 05 - အခန်း ၂: Custom Blocks နှင့် Assets (CSS/JS) စီမံခန့်ခွဲမှု](./02-custom-blocks-and-assets.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 05 - အခန်း ၂: Custom Blocks နှင့် Assets (CSS/JS) စီမံခန့်ခွဲမှု](/eccube/01_basics/05-frontend-customization/02-custom-blocks-and-assets/)** ကို ဆက်လက်လေ့လာပါမည်။

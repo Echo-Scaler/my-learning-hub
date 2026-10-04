@@ -121,4 +121,4 @@ Admin Sidebar မှ **設定 -> 店舗設定** တွင် အောက်ပ�
 
 ---
 
-နောက်အခန်းတွင် **[Module 03 - အခန်း ၃: Layout, Block နှင့် Page များ စီမံခြင်း](./03-layout-and-pages.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 03 - အခန်း ၃: Layout, Block နှင့် Page များ စီမံခြင်း](/eccube/01_basics/03-admin-and-store-management/03-layout-and-pages/)** ကို ဆက်လက်လေ့လာပါမည်။

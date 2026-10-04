@@ -117,4 +117,4 @@ tail -f var/log/dev.log
 
 ---
 
-နောက်အခန်းတွင် **[Module 10: ဂျပန် E-Commerce စကားလုံးများ (Glossary) နှင့် Best Practices](../10-best-practices-and-japanese-terms/01-japanese-ec-terms-and-best-practices.md)** ကို ဆက်လက်လေ့လာပါမည်။
+နောက်အခန်းတွင် **[Module 10: ဂျပန် E-Commerce စကားလုံးများ (Glossary) နှင့် Best Practices](/eccube/01_basics/10-best-practices-and-japanese-terms/01-japanese-ec-terms-and-best-practices/)** ကို ဆက်လက်လေ့လာပါမည်။

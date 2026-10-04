@@ -1,5 +1,5 @@
 ---
-title: "00. Course Overview"
+title: "Course Overview"
 description: "ဤလက်စွဲစာအုပ်နှင့် သင်ခန်းစာများသည် MySQL Relational Database Management System (RDBMS) ကို အခြေခံ (Zero / Beginner Level) မှစ၍ လုပ်ငန်းခွင်တွင် သန်းနှင့်ချီသော"
 ---
 

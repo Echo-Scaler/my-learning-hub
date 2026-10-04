@@ -40,10 +40,10 @@ sequenceDiagram
 
 | No. | ခေါင်းစဉ် | ဖိုင်လမ်းကြောင်း | အဓိက အကြောင်းအရာများ |
 |:---:|:---|:---|:---|
-| 01 | **API Pipeline & Security Architecture** | [01_api_request_pipeline_and_security.md](./01_api_request_pipeline_and_security.md) | Request ➔ External API ➔ Response ➔ Validation ➔ DB စီးဆင်းမှု၊ API Keys, OAuth 2.0, Access Tokens, Secret Management |
-| 02 | **Resilience: Timeout, Retry & Logging** | [02_resilience_timeout_retry_logging.md](./02_resilience_timeout_retry_logging.md) | Timeout (ဆာဗာ Freeze မဖြစ်စေရန်), Exponential Backoff Retry, Error Handling, Monolog ဖြင့် လုံခြုံသော Log မှတ်နည်း |
-| 03 | **Major Japanese API Integrations** | [03_major_api_integrations_japan.md](./03_major_api_integrations_japan.md) | Payment, Shipping, Inventory (Next Engine), CRM, Accounting (freee), LINE, Google, Amazon, Rakuten, OpenAI AI API, Webhook |
-| 04 | **Top Client Tasks & Troubleshooting (လက်တွေ့ ပြင်ဆင်နည်းများ)** | [04_top_client_tasks_and_troubleshooting.md](./04_top_client_tasks_and_troubleshooting.md) | **Client များ အများဆုံး တောင်းဆိုသော ပြင်ဆင်မှု ၅ ခုနှင့် Fix လုပ်နည်းများ** (Next Engine စတော့ညှိခြင်း၊ LINE Login & Auto Message, freee စာရင်းကိုင် Auto Sync, AI အလိုအလျောက် ပစ္စည်းစာသားရေးခြင်း) |
+| 01 | **API Pipeline & Security Architecture** | [01_api_request_pipeline_and_security.md](/eccube/api-integration/01_api_request_pipeline_and_security/) | Request ➔ External API ➔ Response ➔ Validation ➔ DB စီးဆင်းမှု၊ API Keys, OAuth 2.0, Access Tokens, Secret Management |
+| 02 | **Resilience: Timeout, Retry & Logging** | [02_resilience_timeout_retry_logging.md](/eccube/api-integration/02_resilience_timeout_retry_logging/) | Timeout (ဆာဗာ Freeze မဖြစ်စေရန်), Exponential Backoff Retry, Error Handling, Monolog ဖြင့် လုံခြုံသော Log မှတ်နည်း |
+| 03 | **Major Japanese API Integrations** | [03_major_api_integrations_japan.md](/eccube/api-integration/03_major_api_integrations_japan/) | Payment, Shipping, Inventory (Next Engine), CRM, Accounting (freee), LINE, Google, Amazon, Rakuten, OpenAI AI API, Webhook |
+| 04 | **Top Client Tasks & Troubleshooting (လက်တွေ့ ပြင်ဆင်နည်းများ)** | [04_top_client_tasks_and_troubleshooting.md](/eccube/api-integration/04_top_client_tasks_and_troubleshooting/) | **Client များ အများဆုံး တောင်းဆိုသော ပြင်ဆင်မှု ၅ ခုနှင့် Fix လုပ်နည်းများ** (Next Engine စတော့ညှိခြင်း၊ LINE Login & Auto Message, freee စာရင်းကိုင် Auto Sync, AI အလိုအလျောက် ပစ္စည်းစာသားရေးခြင်း) |
 
 ---
 
