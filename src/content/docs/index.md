@@ -26,7 +26,7 @@ Master modern software engineering, cloud architecture, and high-income language
 </div>
 <div class="hero-guarantee">
 <span class="asterisk-red">✱</span>
-<span>400+ Production lessons, Japanese client tasks &amp; senior IQ architecture</span>
+<span>460+ Production lessons, AWS Real Labs, Japanese client tasks &amp; senior IQ architecture</span>
 </div>
 </div>
 
@@ -94,15 +94,15 @@ Master modern software engineering, cloud architecture, and high-income language
 <div class="avatar-circle">Dev</div>
 <div class="avatar-circle">Pro</div>
 </div>
-<div class="stat-number">400+</div>
+<div class="stat-number">460+</div>
 <div class="stat-label">Production Lessons</div>
 </div>
 <div class="stat-cell">
-<div class="stat-number">120+</div>
+<div class="stat-number">150+</div>
 <div class="stat-label">In-Depth Topics</div>
 </div>
 <div class="stat-cell">
-<div class="stat-number">8 Tracks</div>
+<div class="stat-number">10 Tracks</div>
 <div class="stat-label">Beginner to Senior Level</div>
 </div>
 <div class="stat-cell">
@@ -114,6 +114,8 @@ Master modern software engineering, cloud architecture, and high-income language
 <span>MySQL</span>
 <span>•</span>
 <span>Docker</span>
+<span>•</span>
+<span style="color:#f59e0b; font-weight:700;">AWS</span>
 <span>•</span>
 <span>EC-CUBE</span>
 </div>
@@ -128,6 +130,7 @@ Master modern software engineering, cloud architecture, and high-income language
 <p class="catalog-sub">Select your learning path from beginner syntax to enterprise architecture &amp; language mastery.</p>
 </div>
 <div class="track-filter-bar">
+<a href="/aws/00_overview/" class="track-pill track-pill-aws">☁️ AWS Labs (47 Labs)</a>
 <a href="/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/" class="track-pill track-pill-highlight">⛩️ N1 Grammar (10 Lessons)</a>
 <a href="/japanese-vocab/01_high_frequency_verbs/" class="track-pill track-pill-vocab">📖 N1 Vocab (570+ Words)</a>
 <a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="track-pill">🎯 TOEIC 800+</a>
@@ -242,6 +245,18 @@ Master modern software engineering, cloud architecture, and high-income language
 <div class="catalog-card-footer">
 <span>10 Modules (570+ Vocabs)</span>
 <span class="footer-action-vocab">Start Vocab ↗</span>
+</div>
+</a>
+
+<a href="/aws/00_overview/" class="catalog-card card-highlight-aws">
+<div>
+<span class="catalog-card-tag tag-aws">Track 10 • Cloud Architecture &amp; DevOps <span class="tag-badge-new" style="background:#f59e0b;">REAL LABS</span></span>
+<h3>AWS Cloud &amp; Solutions Architect Mastery</h3>
+<p>Production Cloud Architecture၊ VPC၊ IAM၊ EC2၊ ALB၊ RDS Aurora၊ ECS Fargate၊ Lambda Serverless၊ Terraform CI/CD၊ SAA-C03 Real-World Scenarios နှင့် ဂျပန် IT လုပ်ငန်းခွင်သုံး 障害対応 Runbooks များ (မြန်မာဘာသာ လက်တွေ့ Lab အပြည့်အစုံ)။</p>
+</div>
+<div class="catalog-card-footer">
+<span>47 Modules &amp; SAA-C03 Exams</span>
+<span class="footer-action-aws">Start AWS Labs ↗</span>
 </div>
 </a>
 </div>

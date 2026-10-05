@@ -114,4 +114,27 @@ graph TD
 4. **Week 9 - 10**: [Star Questions (★ 星付き問題)](/japanese-grammar/02_n1_real_exam_grammar_practice/02_n1_sentence_composition_star_questions/) နှင့် Dokkai စာဖတ်စွမ်းရည်များကို အချိန် ၁ ပုဒ်လျှင် ၁ မိနစ်နှုန်းဖြင့် လေ့ကျင့်ပါ။
 5. **Week 11 - 12**: [Real Exam Simulation Test](/japanese-grammar/02_n1_real_exam_grammar_practice/01_n1_grammar_exam_simulation_test1/) နှင့် စာမေးပွဲအစစ် Past Papers များကို မိနစ် ၁၁၀ အချိန်သတ်မှတ်ကာ ဖြေဆိုလေ့ကျင့်ပါ။
 
+---
+
+## ☁️ Roadmap 6: AWS Cloud Solutions Architect & Production DevOps Engineer Roadmap
+
+လုပ်ငန်းခွင်သုံး Enterprise Cloud Infrastructure တည်ဆောက်ခြင်း၊ Automation နှင့် AWS Certified Solutions Architect - Associate (SAA-C03) အောင်မြင်ရေးအတွက် ပြည့်စုံသော Roadmap:
+
+```mermaid
+graph TD
+    A[Phase 1: Cloud & Networking Foundations IP/CIDR/DNS] --> B[Phase 2: Core Compute & Network VPC, IAM, EC2, EBS, ALB]
+    B --> C[Phase 3: Database & Caching RDS Aurora, Redis, S3, CDN]
+    C --> D[Phase 4: Containers & Serverless ECS Fargate, Lambda, SQS]
+    D --> E[Phase 5: DevOps Automation Terraform IaC, GitHub Actions]
+    E --> F[Phase 6: SAA-C03 Real-Work Architect & Japanese Genba Tickets]
+```
+
+### အဓိက အဆင့်များ:
+1. **Week 1 - 2**: [Networking & Security Foundations](/aws/01_networking_and_security/01_ip_addressing_and_ports/) ရှိ IP, Subnetting, CIDR, TCP/UDP, DNS, HTTP/S နှင့် Security Groups/NACL ကွာခြားချက်များကို လက်တွေ့လေ့လာပါ။
+2. **Week 3 - 4**: [Level 1-3 Labs](/aws/02_beginner_to_advanced_real_work/02_level2_iam_vpc_ec2_ebs/) မှတစ်ဆင့် Multi-AZ VPC၊ Public/Private Subnets၊ NAT Gateway၊ EC2 Auto Scaling နှင့် ALB (Application Load Balancer) ဖွဲ့စည်းမှုကို တည်ဆောက်ပါ။
+3. **Week 5 - 6**: [Level 4-5 Labs](/aws/02_beginner_to_advanced_real_work/04_level4_rds_aurora_elasticache_redis/) ရှိ Multi-AZ RDS MySQL၊ Aurora Cluster၊ ElastiCache Redis နှင့် Dockerized ECS Fargate Container Deployment ကို Hands-on လေ့ကျင့်ပါ။
+4. **Week 7 - 8**: [Level 6-9 Labs](/aws/02_beginner_to_advanced_real_work/06_level6_lambda_apigateway_dynamodb/) မှတစ်ဆင့် Serverless (Lambda + API Gateway + DynamoDB)၊ Event-Driven SQS/SNS နှင့် Terraform IaC အသုံးပြု၍ Infrastructure အားလုံးကို Code ဖြင့် အလိုအလျောက် Deploy ပြုလုပ်ပါ။
+5. **Week 9 - 10**: [Japanese Workplace IT Tickets](/aws/02_beginner_to_advanced_real_work/11_level11_japanese_workplace_it_and_tickets/) (လက်တွေ့ လုပ်ငန်းခွင်သုံး 障害対応 မေးခွန်း ၂၅ ခု) နှင့် [Troubleshooting Runbook](/aws/02_beginner_to_advanced_real_work/12_level12_production_troubleshooting_runbook/) ကို အသုံးပြု၍ Production Incident ဖြေရှင်းနည်းများကို လေ့ကျင့်ပါ။
+6. **Week 11 - 12**: [SAA Solutions Architect Phases](/aws/03_saa_solutions_architect_real_work/00_phase0_foundations_cloud_networking_linux/) နှင့် [SAA-C03 Practice Exams 01-07](/aws/04_saa_c03_practice_exams/exam_set_01_security_iam/) စာမေးပွဲမေးခွန်းများကို မြန်မာလို အသေးစိတ်ရှင်းလင်းချက်များနှင့်အတူ ဖြေဆိုအောင်မြင်အောင် ပြင်ဆင်ပါ။
+
 </div>

@@ -14,6 +14,7 @@ const courses = [
 	{ label: 'TOEIC', directory: 'toeic' },
 	{ label: 'Japanese N1 Grammar', directory: 'japanese-grammar' },
 	{ label: 'Japanese N1 Vocabulary', directory: 'japanese-vocab' },
+	{ label: 'AWS Cloud & DevOps', directory: 'aws' },
 ];
 
 // https://astro.build/config

@@ -1,13 +1,13 @@
 ---
 title: Complete Engineering Curriculum
-description: Overview of all 7 tracks, 398 lessons, chapter breakdown, and competencies
+description: Overview of all 10 tracks, 468+ lessons, chapter breakdown, and competencies
 ---
 
 <div class="curriculum-container">
 
 <div class="curriculum-intro">
   <p class="lead-text">
-    LearnStack တွင် ပါဝင်သော သင်ရိုးညွှန်းတမ်းအားလုံး (စုစုပေါင်း <strong>၃၉၈ ခန်း</strong>) ၏ ကဏ္ဍအလိုက် အသေးစိတ် မာတိကာနှင့် လေ့လာရမည့် ခေါင်းစဉ်များ ဖြစ်ပါသည်။
+    LearnStack တွင် ပါဝင်သော သင်ရိုးညွှန်းတမ်းအားလုံး (စုစုပေါင်း <strong>၄၆၈ ခန်း</strong>) ၏ ကဏ္ဍအလိုက် အသေးစိတ် မာတိကာနှင့် လေ့လာရမည့် ခေါင်းစဉ်များ ဖြစ်ပါသည်။
   </p>
 </div>
 
@@ -181,5 +181,38 @@ description: Overview of all 7 tracks, 398 lessons, chapter breakdown, and compe
   - [08. N1 Onomatopoeia & Mimetics 50 (ぎっしり, うっすら, てきぱき, めきめき)](/japanese-vocab/05_onomatopoeia_and_mimetic_words/)
   - [09. N1 Confusing Synonyms & Nuances 20 Pairs (執着 vs 固執, 是正 vs 改善)](/japanese-vocab/06_confusing_words_nuance_and_synonyms/)
   - [10. Sector Specialized Business & IT Lexicon 60 Words (稟議, 根回し, 買収)](/japanese-vocab/07_n1_sector_specialized_business_and_it_lexicon/)
+
+---
+
+## ☁️ 10. AWS Cloud & DevOps Master Real Labs Track
+- **စုစုပေါင်း အခန်းရေ**: ၄၇ ခန်း (Foundations, 15 Level Labs, 18 SAA Phases, 7 Exam Sets)
+- **အဆင့်**: Beginner မှ Senior Cloud / Solutions Architect အထိ (မြန်မာဘာသာ လက်တွေ့ အသေးစိတ်)
+- **အဓိက ခေါင်းစဉ်များ**:
+  - **Track Overview**: [AWS Production Master Overview & Global Infrastructure](/aws/00_overview/)
+  - **Module 1: Networking & Security Foundations**:
+    - [01. IP Addressing, CIDR & Port Fundamentals](/aws/01_networking_and_security/01_ip_addressing_and_ports/)
+    - [02. Transport & Web Protocols (TCP, UDP, DNS, HTTP, HTTPS)](/aws/01_networking_and_security/02_protocols_tcp_udp_dns_http_https/)
+    - [03. Network Security & Isolation (NAT, SG, NACL, VPC Peering)](/aws/01_networking_and_security/03_network_security_and_isolation/)
+    - [04. Identity & Data Protection (IAM Least Privilege, KMS, Secrets)](/aws/01_networking_and_security/04_identity_and_data_protection/)
+    - [05. Operations, Logging & Backup (CloudWatch, CloudTrail, S3 Glacier)](/aws/01_networking_and_security/05_operations_logging_monitoring_backup_audit/)
+  - **Module 2: 15-Level Production Real-Work Labs**:
+    - [Level 1: Cloud Fundamentals & Networking](/aws/02_beginner_to_advanced_real_work/01_level1_cloud_fundamentals_and_networking/)
+    - [Level 2: IAM, VPC & EC2 Core Infrastructure](/aws/02_beginner_to_advanced_real_work/02_level2_iam_vpc_ec2_ebs/)
+    - [Level 3: ALB, Auto Scaling, Route 53, ACM, S3, CloudFront](/aws/02_beginner_to_advanced_real_work/03_level3_alb_route53_acm_s3_cloudfront/)
+    - [Level 4: RDS Multi-AZ, Aurora Cluster & ElastiCache Redis](/aws/02_beginner_to_advanced_real_work/04_level4_rds_aurora_elasticache_redis/)
+    - [Level 5: Container Architecture (Docker, ECR, ECS Fargate)](/aws/02_beginner_to_advanced_real_work/05_level5_docker_ecr_ecs_fargate/)
+    - [Level 6: Serverless Architecture (Lambda, API Gateway, DynamoDB)](/aws/02_beginner_to_advanced_real_work/06_level6_lambda_apigateway_dynamodb/)
+    - [Level 7: Event-Driven Systems (SQS FIFO, SNS, EventBridge)](/aws/02_beginner_to_advanced_real_work/07_level7_sqs_sns_eventbridge/)
+    - [Level 8: Production Observability, Auditing & SSM Security](/aws/02_beginner_to_advanced_real_work/08_level8_cloudwatch_cloudtrail_ssm_security/)
+    - [Level 9: Infrastructure as Code (Terraform) & GitHub Actions CI/CD](/aws/02_beginner_to_advanced_real_work/09_level9_terraform_cicd_githubactions/)
+    - [Level 10: HA, DR, FinOps Cost Optimization & Well-Architected Framework](/aws/02_beginner_to_advanced_real_work/10_level10_ha_dr_cost_wellarchitected/)
+    - [Level 11: Japanese IT Genba Vocabulary & 25 Real-Work Tickets (障害対応)](/aws/02_beginner_to_advanced_real_work/11_level11_japanese_workplace_it_and_tickets/)
+    - [Level 12: Production Troubleshooting Runbook (障害対応マニュアル)](/aws/02_beginner_to_advanced_real_work/12_level12_production_troubleshooting_runbook/)
+    - [Level 13: Capstone Project — Production Laravel EC Site Deployment on AWS](/aws/02_beginner_to_advanced_real_work/13_final_capstone_laravel_production_project/)
+    - [Level 14: AWS CLI Complete Reference Cheatsheet & Tech Interview Prep](/aws/02_beginner_to_advanced_real_work/14_aws_cli_reference_and_interview_prep/)
+  - **Module 3: SAA Solutions Architect Real-Work Architecture Phases**:
+    - [Phase 0-17: Solutions Architect Master Guide (VPC, Resilient Decoupling, SAA Decision Making)](/aws/03_saa_solutions_architect_real_work/00_phase0_foundations_cloud_networking_linux/)
+  - **Module 4: SAA-C03 Real Exam Practice Sets**:
+    - [Exam Sets 01-07: Real Exam Simulations with In-Depth Burmese Explanations](/aws/04_saa_c03_practice_exams/exam_set_01_security_iam/)
 
 </div>

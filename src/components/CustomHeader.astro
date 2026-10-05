@@ -102,6 +102,13 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
                     <span class="item-desc">570+ Verbs, Nouns, Adjectives, 四字熟語 &amp; Mimetics</span>
                   </div>
                 </a>
+                <a href="/aws/00_overview/" class="course-menu-item">
+                  <div class="item-icon-box aws-bg">☁️</div>
+                  <div class="item-text">
+                    <span class="item-title">AWS Cloud &amp; DevOps Labs</span>
+                    <span class="item-desc">VPC, EC2, ECS, Lambda, Terraform, SAA-C03 &amp; Genba Labs (Burmese)</span>
+                  </div>
+                </a>
 
                 <div class="menu-footer-callout">
                   <a href="/roadmaps/" class="callout-link">
@@ -159,6 +166,7 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
         <a href="/laravel/01_intro_and_request_lifecycle/" class="mobile-nav-item">🔺 Laravel Enterprise Architecture</a>
         <a href="/mysql/00_beginner_mysql_core_concepts_and_real_work_guide/" class="mobile-nav-item">🗄️ MySQL Production Database</a>
         <a href="/devops/01_docker_core/01-docker-fundamentals-and-architecture/" class="mobile-nav-item">🐳 Docker & DevOps Cloud</a>
+        <a href="/aws/00_overview/" class="mobile-nav-item mobile-item-aws">☁️ AWS Cloud &amp; DevOps Labs <span class="nav-new-pill" style="background:#f59e0b;">NEW</span></a>
         <a href="/eccube/01_basics/01-introduction/01-what-is-ec-cube/" class="mobile-nav-item">🛍️ EC-CUBE 4 Special Enterprise</a>
         <a href="/roadmaps/" class="mobile-nav-item">🗺️ Engineering Career Roadmaps</a>
         <a href="/curriculum/" class="mobile-nav-item">📋 Complete Curriculum Index</a>
@@ -209,6 +217,18 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
               <p class="card-sub">High-Freq Verbs, Nouns, Adjectives, Adverbs, 四字熟語, Onomatopoeia, Confusing Nuances &amp; IT Lexicon</p>
             </div>
             <div class="card-action-part" style="color:#0284c7;">Start Vocab →</div>
+          </a>
+
+          <a href="/aws/00_overview/" class="track-select-card card-featured-aws">
+            <div class="card-icon-part">☁️</div>
+            <div class="card-info-part">
+              <div class="card-top-row">
+                <span class="card-name">AWS Cloud &amp; DevOps Labs</span>
+                <span class="badge-new-pulse" style="background:#f59e0b; color:#fff;">REAL LABS</span>
+              </div>
+              <p class="card-sub">47 In-Depth Labs • VPC, IAM, EC2, RDS, Fargate, SAA-C03, Terraform &amp; Japanese Genba IT Scenarios</p>
+            </div>
+            <div class="card-action-part" style="color:#f59e0b;">Start AWS →</div>
           </a>
 
           <a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="track-select-card">
@@ -1004,6 +1024,31 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
   .card-featured-vocab:hover {
     border-color: #0284c7;
     box-shadow: 0 8px 24px -6px rgba(2, 132, 199, 0.25);
+  }
+
+  .card-featured-aws {
+    background: rgba(245, 158, 11, 0.05);
+    border: 1.5px solid rgba(245, 158, 11, 0.35);
+  }
+
+  .card-featured-aws:hover {
+    border-color: #f59e0b;
+    box-shadow: 0 8px 24px -6px rgba(245, 158, 11, 0.25);
+  }
+
+  .aws-bg {
+    background: rgba(245, 158, 11, 0.15) !important;
+    border: 1px solid rgba(245, 158, 11, 0.3);
+  }
+
+  .mobile-item-aws {
+    background: rgba(245, 158, 11, 0.08) !important;
+    border: 1px solid rgba(245, 158, 11, 0.25) !important;
+    color: #f59e0b !important;
+    font-weight: 600 !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
   }
 
   .mobile-item-vocab {

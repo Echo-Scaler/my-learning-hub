@@ -992,6 +992,38 @@ header.header {
   color: #0369a1 !important;
 }
 
+.card-highlight-aws {
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.04) 0%, transparent 100%);
+  border-left: 3px solid #f59e0b;
+}
+
+.tag-aws {
+  color: #f59e0b !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.footer-action-aws {
+  color: #f59e0b !important;
+  font-weight: 700;
+}
+
+.card-highlight-aws:hover .footer-action-aws {
+  color: #d97706 !important;
+}
+
+.track-pill-aws {
+  background: rgba(245, 158, 11, 0.1) !important;
+  color: #f59e0b !important;
+  border-color: rgba(245, 158, 11, 0.3) !important;
+}
+
+.track-pill-aws:hover {
+  background: #f59e0b !important;
+  color: #ffffff !important;
+}
+
 .tech-brand-japanese {
   color: #dc2626 !important;
   font-weight: 700 !important;
