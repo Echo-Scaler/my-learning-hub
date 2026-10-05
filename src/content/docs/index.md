@@ -26,7 +26,7 @@ Master modern software engineering, cloud architecture, and high-income language
 </div>
 <div class="hero-guarantee">
 <span class="asterisk-red">✱</span>
-<span>460+ Production lessons, AWS Real Labs, Japanese client tasks &amp; senior IQ architecture</span>
+<span>470+ Production lessons, AWS Real Labs, Japanese N1 Mastery &amp; senior IQ architecture</span>
 </div>
 </div>
 
@@ -94,15 +94,15 @@ Master modern software engineering, cloud architecture, and high-income language
 <div class="avatar-circle">Dev</div>
 <div class="avatar-circle">Pro</div>
 </div>
-<div class="stat-number">460+</div>
+<div class="stat-number">470+</div>
 <div class="stat-label">Production Lessons</div>
 </div>
 <div class="stat-cell">
-<div class="stat-number">150+</div>
+<div class="stat-number">160+</div>
 <div class="stat-label">In-Depth Topics</div>
 </div>
 <div class="stat-cell">
-<div class="stat-number">10 Tracks</div>
+<div class="stat-number">11 Tracks</div>
 <div class="stat-label">Beginner to Senior Level</div>
 </div>
 <div class="stat-cell">
@@ -133,6 +133,7 @@ Master modern software engineering, cloud architecture, and high-income language
 <a href="/aws/00_overview/" class="track-pill track-pill-aws">☁️ AWS Labs (47 Labs)</a>
 <a href="/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/" class="track-pill track-pill-highlight">⛩️ N1 Grammar (10 Lessons)</a>
 <a href="/japanese-vocab/01_high_frequency_verbs/" class="track-pill track-pill-vocab">📖 N1 Vocab (570+ Words)</a>
+<a href="/japanese-kanji/00_n1_kanji_overview_and_strategy/" class="track-pill track-pill-kanji">🈸 N1 Kanji (10 Modules)</a>
 <a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="track-pill">🎯 TOEIC 800+</a>
 <a href="/php/01_variables/" class="track-pill">🐘 PHP Core</a>
 <a href="/javascript/01_introduction_and_runtime/" class="track-pill">⚡ JavaScript</a>
@@ -257,6 +258,18 @@ Master modern software engineering, cloud architecture, and high-income language
 <div class="catalog-card-footer">
 <span>47 Modules &amp; SAA-C03 Exams</span>
 <span class="footer-action-aws">Start AWS Labs ↗</span>
+</div>
+</a>
+
+<a href="/japanese-kanji/00_n1_kanji_overview_and_strategy/" class="catalog-card card-highlight-kanji">
+<div>
+<span class="catalog-card-tag tag-kanji">Track 11 • Japanese N1 Kanji <span class="tag-badge-new" style="background:#e11d48;">N1 KANJI</span></span>
+<h3>Japanese N1 Kanji &amp; Readings Mastery</h3>
+<p>JLPT N1 အဆင့် မဖြစ်မနေသိထားရမည့် ခက်ခဲသော Kanji များ၊ Radicals (部首)၊ စာလုံးတူထောင်ချောက်များ၊ အထူးအသံထွက်များ (当て字)၊ လေးလုံးစပ်စကားပုံ (四字熟語) နှင့် ဂျပန် IT လုပ်ငန်းခွင်သုံး Kanji များကို Romaji နှင့် မြန်မာလို စနစ်တကျ လက်တွေ့လေ့ကျင့်ခန်းများဖြင့် ရှင်းလင်းထားခြင်း။</p>
+</div>
+<div class="catalog-card-footer">
+<span>10 In-Depth Modules</span>
+<span class="footer-action-kanji">Start Kanji ↗</span>
 </div>
 </a>
 </div>

@@ -215,4 +215,22 @@ description: Overview of all 10 tracks, 468+ lessons, chapter breakdown, and com
   - **Module 4: SAA-C03 Real Exam Practice Sets**:
     - [Exam Sets 01-07: Real Exam Simulations with In-Depth Burmese Explanations](/aws/04_saa_c03_practice_exams/exam_set_01_security_iam/)
 
+---
+
+## 🈸 11. Japanese N1 Kanji Mastery Track
+- **စုစုပေါင်း အခန်းရေ**: ၁၀ ခန်း (Overview, High-Frequency, Politics, Psychology, Action & Nature, Radicals & Lookalikes, Ateji & Yojijukugo, IT Genba, Real Exam Tests)
+- **အဆင့်**: JLPT N1 Kanji & Reading Mastery (မြန်မာဘာသာ + Romaji အသေးစိတ် ရှင်းလင်းချက်)
+- **အဓိက ခေါင်းစဉ်များ**:
+  - [01. N1 Kanji Overview, Exam Strategy & Study Guide](/japanese-kanji/00_n1_kanji_overview_and_strategy/)
+  - [02. High-Frequency N1 Kanji Vol 1 (Onyomi, Kunyomi & Compounds)](/japanese-kanji/01_high_frequency_n1_kanji_vol1/)
+  - [03. Social, Politics, Law & Leadership Kanji](/japanese-kanji/02_social_politics_law_and_leadership_kanji/)
+  - [04. Mind, Emotion, Psychology & Intellect Kanji](/japanese-kanji/03_mind_emotion_psychology_and_intellect_kanji/)
+  - [05. Physical Actions, Nature & Craftsmanship Kanji](/japanese-kanji/04_physical_actions_nature_and_craftsmanship_kanji/)
+  - [06. Confusing Similar Radicals & Lookalike Kanji Pairs (部首・類似漢字)](/japanese-kanji/05_confusing_similar_radicals_and_lookalikes/)
+  - [07. Ateji Special Readings & N1 Yojijukugo (当て字・四字熟語)](/japanese-kanji/06_ateji_special_readings_and_yojijukugo/)
+  - [08. Japanese IT Workplace & Genba Technical Kanji (障害・脆弱性・担保)](/japanese-kanji/07_japanese_workplace_and_it_genba_kanji/)
+  - [09. N1 Kanji Real Exam Simulation Test 1 (20 Reading Questions)](/japanese-kanji/08_n1_kanji_real_exam_reading_test1/)
+  - [10. N1 Kanji Real Exam Simulation Test 2 (20 Reading Questions)](/japanese-kanji/09_n1_kanji_real_exam_reading_test2/)
+
 </div>
+

@@ -102,6 +102,13 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
                     <span class="item-desc">570+ Verbs, Nouns, Adjectives, 四字熟語 &amp; Mimetics</span>
                   </div>
                 </a>
+                <a href="/japanese-kanji/00_n1_kanji_overview_and_strategy/" class="course-menu-item">
+                  <div class="item-icon-box kanji-bg">🈸</div>
+                  <div class="item-text">
+                    <span class="item-title">Japanese N1 Kanji</span>
+                    <span class="item-desc">N1 Kanji, Burmese &amp; Romaji, Radicals, Ateji &amp; Genba Kanji</span>
+                  </div>
+                </a>
                 <a href="/aws/00_overview/" class="course-menu-item">
                   <div class="item-icon-box aws-bg">☁️</div>
                   <div class="item-text">
@@ -160,6 +167,7 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
       <div class="mobile-track-list">
         <a href="/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/" class="mobile-nav-item mobile-item-highlight">⛩️ Japanese N1 Grammar <span class="nav-new-pill">NEW</span></a>
         <a href="/japanese-vocab/01_high_frequency_verbs/" class="mobile-nav-item mobile-item-vocab">📖 Japanese N1 Vocab (570+) <span class="nav-new-pill" style="background:#0284c7;">NEW</span></a>
+        <a href="/japanese-kanji/00_n1_kanji_overview_and_strategy/" class="mobile-nav-item mobile-item-kanji">🈸 Japanese N1 Kanji <span class="nav-new-pill" style="background:#e11d48;">NEW</span></a>
         <a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="mobile-nav-item">🎯 TOEIC Exam 800+ Prep</a>
         <a href="/php/01_variables/" class="mobile-nav-item">🐘 PHP Core & Architecture</a>
         <a href="/javascript/01_introduction_and_runtime/" class="mobile-nav-item">⚡ Modern JavaScript (ES6+ to V8)</a>
@@ -217,6 +225,18 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
               <p class="card-sub">High-Freq Verbs, Nouns, Adjectives, Adverbs, 四字熟語, Onomatopoeia, Confusing Nuances &amp; IT Lexicon</p>
             </div>
             <div class="card-action-part" style="color:#0284c7;">Start Vocab →</div>
+          </a>
+
+          <a href="/japanese-kanji/00_n1_kanji_overview_and_strategy/" class="track-select-card card-featured-kanji">
+            <div class="card-icon-part">🈸</div>
+            <div class="card-info-part">
+              <div class="card-top-row">
+                <span class="card-name">Japanese N1 Kanji (Burmese &amp; Romaji)</span>
+                <span class="badge-new-pulse" style="background:#e11d48;">N1 KANJI</span>
+              </div>
+              <p class="card-sub">High-Freq Kanji, Radicals, Ateji, Yojijukugo, IT Genba Kanji &amp; JLPT Exam Reading Tests</p>
+            </div>
+            <div class="card-action-part" style="color:#e11d48;">Start Kanji →</div>
           </a>
 
           <a href="/aws/00_overview/" class="track-select-card card-featured-aws">
@@ -1024,6 +1044,31 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
   .card-featured-vocab:hover {
     border-color: #0284c7;
     box-shadow: 0 8px 24px -6px rgba(2, 132, 199, 0.25);
+  }
+
+  .card-featured-kanji {
+    background: rgba(225, 29, 72, 0.05);
+    border: 1.5px solid rgba(225, 29, 72, 0.35);
+  }
+
+  .card-featured-kanji:hover {
+    border-color: #e11d48;
+    box-shadow: 0 8px 24px -6px rgba(225, 29, 72, 0.25);
+  }
+
+  .kanji-bg {
+    background: rgba(225, 29, 72, 0.15) !important;
+    border: 1px solid rgba(225, 29, 72, 0.3);
+  }
+
+  .mobile-item-kanji {
+    background: rgba(225, 29, 72, 0.08) !important;
+    border: 1px solid rgba(225, 29, 72, 0.25) !important;
+    color: #e11d48 !important;
+    font-weight: 600 !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
   }
 
   .card-featured-aws {

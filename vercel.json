@@ -62,6 +62,16 @@
       "source": "/japanese-vocab",
       "destination": "/japanese-vocab/01_high_frequency_verbs/",
       "permanent": false
+    },
+    {
+      "source": "/japanese-kanji",
+      "destination": "/japanese-kanji/00_n1_kanji_overview_and_strategy/",
+      "permanent": false
+    },
+    {
+      "source": "/kanji",
+      "destination": "/japanese-kanji/00_n1_kanji_overview_and_strategy/",
+      "permanent": false
     }
   ]
 }

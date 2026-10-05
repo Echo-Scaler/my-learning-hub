@@ -1013,6 +1013,38 @@ header.header {
   color: #d97706 !important;
 }
 
+.card-highlight-kanji {
+  background: linear-gradient(180deg, rgba(225, 29, 72, 0.04) 0%, transparent 100%);
+  border-left: 3px solid #e11d48;
+}
+
+.tag-kanji {
+  color: #e11d48 !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.footer-action-kanji {
+  color: #e11d48 !important;
+  font-weight: 700;
+}
+
+.card-highlight-kanji:hover .footer-action-kanji {
+  color: #be123c !important;
+}
+
+.track-pill-kanji {
+  background: rgba(225, 29, 72, 0.1) !important;
+  color: #e11d48 !important;
+  border-color: rgba(225, 29, 72, 0.3) !important;
+}
+
+.track-pill-kanji:hover {
+  background: #e11d48 !important;
+  color: #ffffff !important;
+}
+
 .track-pill-aws {
   background: rgba(245, 158, 11, 0.1) !important;
   color: #f59e0b !important;

@@ -14,6 +14,7 @@ const courses = [
 	{ label: 'TOEIC', directory: 'toeic' },
 	{ label: 'Japanese N1 Grammar', directory: 'japanese-grammar' },
 	{ label: 'Japanese N1 Vocabulary', directory: 'japanese-vocab' },
+	{ label: 'Japanese N1 Kanji', directory: 'japanese-kanji' },
 	{ label: 'AWS Cloud & DevOps', directory: 'aws' },
 ];
 
@@ -52,6 +53,8 @@ export default defineConfig({
 		'/toeic/': '/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/',
 		'/japanese-grammar/': '/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/',
 		'/japanese-vocab/': '/japanese-vocab/01_high_frequency_verbs/',
+		'/japanese-kanji/': '/japanese-kanji/00_n1_kanji_overview_and_strategy/',
+		'/kanji/': '/japanese-kanji/00_n1_kanji_overview_and_strategy/',
 	},
 	integrations: [
 		starlight({
