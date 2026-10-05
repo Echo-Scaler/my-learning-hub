@@ -42,6 +42,16 @@ export default defineConfig({
 		'/japanese/03_n1_real_exam_grammar_practice/01_n1_grammar_exam_simulation_test1/': '/japanese-grammar/02_n1_real_exam_grammar_practice/01_n1_grammar_exam_simulation_test1/',
 		'/japanese/03_n1_real_exam_grammar_practice/02_n1_sentence_composition_star_questions/': '/japanese-grammar/02_n1_real_exam_grammar_practice/02_n1_sentence_composition_star_questions/',
 		'/japanese/': '/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/',
+		'/aws/': '/aws/00_overview/',
+		'/php/': '/php/00_overview/',
+		'/javascript/': '/javascript/00_overview/',
+		'/laravel/': '/laravel/00_overview/',
+		'/mysql/': '/mysql/00_overview/',
+		'/devops/': '/devops/01_docker_core/01-docker-fundamentals-and-architecture/',
+		'/eccube/': '/eccube/01_basics/01-introduction/01-what-is-ec-cube/',
+		'/toeic/': '/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/',
+		'/japanese-grammar/': '/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/',
+		'/japanese-vocab/': '/japanese-vocab/01_high_frequency_verbs/',
 	},
 	integrations: [
 		starlight({
